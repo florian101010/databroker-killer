@@ -58,7 +58,8 @@ darin.
 ## Rechte und Aufräumen
 
 **Fehlt die Berechtigung für Labels,** nicht weiter versuchen und den Antrag nicht aufhalten. Suche und Entwürfe gehen oft
-trotzdem, die Kennung findet alles wieder. Der Person einmal beide Wege anbieten:
+trotzdem, die Kennung findet alles wieder. Nur wenn Gmail ein Label wirklich ablehnt: nie
+vorsorglich zum Neuverbinden raten, denn oft ist die Berechtigung schon da. Der Person dann einmal beide Wege anbieten:
 
 > Labels gehen gerade nicht, weil Claude dafür die Berechtigung fehlt. Die Briefe sind davon nicht betroffen. Du hast die Wahl:
 >
