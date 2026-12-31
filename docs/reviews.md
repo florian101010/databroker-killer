@@ -250,7 +250,8 @@ aber als Bedingung vor dem Senden. Seitdem sagt der Text, dass es nicht eilt. Di
 
 ## Was offen bleibt
 
-- Versand, Labels und Filter sind an keinem echten Postfach getestet.
+- Versand, das Setzen der Labels an Mails und der Filter sind an keinem echten Postfach getestet. Das Anlegen der fünf
+  Labels samt Farben klappte, nachdem Gmail neu verbunden war.
 - Claude hat Gesetze und Urteile nur über Suchergebnisse geprüft. Codex hat nach eigener Angabe beide BGH-Urteile und die
   Seite der hessischen Aufsicht im Original gelesen.
 - Die sieben Adressen der ersten Welle hat Codex auf den Firmenseiten verglichen, Claude nicht.

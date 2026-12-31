@@ -204,8 +204,8 @@ Do not click anything. The skill treats such mails as suspicious, even if they c
 - Replies without a reference and without the firm's name can be missed by the search. You have to add letters that arrive
   by post yourself.
 - You handle firms that only accept a form yourself. Claude collects them in a list.
-- Searching, creating drafts and reading them back have been tried on a real Gmail mailbox. Sending, labels and the
-  filter have not.
+- Searching, creating drafts, reading them back and creating the labels have been tried on a real Gmail mailbox. Sending,
+  labelling mails and the filter have not.
 
 ## Sources and licenses
 

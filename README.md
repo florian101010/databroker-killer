@@ -198,7 +198,8 @@ Nichts anklicken. Der Skill behandelt solche Mails als verdächtig, auch wenn de
   vergleicht jede Adresse vor dem Versand.
 - Antworten ohne Kennung und ohne Firmennamen kann auch die Suche übersehen. Briefpost musst du selbst nachtragen.
 - Firmen mit reinem Formularweg erledigst du selbst. Claude sammelt sie auf einer Liste.
-- Suche, Entwürfe und Zurücklesen sind an einem echten Gmail-Postfach erprobt, Versand, Labels und Filter noch nicht.
+- Suche, Entwürfe, Zurücklesen und das Anlegen der Labels sind an einem echten Gmail-Postfach erprobt, Versand, das
+  Setzen der Labels an Mails und der Filter noch nicht.
 
 ## Quellen und Lizenzen
 
