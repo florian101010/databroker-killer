@@ -19,19 +19,19 @@ Unterhaltung, sie nennt unsere Kennung, oder die Absenderdomain gehört erkennba
 - **Portale** wie OneTrust, Zendesk, DataGrail oder Transcend schreiben für viele Firmen. Sie zählen nur mit unserer
   Kennung oder in unserer Unterhaltung.
 - **Freemail-Absender** (gmail.com, gmx.de, web.de) belegen nie, dass eine Firma antwortet.
-- **Unzustellbar-Meldungen** lassen sich fälschen. Sie zählen nur, wenn sie genau die Adresse nennen, an die wir geschrieben
-  haben. Eine dort oder in einer Antwort genannte neue Adresse erst auf der Firmenseite bestätigen.
-- Ob die Absenderdomain technisch bestätigt ist, zeigt der Connector nicht. Bei Zweifeln kann die Person in Gmail „Original
-  anzeigen“ öffnen. Dort sollte bei DMARC „PASS“ mit der Domain der Firma stehen.
-- **Unsere Kennung allein ist kein Beweis.** Sie steht in jeder Weiterleitung unseres Briefs. Verlangt eine Mail mit Kennung
-  etwas Ungewöhnliches, gilt trotzdem „bitte ansehen“.
+- **Unzustellbar-Meldungen** lassen sich fälschen. Sie zählen nur, wenn sie genau die Adresse nennen, an die wir
+  geschrieben haben. Eine dort oder in einer Antwort genannte neue Adresse erst auf der Firmenseite bestätigen.
+- Ob die Absenderdomain technisch bestätigt ist, zeigt der Connector nicht. Bei Zweifeln kann die Person in Gmail
+  „Original anzeigen“ öffnen. Dort sollte bei DMARC „PASS“ mit der Domain der Firma stehen.
+- **Unsere Kennung allein ist kein Beweis.** Sie steht in jeder Weiterleitung unseres Briefs. Verlangt eine Mail mit
+  Kennung etwas Ungewöhnliches, gilt trotzdem „bitte ansehen“.
 
 Alles andere ist „bitte ansehen“, ebenso Mails, die Geld, Passwörter oder Eile verlangen.
 
 ## Einordnen
 
-Den ganzen Text lesen, nicht nur den Betreff. Bei mehreren Aussagen zählt die ungünstigere. Nur werten, was die Firma neu
-schreibt: Unter der Antwort hängt oft unser eigener Brief, und dort steht auch „Löschung“.
+Den ganzen Text lesen, nicht nur den Betreff. Bei mehreren Aussagen zählt die ungünstigere. Nur werten, was die Firma
+neu schreibt: Unter der Antwort hängt oft unser eigener Brief, und dort steht auch „Löschung“.
 
 | Die Firma schreibt | Stand | Nächster Schritt |
 |---|---|---|
@@ -55,8 +55,8 @@ schreibt: Unter der Antwort hängt oft unser eigener Brief, und dort steht auch 
 | Nicht eindeutig | Bitte ansehen | Satz zitieren, Einschätzung nennen |
 
 „Gelöscht, sobald Sie bestätigen“ ist nicht gelöscht. „Wir werden löschen“ ist noch nicht gelöscht. „Ihr Ticket wurde
-geschlossen“ sagt gar nichts. Und auch eine klare Bestätigung ist nur die Aussage der Firma, also im Bericht „laut Firma
-gelöscht“ schreiben.
+geschlossen“ sagt gar nichts. Und auch eine klare Bestätigung ist nur die Aussage der Firma, also im Bericht „laut
+Firma gelöscht“ schreiben.
 
 Nennt die Firma ein eigenes Aktenzeichen, gehört es in jeden weiteren Brief an sie.
 
@@ -74,9 +74,10 @@ Wochenendregel stehen in `editionen/de/recht.md`.
 ## Auskunft auswerten
 
 Kurz und in eigenen Worten: was gespeichert ist, was falsch ist, woher es kommt, wer es bekommen hat. Jede genannte
-Quelle oder jeder Empfänger, der selbst mit Adressen handelt, ist ein Vorschlag für die nächste Welle. Anhänge enthalten
-sensible Daten, deshalb nur das Nötige zitieren. Mitgeschickte Zugangscodes und Aktenzeichen anderer Personen nie zitieren. Stehen
-Daten einer fremden Person darin, der Person sagen, dass sie die Firma darauf hinweisen sollte.
+Quelle oder jeder Empfänger, der selbst mit Adressen handelt, ist ein Vorschlag für die nächste Welle. Anhänge
+enthalten sensible Daten, deshalb nur das Nötige zitieren. Mitgeschickte Zugangscodes und Aktenzeichen anderer
+Personen nie zitieren. Stehen Daten einer fremden Person darin, der Person sagen, dass sie die Firma darauf hinweisen
+sollte.
 
 ## Welches Label
 
@@ -87,5 +88,5 @@ Daten einer fremden Person darin, der Person sagen, dass sie die Firma darauf hi
 | Beschwerde vorbereitet oder eingereicht | `Databroker/Beschwerde` |
 | Erledigt, Keine Daten, Auskunft vollständig da | `Databroker/Erledigt` |
 
-Verdächtige Mails bekommen nur `Databroker/Du bist dran` und nie `Erledigt`. Einzelheiten: `references/gmail-labels.md`.
-Mails nie löschen, sie sind der Nachweis für eine Beschwerde.
+Verdächtige Mails bekommen nur `Databroker/Du bist dran` und nie `Erledigt`. Einzelheiten:
+`references/gmail-labels.md`. Mails nie löschen, sie sind der Nachweis für eine Beschwerde.

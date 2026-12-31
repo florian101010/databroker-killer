@@ -2,8 +2,8 @@
 
 Stand 31.12.2026. Belege:
 
-- **DA** = datenanfragen.de (CC0), **DL** = Delistd (MIT), **FD** = f-ck_data_brokers (MIT). Das Datum bei FD ist der Tag,
-  an dem jenes Projekt die Firma zuletzt geprüft hat.
+- **DA** = datenanfragen.de (CC0), **DL** = Delistd (MIT), **FD** = f-ck_data_brokers (MIT). Das Datum bei FD ist der
+  Tag, an dem jenes Projekt die Firma zuletzt geprüft hat.
 - Je mehr Belege, desto sicherer. Für diesen Skill wurden die Webseiten selbst **nicht** geöffnet. Deshalb vor jedem
   Versand die Datenschutzseite ansehen.
 - Ein Eintrag ist kein Vorwurf und kein Beweis, dass die Firma Daten der Person hat.
@@ -65,8 +65,8 @@ Diese Händler führen Firmenadressen. Privatpersonen ohne Gewerbe lassen sie we
 
 ## Nicht anschreiben
 
-Beide stehen in älteren Listen. Ein Brief dorthin verrät nur die Anschrift und bringt nichts. Ausnahme: Die Firma steht
-selbst als Adressquelle auf der Werbepost.
+Beide stehen in älteren Listen. Ein Brief dorthin verrät nur die Anschrift und bringt nichts. Ausnahme: Die Firma
+steht selbst als Adressquelle auf der Werbepost.
 
 | Firma | Grund |
 |---|---|
@@ -102,8 +102,8 @@ Zuerst nach dem eigenen Namen suchen. Nur bei einem Treffer schreiben (Brief 7).
 | 11880, telefonbuch24 | bdsb@11880.com | DL |
 | yasni (Personensuche) | datenschutz@yasni.de | FD 21.12. |
 
-Telefonbucheinträge kommen vom Telefonanbieter. **Zuerst dort** kostenlos löschen lassen (§ 17 Abs. 3 TDDDG), sonst kehrt
-der Eintrag mit der nächsten Lieferung zurück. Danach das Verzeichnis anschreiben, falls er stehen bleibt.
+Telefonbucheinträge kommen vom Telefonanbieter. **Zuerst dort** kostenlos löschen lassen (§ 17 Abs. 3 TDDDG), sonst
+kehrt der Eintrag mit der nächsten Lieferung zurück. Danach das Verzeichnis anschreiben, falls er stehen bleibt.
 
 ## Was die Person selbst tun kann (kostenlos)
 
@@ -112,8 +112,8 @@ der Eintrag mit der nächsten Lieferung zurück. Danach das Verzeichnis anschrei
 
 - **Meldeamt:** Übermittlungssperre nach § 50 Abs. 5 Bundesmeldegesetz, damit die Meldebehörde Daten nicht an
   Adressbuchverlage, Parteien und für Jubiläen weitergibt. Ohne Begründung, Formular bei der Gemeinde, oft online.
-- **Handy:** Firmen, die nur die Werbe-ID kennen, finden mit Name und Anschrift nichts. Ein Brief hilft dort nicht. Besser
-  App-Tracking abschalten und die Werbe-ID löschen (iPhone: Datenschutz & Sicherheit, Tracking).
+- **Handy:** Firmen, die nur die Werbe-ID kennen, finden mit Name und Anschrift nichts. Ein Brief hilft dort nicht.
+  Besser App-Tracking abschalten und die Werbe-ID löschen (iPhone: Datenschutz & Sicherheit, Tracking).
 
 Bei den Robinsonlisten gleichen Firmen freiwillig ab. Ein Widerspruch direkt bei der Firma ist verbindlich.
 

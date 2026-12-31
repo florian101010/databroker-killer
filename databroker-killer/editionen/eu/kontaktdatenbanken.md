@@ -7,22 +7,23 @@ US-Anschrift. Dorthin nur schreiben, wenn die Person sich dort selbst gefunden h
 **Vorgehen:** Erst Auskunft mit Name und einer E-Mail-Adresse, keine Anschrift, keine Telefonnummer. Nur bei einem
 Treffer den Löschbrief als Antwort in derselben Unterhaltung. So lernt eine Firma ohne Daten möglichst wenig.
 
-Stand 31.12.2026, Quelle Delistd (MIT). Dort zuletzt im Dezember 2026 geprüft, soweit nicht anders vermerkt.
-Webseiten beim Erstellen nicht geöffnet, vor dem Versand prüfen.
+Stand 31.12.2026, Quelle Delistd (MIT), abgeglichen mit f-ck_data_brokers (MIT) und den dort enthaltenen
+US-Händlerregistern. Dort zuletzt im Dezember 2026 geprüft, soweit nicht anders vermerkt. Webseiten beim Erstellen
+nicht geöffnet, vor dem Versand prüfen.
 
 | Firma | Empfänger | Eigene Abmeldeseite | Hinweis |
 |---|---|---|---|
 | RocketReach | privacy@rocketreach.co | rocketreach.co/remove-profile | |
 | Lusha | privacy@lusha.com | lusha.com/privacy-center/request-removal | |
-| ContactOut | support@contactout.com | contactout.com/optout | |
+| ContactOut | support@contactout.com | contactout.com/optout | Formular bevorzugen |
 | People Data Labs | privacy@peopledatalabs.com | privacy.peopledatalabs.com | Beliefert viele andere Dienste, deshalb zuerst. |
 | Cognism | privacy@cognism.com | | |
 | Kaspr | privacy@kaspr.io | | Frankreich |
 | Hunter | privacy@hunter.io | hunter.io/claim | |
 | 6sense | datasubjectrequests@6sense.com | 6sense.com/privacy-center | |
 | SignalHire | support@signalhire.com | signalhire.com/opt-out | geprüft November 2026 |
-| Apollo.io | privacy@apollo.io | | nur aus der Liste von Drop It, nicht gegengeprüft |
-| ZoomInfo | Formular | zoominfo.com/trust-center/privacy-request | E-Mail-Adresse laut Delistd unbestätigt |
+| Apollo.io | privacy@apollo.io | apollo.io/privacy-policy/remove | Beides steht auch im US-Händlerregister |
+| ZoomInfo | privacy@zoominfo.com | zoominfo.com/trust-center/privacy-request | Adresse aus dem US-Händlerregister, laut Delistd unbestätigt. Formular bevorzugen. |
 | LiveRamp | privacy.de@liveramp.com | liveramp.com/privacy | Werbedaten, geprüft Oktober 2026 |
 
 **Gesichtersuche:** Clearview AI (clearview.ai/privacy-and-requests) und PimEyes (pimeyes.com/en/opt-out-request-form)
@@ -93,3 +94,17 @@ Kind regards,
 
 Reference: DABRO-EU-XXXXXX
 ```
+
+## Kurze Antworten auf Ausflüchte
+
+Wie Brief 5 in `editionen/de/briefe.md`, mit Anrede, Gruß, Kennung und dem Aktenzeichen der Firma.
+
+- **Nur ein Teil bestätigt:** “You confirmed erasure only for [item]. My request covers all personal data about me,
+  including [missing item]. Please confirm erasure and suppression for that as well.”
+- **Nur nach der E-Mail gesucht:** “Please search by my name as well as my email address and tell me the result.”
+- **Nur Opt-out, keine Löschung:** “Thank you for the opt-out. Please also confirm that you have erased the remaining
+  data, or give me your reasons for keeping it (Article 12(4) GDPR).”
+- **Formular verlangt:** “I submitted my request by email. The GDPR does not prescribe a form. Please process it
+  here.”
+- **DSGVO gelte nicht:** “I live in [Germany], and you offer data about people in the EU. Please explain why you
+  believe Article 3(2) GDPR does not apply.”

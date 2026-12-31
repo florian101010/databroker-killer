@@ -1,11 +1,11 @@
 # Briefe auf Deutsch
 
 Platzhalter in eckigen Klammern ersetzen, leere Zeilen streichen, nichts erfinden. Reiner Text ohne Formatierung.
-Anschrift nur, wenn die Firmenliste sie vorsieht. Zeilenumbrüche mitten im Satz beim Einsetzen entfernen, sie
-dienen nur der Lesbarkeit dieser Datei.
+Anschrift nur, wenn die Firmenliste sie vorsieht. Zeilenumbrüche mitten im Satz beim Einsetzen entfernen, sie dienen
+nur der Lesbarkeit dieser Datei.
 
-Inhalt: 1 Löschung und Werbesperre, 2 Auskunft, 3 Erinnerung, 4 Antwort auf Ausweisverlangen,
-5 Antwort auf Ausflüchte, 6 Beschwerde, 7 Eintrag in einem Verzeichnis, 8 Falscher oder zu alter Eintrag bei einer Auskunftei
+Inhalt: 1 Löschung und Werbesperre, 2 Auskunft, 3 Erinnerung, 4 Antwort auf Ausweisverlangen, 5 Antwort auf
+Ausflüchte, 6 Beschwerde, 7 Eintrag in einem Verzeichnis, 8 Falscher oder zu alter Eintrag bei einer Auskunftei
 
 ## 1 Löschung und Werbesperre (Adresshändler)
 
@@ -47,9 +47,10 @@ Mit freundlichen Grüßen
 Kennung: DABRO-DE-XXXXXX
 ```
 
-- Verlangt die Firmenliste die E-Mail zur Suche (Gewinnspiele), den Satz zur E-Mail-Adresse durch `E-Mail: […]` ersetzen.
-- Läuft gerade ein Nachsendeauftrag, bei Deutsche Post Adress ergänzen: „Mein laufender Nachsendeauftrag ist davon nicht
-  betroffen und soll unverändert weiterlaufen.“ Vorher die Person fragen.
+- Verlangt die Firmenliste die E-Mail zur Suche (Gewinnspiele), den Satz zur E-Mail-Adresse durch `E-Mail: […]`
+  ersetzen.
+- Läuft gerade ein Nachsendeauftrag, bei Deutsche Post Adress ergänzen: „Mein laufender Nachsendeauftrag ist davon
+  nicht betroffen und soll unverändert weiterlaufen.“ Vorher die Person fragen.
 
 ## 2 Auskunft (Auskunfteien, unbekannte Herkunft)
 
@@ -124,28 +125,31 @@ Den zweiten Absatz bei einer reinen Auskunft weglassen.
 
 ## 5 Antwort auf Ausflüchte
 
-Einen oder mehrere passende Absätze nehmen und an den Fall anpassen, mit Anrede, Gruß, Kennung und dem Aktenzeichen der Firma, falls sie eines genannt hat.
+Einen oder mehrere passende Absätze nehmen und an den Fall anpassen, mit Anrede, Gruß, Kennung und dem Aktenzeichen
+der Firma, falls sie eines genannt hat.
 
 - **„Bitte nutzen Sie unser Formular.“** „Mein Antrag ist mit meiner E-Mail eingegangen. Die DSGVO schreibt keine
-  bestimmte Form vor. Bitte bearbeiten Sie ihn auf diesem Weg.“ Ist das Formular harmlos und ohne neue Angaben, sag der
-  Person, dass es oft schneller geht.
+  bestimmte Form vor. Bitte bearbeiten Sie ihn auf diesem Weg.“ Ist das Formular harmlos und ohne neue Angaben, sag
+  der Person, dass es oft schneller geht.
 - **„Wir sind nur Auftragsverarbeiter.“** „Bitte nennen Sie mir den Verantwortlichen mit Kontaktdaten und leiten Sie
-  meinen Antrag dorthin weiter. Soweit Sie Daten über mich in eigener Verantwortung speichern, gilt er auch für Sie.“ Hat
-  die Firma schon weitergeleitet: „Bitte teilen Sie mir mit, an wen und wann.“
+  meinen Antrag dorthin weiter. Soweit Sie Daten über mich in eigener Verantwortung speichern, gilt er auch für Sie.“
+  Hat die Firma schon weitergeleitet: „Bitte teilen Sie mir mit, an wen und wann.“
 - **„Wir haben ein berechtigtes Interesse.“** „Gegen Direktwerbung kann ich nach Art. 21 Abs. 2 und 3 DSGVO ohne
   Begründung widersprechen. Eine Interessenabwägung findet dabei nicht statt.“ Nicht bei Auskunfteien.
-- **„Die Daten sind öffentlich.“** „Auch öffentlich zugängliche Daten sind personenbezogene Daten. Mein Widerspruch und
-  mein Löschantrag gelten auch dafür.“
-- **Nur ein Teil bestätigt.** „Sie bestätigen die Löschung nur für [genannte Angabe]. Mein Antrag gilt für alle Daten über
-  mich, auch zu [fehlende Angabe aus dem ersten Brief]. Bitte bestätigen Sie die Löschung und die Werbesperre auch dafür.“
-- **Nur nach der E-Mail gesucht.** „Bitte suchen Sie nicht nur nach meiner E-Mail-Adresse, sondern auch nach dem Namen und
-  allen Anschriften aus meinem Antrag, und teilen Sie mir das Ergebnis mit.“
-- **Werbung gesperrt, von Löschung keine Rede.** „Vielen Dank für die Werbesperre. Bitte bestätigen Sie auch, dass Sie die
-  übrigen Daten über mich gelöscht haben, oder nennen Sie mir die Gründe, falls Sie sie behalten (Art. 12 Abs. 4 DSGVO).“
-- **Nur Kategorien statt Namen der Empfänger.** „Ich hatte nach den konkreten Empfängern gefragt. Bitte nennen Sie sie mir
-  namentlich (Art. 15 Abs. 1 Buchst. c DSGVO, EuGH, Urteil vom 12.01.2023, C-154/21).“
-- **„Wir haben gelöscht“, aber ohne Herkunft.** „Vielen Dank für die Löschung. Offen sind noch die Herkunft der Daten und
-  die Empfänger, nach denen ich vor der Löschung gefragt hatte.“ Das lohnt nur, wenn die Person es wissen will.
+- **„Die Daten sind öffentlich.“** „Auch öffentlich zugängliche Daten sind personenbezogene Daten. Mein Widerspruch
+  und mein Löschantrag gelten auch dafür.“
+- **Nur ein Teil bestätigt.** „Sie bestätigen die Löschung nur für [genannte Angabe]. Mein Antrag gilt für alle Daten
+  über mich, auch zu [fehlende Angabe aus dem ersten Brief]. Bitte bestätigen Sie die Löschung und die Werbesperre
+  auch dafür.“
+- **Nur nach der E-Mail gesucht.** „Bitte suchen Sie nicht nur nach meiner E-Mail-Adresse, sondern auch nach dem Namen
+  und allen Anschriften aus meinem Antrag, und teilen Sie mir das Ergebnis mit.“
+- **Werbung gesperrt, von Löschung keine Rede.** „Vielen Dank für die Werbesperre. Bitte bestätigen Sie auch, dass Sie
+  die übrigen Daten über mich gelöscht haben, oder nennen Sie mir die Gründe, falls Sie sie behalten (Art. 12 Abs. 4
+  DSGVO).“
+- **Nur Kategorien statt Namen der Empfänger.** „Ich hatte nach den konkreten Empfängern gefragt. Bitte nennen Sie sie
+  mir namentlich (Art. 15 Abs. 1 Buchst. c DSGVO, EuGH, Urteil vom 12.01.2023, C-154/21).“
+- **„Wir haben gelöscht“, aber ohne Herkunft.** „Vielen Dank für die Löschung. Offen sind noch die Herkunft der Daten
+  und die Empfänger, nach denen ich vor der Löschung gefragt hatte.“ Das lohnt nur, wenn die Person es wissen will.
 
 ## 6 Beschwerde an die Aufsichtsbehörde
 
@@ -174,8 +178,8 @@ Mit freundlichen Grüßen
 [Vor- und Nachname, Anschrift, E-Mail]
 ```
 
-Nur Daten einsetzen, die im Postfach belegt sind. In den Anlagen schwärzt die Person, was die Behörde nicht braucht, zum
-Beispiel Kontostände oder Scorewerte.
+Nur Daten einsetzen, die im Postfach belegt sind. In den Anlagen schwärzt die Person, was die Behörde nicht braucht,
+zum Beispiel Kontostände oder Scorewerte.
 
 ## 7 Eintrag in einem Verzeichnis oder einer Personensuche
 
@@ -203,8 +207,9 @@ Mit freundlichen Grüßen
 Kennung: DABRO-DE-XXXXXX
 ```
 
-Nur angeben, was im Eintrag schon steht. Den Grund nennt die Person, nicht erfinden. Nach der Bestätigung die Seite selbst
-ansehen. Suchmaschinen zeigen alte Treffer noch eine Weile, Google hat dafür das Werkzeug „Veraltete Inhalte entfernen“.
+Nur angeben, was im Eintrag schon steht. Den Grund nennt die Person, nicht erfinden. Nach der Bestätigung die Seite
+selbst ansehen. Suchmaschinen zeigen alte Treffer noch eine Weile, Google hat dafür das Werkzeug „Veraltete Inhalte
+entfernen“.
 
 ## 8 Falscher oder zu alter Eintrag bei einer Auskunftei
 

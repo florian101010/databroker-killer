@@ -49,3 +49,25 @@ Gefragt wurde: Was könnte eine böswillige Mail, eine falsche Firma oder ein La
 
 **Fehlte noch etwas?** Ja: Schutz für Menschen mit Auskunftssperre oder nach Stalking. Ihre aktuelle Anschrift kommt in
 keinen Brief. Außerdem Regeln für Anhänge, fremde Daten in einer Auskunft und das Schwärzen bei Beschwerden.
+
+## Runde 4: Verständlichkeit, Auslöser und Gesamtbild (31.12.2026)
+
+| Befund | Änderung |
+|---|---|
+| Telefonbuch, Personensuche und Kontaktdatenbanken standen im Skill, aber nicht in seiner Beschreibung. Claude hätte ihn dafür womöglich nicht geladen. | Auslöser ergänzt, dazu eine klare Abgrenzung zu Newslettern und Nutzerkonten |
+| Drei Adressen internationaler Firmen fehlten oder waren unbelegt. | Mit den US-Händlerregistern abgeglichen und die Herkunft genannt |
+| Folgebriefe gab es nur auf Deutsch. | Englische Kurzfassungen ergänzt |
+| Zeilen waren nach drei Runden ausgefranst. | Neu umbrochen, Wortlaut unverändert |
+
+**Fehlte noch etwas?** Ja: eine kurze Bilanz, die zeigt, was die Anträge gebracht haben. Außerdem prüft jetzt
+`scripts/pruefen.py` Verweise, Tabellen, doppelte Empfänger und den Gmail-Filter. Vier absichtlich eingebaute Fehler hat es
+gefunden.
+
+**Bewusst nicht gebaut:** Formulare automatisch ausfüllen (widerspricht „kein Versand ohne Ja“ und bricht oft) und eine
+eigene Statusdatei (der Stand steht im Postfach und bleibt so privat).
+
+## Was offen bleibt
+
+- Labels und Filter sind an keinem echten Postfach getestet. Es ging auch noch kein Brief raus.
+- Nach den Runden 3 und 4 liefen die Testfälle nicht erneut. `auskunftei` und `stand-und-fristen` liefen noch nie unabhängig.
+- Gesetze und Urteile sind über Suchergebnisse geprüft, nicht im amtlichen Volltext.
