@@ -71,8 +71,8 @@ paste replies yourself. Black out access codes, ID numbers and other people's da
 
 You need Claude with code execution turned on (“Settings” > “Capabilities”). Gmail is recommended, but not required.
 
-1. **Pack.** Pack the folder [`databroker-killer/`](databroker-killer) as a ZIP. The folder itself has to be at the top level of the ZIP.
-   To leave out the test cases: `zip -r databroker-killer.zip databroker-killer -x '*/evals/*'`
+1. **Download.** Get the ready-made [`databroker-killer.zip`](https://github.com/florian101010/databroker-killer/releases/latest/download/databroker-killer.zip).
+   Do not unpack it. You can also pack it yourself: `zip -r databroker-killer.zip databroker-killer -x '*/evals/*'`
 2. **Upload.** In Claude, “Plugins” > “Add” > “Upload plugin”. If your sidebar still shows “Customize”, go there to
    “Skills” > “+” > “Create skill” > “Upload a skill” ([guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude)).
 3. **Connect Gmail.** As a connector in Claude. Without Gmail you get the letters as text. The skill asks before every
