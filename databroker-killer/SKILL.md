@@ -201,7 +201,8 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
    senden?“
 8. **Entwürfe anlegen**, auch wenn „senden“ freigegeben ist, und erst jetzt fehlende Labels. So bleibt das Postfach
    unberührt, bis die Person zugestimmt hat. Fehler einzeln nennen. Lehnt Gmail die Labels wegen fehlender
-   Berechtigung ab, ohne sie weitermachen (siehe `references/gmail-labels.md`, „Rechte und Aufräumen“).
+   Berechtigung ab, weitermachen und die Wahl anbieten: ohne Labels oder Gmail neu verbinden (siehe
+   `references/gmail-labels.md`, „Rechte und Aufräumen“).
 9. **Zurücklesen.** Jeden Entwurf öffnen: richtiger Empfänger, gleiche Kennung im Betreff und am Ende, keine eckigen
    Klammern außer um die Kennung. Fehler beheben und erneut lesen.
 10. **Senden**, nur wenn freigegeben, höchstens 20 am Tag. Unmittelbar vor jedem Versand, auch eines alten Entwurfs,

@@ -82,6 +82,8 @@ You need Claude with code execution turned on (“Settings” > “Capabilities�
 3. **Connect Gmail.** As a connector in Claude. Without Gmail you get the letters as text. The skill asks before every
    send. If you want Claude to enforce that as well, set sending to “Always ask” under “Permissions” of the connector and
    do not use Auto mode. Not every account has this setting.
+   **The coloured labels** need a permission of their own. If it is missing, disconnect Gmail in Claude, connect it again
+   and tick all permissions at Google. Or carry on without labels, the requests work just the same.
 4. **Start** with the sentence above. If Claude does not react to it, check in the same list that the skill is switched
    on, and name it: “Use Databroker-Killer.”
 

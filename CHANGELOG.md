@@ -5,7 +5,7 @@ Aufbau nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Nummern na
 ## Unveröffentlicht
 
 - Grafiken im README: farbige Überschriften auf dem iPhone scharf, Abstand zum folgenden Text
-- Fehlt Gmail die Berechtigung für Labels, läuft der Antrag trotzdem weiter, mit Hinweis zum Neuverbinden
+- Fehlt Gmail die Berechtigung für Labels, läuft der Antrag trotzdem weiter. Du wählst: ohne Labels oder Gmail neu verbinden
 - Labels entstehen erst nach der Freigabe, zusammen mit den Entwürfen
 - Name, Anschrift und Gmail-Konto aus den eigenen Projektanweisungen werden nicht erneut abgefragt
 

@@ -80,6 +80,8 @@ Du brauchst Claude mit eingeschalteter Codeausführung („Settings“ > „Capa
 3. **Gmail verbinden.** Als Connector in Claude. Ohne Gmail bekommst du die Briefe als Text. Der Skill fragt vor jedem
    Versand. Soll Claude zusätzlich technisch nachfragen, stell beim Connector unter „Permissions“ das Senden auf „Always
    ask“ und nutze nicht den Auto-Modus. Diese Einstellung hat nicht jedes Konto.
+   **Für die farbigen Labels** braucht Claude eine eigene Berechtigung. Fehlt sie, trenn Gmail in Claude, verbinde es neu
+   und hak bei Google alle Berechtigungen an. Oder du machst ohne Labels weiter, die Anträge laufen genauso.
 4. **Loslegen** mit dem Satz von oben. Reagiert Claude nicht darauf, prüf in derselben Liste, ob der Skill
    eingeschaltet ist, und nenn ihn beim Namen: „Nutze den Databroker-Killer.“
 
