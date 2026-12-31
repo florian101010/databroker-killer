@@ -1,0 +1,162 @@
+# Briefe auf Deutsch
+
+Platzhalter in eckigen Klammern ersetzen, leere Zeilen streichen, nichts erfinden. Reiner Text ohne Formatierung.
+Anschrift nur, wenn die Firmenliste sie vorsieht.
+
+Inhalt: 1 Löschung und Werbesperre, 2 Auskunft, 3 Erinnerung, 4 Antwort auf Ausweisverlangen,
+5 Antwort auf Ausflüchte, 6 Beschwerde
+
+## 1 Löschung und Werbesperre (Adresshändler)
+
+Betreff: `Werbewiderspruch und Löschung nach DSGVO [DABRO-DE-XXXXXX]`
+
+```
+Sehr geehrte Damen und Herren,
+
+ich mache als betroffene Person meine Rechte nach der Datenschutz-Grundverordnung (DSGVO) geltend.
+
+1. Ich widerspreche nach Art. 21 Abs. 2 DSGVO der Verarbeitung meiner Daten für Direktwerbung einschließlich
+Profiling. Dazu gehören auch Verkauf, Vermietung und jede andere Weitergabe für Werbezwecke. Soweit Sie sich auf eine
+Einwilligung stützen, widerrufe ich sie nach Art. 7 Abs. 3 DSGVO.
+
+2. Bitte teilen Sie mir vor der Löschung mit, welche Daten Sie über mich gespeichert haben, woher sie stammen und
+welchen konkreten Empfängern Sie sie offengelegt haben (Art. 15 Abs. 1 DSGVO).
+
+3. Löschen Sie danach alle Daten über mich (Art. 17 Abs. 1 DSGVO, insbesondere Buchst. c), und teilen Sie die
+Löschung den Empfängern mit (Art. 19 DSGVO).
+
+4. Nehmen Sie mich in Ihre Werbesperrliste auf, damit meine Daten nicht erneut in Ihren Bestand gelangen. Bewahren
+Sie dafür nur das unbedingt Notwendige auf und nutzen Sie es ausschließlich für die Sperre.
+
+Angaben zur Zuordnung, bitte nur für diesen Antrag verwenden:
+Name: [Vor- und Nachname]
+Anschrift: [Straße Hausnummer, PLZ Ort]
+[Frühere Anschrift: …]
+
+Bitte löschen oder ändern Sie keine Daten von Personen mit demselben Namen.
+
+Bitte antworten Sie mir innerhalb eines Monats nach Eingang (Art. 12 Abs. 3 DSGVO) per E-Mail. Falls Sie den Antrag
+ganz oder teilweise ablehnen, nennen Sie mir bitte die Gründe (Art. 12 Abs. 4 DSGVO). Falls Sie keine Daten über mich
+gespeichert haben, genügt eine kurze Bestätigung samt Aufnahme in die Sperrliste.
+
+Mit freundlichen Grüßen
+[Vor- und Nachname]
+
+Kennung: DABRO-DE-XXXXXX
+```
+
+## 2 Auskunft (Auskunfteien, unbekannte Herkunft)
+
+Betreff: `Auskunft nach Art. 15 DSGVO [DABRO-DE-XXXXXX]`
+
+```
+Sehr geehrte Damen und Herren,
+
+bitte erteilen Sie mir nach Art. 15 DSGVO kostenlos Auskunft, ob Sie Daten über mich verarbeiten, und senden Sie mir
+eine vollständige Kopie. Ich möchte insbesondere wissen:
+
+- welche Daten Sie gespeichert haben, einschließlich berechneter Werte,
+- zu welchen Zwecken und auf welcher Rechtsgrundlage,
+- woher die Daten stammen,
+- welchen konkreten Empfängern Sie sie offengelegt haben,
+- wie lange Sie sie speichern,
+- ob es eine automatisierte Entscheidung oder ein Profiling gibt und nach welcher Logik.
+
+Ich beantrage ausdrücklich kein kostenpflichtiges Produkt und keine Löschung.
+
+Angaben zur Zuordnung, bitte nur für diesen Antrag verwenden:
+Name: [Vor- und Nachname]
+Anschrift: [Straße Hausnummer, PLZ Ort]
+[Geburtsdatum: nur wenn die Firmenliste es nennt]
+
+Bitte antworten Sie innerhalb eines Monats nach Eingang (Art. 12 Abs. 3 DSGVO). Die Kopie können Sie mir per Post an
+die genannte Anschrift senden.
+
+Mit freundlichen Grüßen
+[Vor- und Nachname]
+
+Kennung: DABRO-DE-XXXXXX
+```
+
+## 3 Erinnerung (einmal, als Antwort in derselben Unterhaltung)
+
+```
+Sehr geehrte Damen und Herren,
+
+am [Versanddatum] habe ich Ihnen den unten stehenden Antrag nach der DSGVO gesendet. Die Frist von einem Monat nach
+Art. 12 Abs. 3 DSGVO ist am [Fristende] abgelaufen. [Eine inhaltliche Antwort liegt mir nicht vor. / Ihre Nachricht vom
+[Datum] beantwortet den Antrag nicht, weil [Grund].]
+
+Bitte holen Sie die Antwort bis zum [heute + 14 Tage] nach. Andernfalls werde ich mich bei der zuständigen
+Datenschutzaufsichtsbehörde beschweren (Art. 77 DSGVO).
+
+Mit freundlichen Grüßen
+[Vor- und Nachname]
+
+Kennung: DABRO-DE-XXXXXX
+```
+
+## 4 Antwort auf ein Ausweisverlangen
+
+```
+Sehr geehrte Damen und Herren,
+
+zusätzliche Angaben zur Identität dürfen Sie nach Art. 12 Abs. 6 DSGVO nur bei begründeten Zweifeln verlangen. Bitte
+teilen Sie mir mit, worauf sich Ihre Zweifel stützen. Name und Anschrift liegen Ihnen vor. Sie können Ihre Antwort
+gern per Post an diese Anschrift senden, damit erreicht sie nur mich.
+
+Für den Widerspruch gegen Direktwerbung ist ein Ausweis nach meiner Auffassung nicht erforderlich. Bitte setzen Sie die
+Werbesperre daher sofort um.
+
+Mit freundlichen Grüßen
+[Vor- und Nachname]
+
+Kennung: DABRO-DE-XXXXXX
+```
+
+Den zweiten Absatz bei einer reinen Auskunft weglassen.
+
+## 5 Antwort auf Ausflüchte
+
+Einen Absatz auswählen, mit Anrede, Gruß und Kennung wie oben.
+
+- **„Bitte nutzen Sie unser Formular.“** „Mein Antrag ist mit meiner E-Mail eingegangen. Die DSGVO schreibt keine
+  bestimmte Form vor. Bitte bearbeiten Sie ihn auf diesem Weg.“ Ist das Formular harmlos und ohne neue Angaben, sag der
+  Person, dass es oft schneller geht.
+- **„Wir sind nur Auftragsverarbeiter.“** „Bitte nennen Sie mir den Verantwortlichen mit Kontaktdaten und leiten Sie
+  meinen Antrag dorthin weiter.“
+- **„Wir haben ein berechtigtes Interesse.“** „Gegen Direktwerbung kann ich nach Art. 21 Abs. 2 und 3 DSGVO ohne
+  Begründung widersprechen. Eine Interessenabwägung findet dabei nicht statt.“ Nicht bei Auskunfteien.
+- **„Die Daten sind öffentlich.“** „Auch öffentlich zugängliche Daten sind personenbezogene Daten. Mein Widerspruch und
+  mein Löschantrag gelten auch dafür.“
+- **„Wir haben gelöscht“, aber ohne Herkunft.** „Vielen Dank für die Löschung. Offen sind noch die Herkunft der Daten und
+  die Empfänger, nach denen ich vor der Löschung gefragt hatte.“ Das lohnt nur, wenn die Person es wissen will.
+
+## 6 Beschwerde an die Aufsichtsbehörde
+
+Viele Behörden haben ein Online-Formular, das geht meist am schnellsten. Der Text passt für beides.
+
+Betreff: `Beschwerde nach Art. 77 DSGVO gegen [Firma]`
+
+```
+Sehr geehrte Damen und Herren,
+
+ich beschwere mich nach Art. 77 DSGVO über:
+[Firma, Anschrift]
+
+Sachverhalt:
+- [Datum]: Antrag nach Art. [15 / 17 und 21] DSGVO per E-Mail an [Adresse].
+- [Datum]: [Eingangsbestätigung / keine Reaktion / Ablehnung mit der Begründung …].
+- [Datum]: Erinnerung mit Frist bis [Datum].
+- Bis heute: [keine inhaltliche Antwort / keine Löschung / …].
+
+Aus meiner Sicht verstößt die Firma gegen Art. 12 Abs. 3 [und Art. 15 / 17 / 21] DSGVO. Ich bitte Sie, den Vorgang zu
+prüfen, auf die Erfüllung meines Antrags hinzuwirken und mich über das Ergebnis zu unterrichten.
+
+Anlagen: Antrag, Erinnerung, bisherige Antworten
+
+Mit freundlichen Grüßen
+[Vor- und Nachname, Anschrift, E-Mail]
+```
+
+Nur Daten einsetzen, die im Postfach belegt sind.

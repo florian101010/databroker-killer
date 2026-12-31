@@ -1,0 +1,56 @@
+# Gmail: Kennung und Labels
+
+Ziel: Im Postfach ist auf einen Blick zu sehen, welche Post durch diesen Skill läuft und wo die Person dran ist.
+
+## Kennung
+
+`DABRO-<Edition>-<6 Zeichen>`, zum Beispiel `DABRO-DE-7K2MPA`. Zeichen aus `ABCDEFGHJKLMNPQRSTUVWXYZ23456789`, zufällig,
+je Firma neu, im Betreff und am Briefende. Die Edition steht für das Recht, auf das sich der Brief stützt, nicht für den
+Sitz der Firma. Die Kennung verrät der Firma nichts und kommt in normaler Post nicht vor.
+
+## Labels
+
+| Label | Farbe | Bedeutung |
+|---|---|---|
+| `Databroker` | Blau | Gehört zu diesem Skill. Bleibt immer dran. |
+| `Databroker/Wartet` | Gelb | Gesendet, die Firma ist dran. |
+| `Databroker/Du bist dran` | Rot | Die Person muss etwas entscheiden oder tun. |
+| `Databroker/Beschwerde` | Lila | Beschwerde vorbereitet oder eingereicht. |
+| `Databroker/Erledigt` | Grün | Ausdrücklich bestätigt oder keine Daten vorhanden. |
+
+Jede Unterhaltung trägt `Databroker` und höchstens **ein** Statuslabel. Beim Wechsel das neue setzen und das alte
+entfernen. Die Edition steht schon in der Kennung und braucht kein eigenes Label. Suche dafür: `"DABRO-DE"`.
+
+## Drei Wege, damit nichts fehlt
+
+1. **Beim Schreiben.** Direkt nach dem Anlegen eines Entwurfs oder nach dem Senden `Databroker` an die ganze
+   Unterhaltung hängen (`label_thread`), nach dem Senden auch `Databroker/Wartet`. Laut Connector gilt das auch für
+   spätere Mails derselben Unterhaltung. Klappt es bei einem Entwurf nicht, beim nächsten Lauf nachholen.
+2. **Gmail-Filter.** Er hängt `Databroker` an eingehende Mails mit der Kennung, sofort und ohne Claude, auch wenn die Firma
+   eine neue Unterhaltung beginnt. Der Connector kann keine Filter anlegen, das macht die Person einmal selbst.
+3. **Beim Prüfen.** Antworten ohne Kennung findet nur dieser Schritt: je offener Firma nach Absenderdomain seit dem
+   Versand suchen. Bei eindeutigem Bezug zum Antrag labeln. Werbung, Rechnungen oder Kontomails derselben Firma nicht.
+
+Das Statuslabel ändert sich nur, wenn der Skill läuft. Wer es aktuell halten will, nutzt die geplante Prüfung.
+
+## Filter einrichten (einmal je Gmail-Konto, am Computer)
+
+Von Hand: Suchfeld, Symbol für Suchoptionen, dann
+
+| Feld | Eintrag |
+|---|---|
+| Enthält die Wörter | `"DABRO-DE" OR "DABRO-EU" OR "DABRO-US"` |
+| Danach „Filter erstellen“ | |
+| Label anwenden | `Databroker` |
+| Nie als Spam einstufen | ankreuzen |
+
+Alles andere leer lassen. Alternativ `assets/gmail-filter.xml` importieren: Einstellungen, „Filter und blockierte
+Adressen“, „Filter importieren“. Vorher das Label `Databroker` anlegen.
+
+Prüfen: Die Person schickt sich selbst von einer anderen Adresse eine Mail mit `DABRO-DE-TEST22` im Betreff. Trägt sie das
+Label, passt alles. Den Filter nicht auf Absenderdomains erweitern, sonst landet auch normale Post dieser Firmen darin.
+
+## Rechte und Aufräumen
+
+Labels anlegen und setzen gehört zum Auftrag und braucht keine Rückfrage je Mail. Nur Labels unter `Databroker` anfassen,
+keine fremden. Nichts archivieren, löschen oder als gelesen markieren. Bei mehreren Gmail-Konten nur im gewählten Konto.
