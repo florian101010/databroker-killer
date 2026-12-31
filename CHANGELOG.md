@@ -4,6 +4,10 @@ Aufbau nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Nummern na
 
 ## Unveröffentlicht
 
+## [0.1.1] - 2026-12-31
+
+Erste Fassung, mit der echte Anträge verschickt wurden. Antworten stehen noch aus.
+
 - Grafiken im README: farbige Überschriften auf dem iPhone scharf, Abstand zum folgenden Text
 - Fehlt Gmail die Berechtigung für Labels, läuft der Antrag trotzdem weiter. Du wählst: ohne Labels oder Gmail neu verbinden
 - Labels entstehen erst nach der Freigabe, zusammen mit den Entwürfen
