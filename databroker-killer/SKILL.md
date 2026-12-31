@@ -83,8 +83,10 @@ Lies nur, was der Schritt braucht.
   zählt nur eine ausdrückliche Bestätigung, deren Herkunft nach `references/antworten.md` passt und die alles abdeckt, was
   verlangt war: Löschung und Sperre, beim reinen Werbestopp nur die Sperre. Fehlt nur Herkunft oder Empfänger, ist es erledigt mit offener Frage.
 - **Nichts zusätzlich ablegen.** Schreib Anschrift, Geburtsdatum oder Status nicht in diesen Skill, in ein Repo, in
-  Notizen oder ins Gedächtnis von Claude. Frag die Angaben je Sitzung ab. In Entwürfen und in der Antwort an die
-  Person selbst dürfen sie stehen. Sag vor dem ersten Zugriff auf Gmail einmal: Was du dort liest, wird im Chat
+  Notizen oder ins Gedächtnis von Claude. Frag die Angaben je Sitzung ab. Hat die Person sie selbst in
+  die Anweisungen ihres Claude-Projekts geschrieben, nimm sie von dort und frag nicht noch einmal. Vor jeder Freigabe
+  sieht sie diese Angaben im Brief. Im Schutzfall gilt das nicht. In Entwürfen und in der Antwort an die Person selbst
+  dürfen sie stehen. Sag vor dem ersten Zugriff auf Gmail einmal: Was du dort liest, wird im Chat
   verarbeitet und mit ihm gespeichert. Bei heiklen Fällen ergänzen: Ist in Claude das Gedächtnis eingeschaltet, kann
   daraus auch eine Zusammenfassung entstehen. Abschalten lässt es sich in den Einstellungen.
 
@@ -168,8 +170,8 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
 2. **Klären.** Erst jetzt steht fest, was die Firmen brauchen. Frag gesammelt nur, was dafür fehlt: Name und je
    nach Liste die aktuelle Anschrift oder eine E-Mail-Adresse. Ist Gmail verbunden, auch welches Konto antworten soll,
    bei mehreren nicht raten. Frühere Anschriften nur, wenn die Person sie von sich aus angeben will.
-3. **Gmail vorbereiten und Bestand prüfen.** Erst wenn das Konto feststeht: `references/gmail-labels.md` lesen,
-   fehlende Labels anlegen, beim ersten Mal den Filter erklären. Er darf fehlen, dann findet erst Ablauf B Antworten
+3. **Gmail vorbereiten und Bestand prüfen.** Erst wenn das Konto feststeht: `references/gmail-labels.md` lesen
+   und beim ersten Mal den Filter erklären. Er darf fehlen, dann findet erst Ablauf B Antworten
    in neuen Unterhaltungen. Such im Postfach samt Gesendet nach `"DABRO-DE"`, `"DABRO-EU"` und nach Mails an die
    Empfängeradresse der Firma. Entwürfe tauchen in der normalen Suche nicht auf, dafür die Entwurfsliste mit derselben
    Kennung durchsuchen. Wer schon einen offenen Antrag hat, bekommt keinen zweiten Erstantrag, sonst laufen zwei Fristen
@@ -197,7 +199,9 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
    nicht, gilt die Sperre nur für Firmen, die dich schon kennen.“ Lehnt sie ab, den Brief nach der Regel „Keine Sperre
    ohne Treffer“ in `editionen/de/briefe.md` ändern. Dann fragen: „Soll ich Entwürfe anlegen (empfohlen) oder
    senden?“
-8. **Entwürfe anlegen**, auch wenn „senden“ freigegeben ist. Fehler einzeln nennen.
+8. **Entwürfe anlegen**, auch wenn „senden“ freigegeben ist, und erst jetzt fehlende Labels. So bleibt das Postfach
+   unberührt, bis die Person zugestimmt hat. Fehler einzeln nennen. Lehnt Gmail die Labels wegen fehlender
+   Berechtigung ab, ohne sie weitermachen (siehe `references/gmail-labels.md`, „Rechte und Aufräumen“).
 9. **Zurücklesen.** Jeden Entwurf öffnen: richtiger Empfänger, gleiche Kennung im Betreff und am Ende, keine eckigen
    Klammern außer um die Kennung. Fehler beheben und erneut lesen.
 10. **Senden**, nur wenn freigegeben, höchstens 20 am Tag. Unmittelbar vor jedem Versand, auch eines alten Entwurfs,

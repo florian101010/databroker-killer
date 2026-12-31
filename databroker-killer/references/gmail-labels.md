@@ -28,7 +28,8 @@ entfernen. Die Edition steht schon in der Kennung und braucht kein eigenes Label
    [Gmail-Doku](https://developers.google.com/workspace/gmail/api/guides/labels) nicht. Deshalb nie nur nach dem Label
    suchen und bei jedem Lauf neu an die ganze Unterhaltung setzen.
 2. **Gmail-Filter.** Er hängt `Databroker` an eingehende Mails mit der Kennung, sofort und ohne Claude, auch wenn die
-   Firma eine neue Unterhaltung beginnt. Der Connector kann keine Filter anlegen, das macht die Person einmal selbst.
+   Firma eine neue Unterhaltung beginnt. Den Filter legt die Person einmal selbst an. Bietet
+   der Connector ein Werkzeug dafür, darfst du es nach ihrem Ja mit genau den Werten unten übernehmen.
 3. **Beim Prüfen.** Antworten ohne Kennung findet nur dieser Schritt: je offener Firma nach Absenderdomain seit dem
    Versand suchen, vor dem Öffnen nach Betreff und Datum aussortieren. Bei eindeutigem Bezug zum Antrag labeln. Werbung, Rechnungen oder Kontomails derselben Firma nicht.
 
@@ -55,6 +56,12 @@ das Label, passt alles. Den Filter nicht auf Absenderdomains erweitern, sonst la
 darin.
 
 ## Rechte und Aufräumen
+
+**Fehlt die Berechtigung für Labels,** nicht weiter versuchen und den Antrag nicht aufhalten. Suche und Entwürfe gehen oft
+trotzdem, die Kennung findet alles wieder. Der Person einmal sagen: „Labels gehen gerade nicht, weil Claude dafür
+die Berechtigung fehlt. Das eilt nicht, die Briefe sind davon nicht betroffen. Trenn Gmail bei Gelegenheit in den
+Claude-Einstellungen unter Connectoren, verbinde es neu und hak bei Google alle Berechtigungen an.“ Das ist ein Hinweis,
+nicht der nächste Schritt. Im nächsten Lauf nachholen.
 
 Labels anlegen und setzen gehört zum Auftrag und braucht keine Rückfrage je Mail. Nur Labels unter `Databroker`
 anfassen, keine fremden. Nichts archivieren, löschen oder als gelesen markieren. Bei mehreren Gmail-Konten nur im
