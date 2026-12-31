@@ -12,3 +12,4 @@ Erste Fassung.
 - Ablauf für Personen mit Auskunftssperre oder geheimer Anschrift
 - Ohne Gmail: fertige Briefe zum Kopieren
 - Prüfskript mit Gegenprobe und Testfälle mit erfundenen Postfächern
+- Klare Grenze im Postfach: nur suchen, lesen, eigene Entwürfe, eigene Labels und Versand nach Freigabe

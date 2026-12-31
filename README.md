@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="#einrichten"><strong>Einrichten</strong></a> · <a href="#editionen">Editionen</a> · <a href="#so-läuft-es-ab">Ablauf</a> · <a href="#verglichen-mit-anderen-projekten">Vergleich</a> · <a href="docs/reviews.md">Prüfberichte</a>
+  <a href="#einrichten"><strong>Einrichten</strong></a> · <a href="#alles-bleibt-in-claude-und-deinem-gmail">Vertrauen</a> · <a href="#editionen">Editionen</a> · <a href="#so-läuft-es-ab">Ablauf</a> · <a href="#verglichen-mit-anderen-projekten">Vergleich</a> · <a href="docs/reviews.md">Prüfberichte</a>
 </p>
 
 <p align="center">
@@ -42,6 +42,22 @@ keine merken.
 | **SCHUFA und CRIF**<br>„Was steht über mich drin?“ | Eine kostenlose Datenkopie statt eines Löschbriefs, denn löschen geht dort meist nicht. |
 | **Keine Antwort**<br>„Die melden sich nicht.“ | Eine Erinnerung nach Fristende, danach eine fertige Beschwerde für die zuständige Behörde. |
 
+## Alles bleibt in Claude und deinem Gmail
+
+Der Skill ist eine Anleitung in Textform, die Claude liest. Er nutzt den Gmail-Connector, den du in Claude selbst verbindest
+oder schon verbunden hast. Es kommt kein weiterer Dienst dazu, der dein Postfach sieht.
+
+| Frage | Antwort |
+|---|---|
+| **Wer greift auf mein Postfach zu?** | Nur Claude, über den Gmail-Connector von Claude. Der Skill bringt keinen eigenen Zugang mit. |
+| **Was passiert im Postfach?** | Claude sucht passende Mails, legt Entwürfe an und setzt die Labels unter `Databroker`. Gesendet wird nur, was du freigibst. Deine Mails werden nicht gelöscht, verschoben oder weitergeleitet. |
+| **Muss ich etwas installieren oder ein Passwort eingeben?** | Nein. Kein Programm, kein Server, kein Mailpasswort. Du lädst nur den Skill in Claude hoch. |
+| **Bekommen die Autoren dieses Projekts etwas mit?** | Nein. Der Skill meldet nichts zurück und enthält keine Statistik. |
+| **Was speichert Anthropic?** | Was Claude aus deinen Mails liest, liegt mit im Chat. Löschst du den Chat, wird es laut Anthropic mit gelöscht ([Anthropic zu Gmail](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)). |
+| **Kann ich nachsehen?** | Ja, jede Zeile liegt offen in [`databroker-killer/`](databroker-killer). Nur einige Testfälle enthalten ein kleines Skript, das ihre Beispieldatei kopiert. Es gehört nicht ins ZIP. |
+
+Den Gmail-Connector kannst du in Claude jederzeit trennen. Ohne ihn schreibt der Skill dir die Briefe als Text.
+
 ## Einrichten
 
 Du brauchst Claude mit eingeschalteter Codeausführung („Settings“ > „Capabilities“). Gmail ist empfohlen, aber kein Muss.
@@ -53,13 +69,6 @@ Du brauchst Claude mit eingeschalteter Codeausführung („Settings“ > „Capa
 3. **Gmail verbinden.** Als Connector in Claude. Ohne Gmail bekommst du die Briefe als Text.
 4. **Filter anlegen.** Einmal je Postfach, [Anleitung](databroker-killer/references/gmail-labels.md#filter-einrichten-einmal-je-gmail-konto-am-computer).
 5. **Loslegen** mit dem Satz von oben.
-
-Es gibt kein eigenes Programm, keinen Server und kein gespeichertes Passwort. Der Skill besteht aus Text. Nur einige
-Testfälle enthalten ein kleines Skript, das ihre Beispieldatei kopiert.
-
-**Was mit deinen Mails passiert:** Claude liest die passenden Mails, und Anthropic speichert das Gelesene zusammen mit dem
-Chat. Löschst du den Chat, wird es laut Anthropic mit gelöscht
-([Anthropic zu Gmail](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)).
 
 ## So läuft es ab
 

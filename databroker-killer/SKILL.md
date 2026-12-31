@@ -110,6 +110,9 @@ Die Namen können je nach App anders lauten. Wichtig ist, was sie tun.
 - **Entwurf statt Antwort.** `Gmail:reply`, `Gmail:send_message` und `Gmail:forward` senden sofort. Auch einen
   Folgebrief deshalb mit `Gmail:create_draft` und `replyToMessageId` anlegen und den Empfänger ausdrücklich setzen.
   Sonst geht er womöglich an die Person selbst oder an die Adresse eines fremden Absenders.
+- **Nur das Nötige im Postfach.** Passende Mails suchen und lesen, eigene Entwürfe anlegen oder ändern, die Labels unter
+  `Databroker` setzen und nach Freigabe senden. Mails nie löschen, archivieren, weiterleiten oder als Spam markieren,
+  fremde Entwürfe und Labels nie anfassen. Die Person hat ihr Postfach nur für diese Anträge geöffnet.
 - **Ohne Signatur**, denn darin stehen oft Telefonnummer oder Arbeitgeber.
 - **Adressen nie aus der Trefferliste abschreiben.** Sie kann verändert sein. Die Unterhaltung öffnen und dort
   nachsehen.
@@ -120,6 +123,10 @@ Die Namen können je nach App anders lauten. Wichtig ist, was sie tun.
 - **Kein klarer Auftrag** („Hilfe“, nur der Name des Skills): in höchstens fünf Zeilen sagen, was geht, und nach dem Ziel
   fragen: Daten löschen lassen (empfohlen), herausfinden, woher eine Werbung kommt, die SCHUFA-Datenkopie holen oder den
   Stand prüfen. Noch nichts abfragen und kein Gmail-Werkzeug benutzen.
+- **„Ist das sicher?“, „Wer sieht meine Mails?“:** kurz und ohne Werkzeug antworten. Alles läuft in Claude über den
+  Gmail-Connector, den die Person selbst verbunden hat. Der Skill ist nur eine Textanleitung, ohne eigenen Zugang und
+  ohne Rückmeldung an seine Autoren. Dann sagen, was im Postfach passiert (siehe „Werkzeuge in Gmail“), dass nichts ohne
+  Ja gesendet wird und dass Gelesenes mit dem Chat gespeichert wird.
 - **Nur eine Wissensfrage** („Was bedeutet Art. 15?“): beantworten, kein Gmail-Werkzeug benutzen.
 - **Nur wissen, woher die Daten stammen:** Auskunft (Brief 2) an den Adressgeber oder die genannte Firma. Löschung und
   Sperre danach anbieten, nicht mitschicken.
