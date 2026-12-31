@@ -4,7 +4,7 @@ Platzhalter in eckigen Klammern ersetzen, leere Zeilen streichen, nichts erfinde
 Anschrift nur, wenn die Firmenliste sie vorsieht.
 
 Inhalt: 1 Löschung und Werbesperre, 2 Auskunft, 3 Erinnerung, 4 Antwort auf Ausweisverlangen,
-5 Antwort auf Ausflüchte, 6 Beschwerde
+5 Antwort auf Ausflüchte, 6 Beschwerde, 7 Eintrag in einem Verzeichnis, 8 Falscher oder zu alter Eintrag bei einer Auskunftei
 
 ## 1 Löschung und Werbesperre (Adresshändler)
 
@@ -138,6 +138,8 @@ Den passenden Absatz auswählen, mit Anrede, Gruß, Kennung und dem Aktenzeichen
   der Anschrift aus meinem Antrag, und teilen Sie mir das Ergebnis mit.“
 - **Werbung gesperrt, von Löschung keine Rede.** „Vielen Dank für die Werbesperre. Bitte bestätigen Sie auch, dass Sie die
   übrigen Daten über mich gelöscht haben, oder nennen Sie mir die Gründe, falls Sie sie behalten (Art. 12 Abs. 4 DSGVO).“
+- **Nur Kategorien statt Namen der Empfänger.** „Ich hatte nach den konkreten Empfängern gefragt. Bitte nennen Sie sie mir
+  namentlich (Art. 15 Abs. 1 Buchst. c DSGVO, EuGH, Urteil vom 12.01.2023, C-154/21).“
 - **„Wir haben gelöscht“, aber ohne Herkunft.** „Vielen Dank für die Löschung. Offen sind noch die Herkunft der Daten und
   die Empfänger, nach denen ich vor der Löschung gefragt hatte.“ Das lohnt nur, wenn die Person es wissen will.
 
@@ -169,3 +171,56 @@ Mit freundlichen Grüßen
 ```
 
 Nur Daten einsetzen, die im Postfach belegt sind.
+
+## 7 Eintrag in einem Verzeichnis oder einer Personensuche
+
+Betreff: `Entfernung meines Eintrags nach DSGVO [DABRO-DE-XXXXXX]`
+
+```
+Sehr geehrte Damen und Herren,
+
+unter [genaue Internetadresse oder Ausgabe] veröffentlichen Sie einen Eintrag über mich: [Name und Ort wie dort
+angezeigt].
+
+Ich widerspreche der Veröffentlichung nach Art. 21 Abs. 1 DSGVO, weil [Grund in einem Satz]. Soweit Sie sich auf eine
+Einwilligung stützen, widerrufe ich sie nach Art. 7 Abs. 3 DSGVO.
+
+Bitte entfernen Sie den Eintrag, löschen Sie die zugehörigen Daten (Art. 17 Abs. 1 DSGVO) und informieren Sie die Stellen,
+an die Sie ihn weitergegeben haben (Art. 17 Abs. 2 und Art. 19 DSGVO). Bitte sorgen Sie dafür, dass er nicht erneut
+erscheint, und teilen Sie mir mit, woher die Daten stammen.
+
+Bitte löschen oder ändern Sie keine Einträge von Personen mit demselben Namen. Bitte bestätigen Sie die Erledigung
+innerhalb eines Monats nach Eingang (Art. 12 Abs. 3 DSGVO).
+
+Mit freundlichen Grüßen
+[Vor- und Nachname]
+
+Kennung: DABRO-DE-XXXXXX
+```
+
+Nur angeben, was im Eintrag schon steht. Den Grund nennt die Person, nicht erfinden. Nach der Bestätigung die Seite selbst
+ansehen. Suchmaschinen zeigen alte Treffer noch eine Weile, Google hat dafür das Werkzeug „Veraltete Inhalte entfernen“.
+
+## 8 Falscher oder zu alter Eintrag bei einer Auskunftei
+
+Erst nach der Auskunft (Brief 2) und nur zu einem bestimmten Eintrag. Als Antwort in derselben Unterhaltung.
+
+```
+Sehr geehrte Damen und Herren,
+
+in Ihrer Auskunft vom [Datum] steht folgender Eintrag: [Eintrag mit Datum und Aktenzeichen].
+
+[Der Eintrag ist falsch, weil [Grund]. Bitte berichtigen oder löschen Sie ihn (Art. 16 und 17 DSGVO) und schränken Sie die
+Verarbeitung ein, solange Sie das prüfen (Art. 18 Abs. 1 Buchst. a DSGVO). / Der Eintrag ist seit [Datum] erledigt, und die
+Speicherfrist ist aus meiner Sicht abgelaufen. Bitte löschen Sie ihn (Art. 17 Abs. 1 Buchst. a DSGVO).]
+
+Einen Nachweis füge ich bei. Bitte teilen Sie die Änderung den Empfängern mit (Art. 19 DSGVO) und bestätigen Sie sie mir
+innerhalb eines Monats nach Eingang (Art. 12 Abs. 3 DSGVO).
+
+Mit freundlichen Grüßen
+[Vor- und Nachname]
+
+Kennung: DABRO-DE-XXXXXX
+```
+
+Den Nachweis hängt die Person an. Auch beim Gläubiger nachfragen, der den Eintrag gemeldet hat.

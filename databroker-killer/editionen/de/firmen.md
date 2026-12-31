@@ -1,15 +1,21 @@
 # Firmen in Deutschland
 
-Stand 31.12.2026. Quellen: DA = datenanfragen.de (CC0), DL = Delistd (MIT). „Beide“ heißt: Beide Sammlungen nennen
-dieselbe Adresse. Die Webseiten selbst wurden beim Erstellen **nicht** geöffnet. Deshalb vor jedem Versand die
-Datenschutzseite ansehen. Eine Aufnahme hier ist kein Vorwurf, sondern heißt nur: Dort kann ein Antrag sinnvoll sein.
+Stand 31.12.2026. Belege:
+
+- **DA** = datenanfragen.de (CC0), **DL** = Delistd (MIT), **FD** = f-ck_data_brokers (MIT). Das Datum bei FD ist der Tag,
+  an dem jenes Projekt die Firma zuletzt geprüft hat.
+- Je mehr Belege, desto sicherer. Für diesen Skill wurden die Webseiten selbst **nicht** geöffnet. Deshalb vor jedem
+  Versand die Datenschutzseite ansehen.
+- Ein Eintrag ist kein Vorwurf und kein Beweis, dass die Firma Daten der Person hat.
+
+Abschnitte: Welle 1, Welle 2, Nur bei Selbstständigen, Nicht anschreiben, Auskunfteien, Verzeichnisse, Was die Person
+selbst tun kann, Andere Firma gefragt
 
 ## Welle 1: Adresshändler (Brief 1, Name und Anschrift)
 
 | Firma | Empfänger | Belege | Hinweis |
 |---|---|---|---|
 | AZ Direct GmbH, Gütersloh | datenschutz@az-direct.com | DA, DL, FD 02.12. | Bertelsmann. Frühere Anschriften der letzten zwei Jahre freiwillig. |
-| beDirect GmbH & Co. KG, Gütersloh | datenschutz@bedirect.de | DA, DL | Schwester von AZ Direct, eigener Bestand, eigener Brief. |
 | Deutsche Post Direkt GmbH, Troisdorf | datenschutz@postdirekt.de | DA, DL, FD 02.12. | |
 | Deutsche Post Adress GmbH & Co. KG, Gütersloh | datenschutz@postadress.de | DA | Umzugsadressen. Betrifft nicht einen laufenden Nachsendeauftrag, das im Brief klarstellen, falls einer läuft. |
 | Capaneo GmbH (früher Schober), Leinfelden-Echterdingen | datenschutz@capaneo.de | DA, DL, FD 02.12. | |
@@ -29,12 +35,9 @@ Erst nach Welle 1 oder wenn der Name auf Werbepost steht.
 | Media Information Systems Deutschland GmbH, Grünwald | datenschutz@mismail.de | DA, FD 02.12. | DL nennt datenschutz@mis-online.ch und ein Formular für Widersprüche. Vorher klären. |
 | Add Conti GmbH, Rorschacherberg (CH) | datenschutz@addconti.ch | DA | |
 | SAZ Services AG, St. Gallen (CH) | datenschutz.ch@saz.com | DA, DL | |
-| B2B Monster UG, Bruchsal | support@adressmonster.de | DA | Vor allem Firmenadressen. |
 | GEMINI DIRECT marketing solutions GmbH | datenschutz@geminidirect.de | DA, DL, FD 29.12. | Führt laut DL eine eigene Sperrliste. |
 | E2Ma GmbH, Hamburg | datenschutz@e2ma.de | DA | |
-| Fabian Wolf – Data Services, Düsseldorf | datenschutz@adressbar.de | DA, DL, FD 11.12. | |
 | Nexiga GmbH, Bonn | datenschutzbeauftragter@nexiga.com | DA | Geodaten, ob mit Personenbezug ist ungeprüft. |
-| RB Information Services, Frankfurt | contact@rbinformationservices.de | DA | DL nennt eine persönliche Adresse des Datenschutzbeauftragten. |
 | SkyHire GmbH, Ratingen | datenschutz@skyhire.de | DA | |
 | Uniserv GmbH, Pforzheim | datenschutz@uniserv.com | DA | Software für Adresspflege, eigener Bestand ungeprüft. |
 | WINDATEN, Großbottwar | info@win-daten.de | DA | |
@@ -47,14 +50,18 @@ Erst nach Welle 1 oder wenn der Name auf Werbepost steht.
 
 Diese Händler führen Firmenadressen. Privatpersonen ohne Gewerbe lassen sie weg.
 
-| Firma | Empfänger | Belege |
-|---|---|---|
-| Adresskontor GmbH, Ratingen | office@adresskontor.de | DL, FD 11.12. (DA: datenschutz@firmenliste.net) |
-| B2B-Datenbank.de | datenschutz@b2b-datenbank.de | FD 25.12. |
-| Firmen-Radar UG | datenschutz@firmen-radar.de | FD 11.12. |
-| Address-Base GmbH & Co. KG | datenschutz@address-base.de | FD 29.12. |
-| REXAGO Information GmbH | info@rexago.de | FD 29.12. |
-| interfon adress GmbH | datenschutzbeauftragter@interfon-adress.de | FD 29.12. |
+| Firma | Empfänger | Belege | Hinweis |
+|---|---|---|---|
+| beDirect GmbH & Co. KG, Gütersloh | datenschutz@bedirect.de | DA, DL | Schwester von AZ Direct mit eigenem Bestand. |
+| B2B Monster UG, Bruchsal | support@adressmonster.de | DA | |
+| Fabian Wolf – Data Services, Düsseldorf | datenschutz@adressbar.de | DA, DL, FD 11.12. | |
+| RB Information Services, Frankfurt | contact@rbinformationservices.de | DA | DL nennt eine persönliche Adresse des Datenschutzbeauftragten. |
+| Adresskontor GmbH, Ratingen | office@adresskontor.de | DL, FD 11.12. | DA nennt datenschutz@firmenliste.net. |
+| B2B-Datenbank.de | datenschutz@b2b-datenbank.de | FD 25.12. | |
+| Firmen-Radar UG | datenschutz@firmen-radar.de | FD 11.12. | |
+| Address-Base GmbH & Co. KG | datenschutz@address-base.de | FD 29.12. | |
+| REXAGO Information GmbH | info@rexago.de | FD 29.12. | |
+| interfon adress GmbH | datenschutzbeauftragter@interfon-adress.de | FD 29.12. | |
 
 ## Nicht anschreiben
 
@@ -86,7 +93,7 @@ Vorschlag für den Anfang: SCHUFA, CRIF, infoscore. Den Rest nur bei Anlass.
 
 ## Verzeichnisse (Eintrag selbst entfernen)
 
-Zuerst nach dem eigenen Namen suchen. Nur bei einem Treffer schreiben.
+Zuerst nach dem eigenen Namen suchen. Nur bei einem Treffer schreiben (Brief 7).
 
 | Verzeichnis | Empfänger | Belege |
 |---|---|---|
@@ -95,7 +102,8 @@ Zuerst nach dem eigenen Namen suchen. Nur bei einem Treffer schreiben.
 | 11880, telefonbuch24 | bdsb@11880.com | DL |
 | yasni (Personensuche) | datenschutz@yasni.de | FD 21.12. |
 
-Der Eintrag kommt meist vom Telefonanbieter. Dort die Veröffentlichung abschalten, sonst kehrt er zurück.
+Telefonbucheinträge kommen vom Telefonanbieter. **Zuerst dort** kostenlos löschen lassen (§ 17 Abs. 3 TDDDG), sonst kehrt
+der Eintrag mit der nächsten Lieferung zurück. Danach das Verzeichnis anschreiben, falls er stehen bleibt.
 
 ## Was die Person selbst tun kann (kostenlos)
 
@@ -103,7 +111,7 @@ Der Eintrag kommt meist vom Telefonanbieter. Dort die Veröffentlichung abschalt
 - robinsonliste.de: Liste des I.D.I., neben Briefen auch Telefon und E-Mail.
 
 - **Meldeamt:** Übermittlungssperre nach § 50 Abs. 5 Bundesmeldegesetz, damit die Meldebehörde Daten nicht an
-  Adressbuchverlage, Parteien und für Jubiläen weitergibt. Formular bei der Gemeinde, oft online.
+  Adressbuchverlage, Parteien und für Jubiläen weitergibt. Ohne Begründung, Formular bei der Gemeinde, oft online.
 - **Handy:** Firmen, die nur die Werbe-ID kennen, finden mit Name und Anschrift nichts. Ein Brief hilft dort nicht. Besser
   App-Tracking abschalten und die Werbe-ID löschen (iPhone: Datenschutz & Sicherheit, Tracking).
 

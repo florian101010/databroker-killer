@@ -77,7 +77,8 @@ Lies nur, was der Schritt braucht.
    ab, nimm die von der Seite und sag es. Firmen unter „Nicht anschreiben“ lässt du weg. Ist die Seite nicht erreichbar, schreib „nicht geprüft“ in die
    Übersicht. Firmen mit reinem Formularweg kommen auf die Liste „macht die Person selbst“.
 5. **Briefart wählen.** Adresshändler: Löschung und Werbesperre. Auskunfteien: **nur Auskunft**, denn eine
-   Löschung geht dort meist nicht und kann bei Verträgen stören. Internationale Kontaktdatenbanken: erst
+   Löschung geht dort meist nicht und kann bei Verträgen stören. Falsche oder abgelaufene Einträge danach einzeln
+   (Brief 8). Telefonbücher und Personensuchen: Brief 7, nur bei einem Treffer. Internationale Kontaktdatenbanken: erst
    Auskunft, bei einem Treffer Löschung.
 6. **Kennung vergeben.** Je Firma eine neue, zum Beispiel `DABRO-DE-7K2MPA`, im Postfach noch nicht vorhanden. Sie steht
    im Betreff und am Briefende und ordnet Antworten zu, auch wenn die Firma aus einem anderen System antwortet.
