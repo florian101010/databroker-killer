@@ -12,7 +12,7 @@ Kennungen oder Antworten aus deinem Postfach. Beispiele heißen hier Erika Muste
 | Adresse veraltet, Firma fehlt | [Issue „Adresse“](https://github.com/florian101010/databroker-killer/issues/new?template=adresse.yml) mit Link auf die Seite der Firma |
 | Claude macht etwas falsch | [Issue „Fehler“](https://github.com/florian101010/databroker-killer/issues/new?template=fehler.yml) |
 | Neues Land | [Anleitung für Editionen](databroker-killer/references/neue-edition.md), vorher kurz ein Issue |
-| Sicherheitslücke | [SECURITY.md](SECURITY.md), nicht öffentlich |
+| Hinweis zu Datenschutz oder Sicherheit | [Vertraulich melden](SECURITY.md), nicht öffentlich |
 
 ## Eine Änderung einreichen
 

@@ -108,7 +108,7 @@ Alle Editionen stecken in einem Skill. So gibt es jede Regel nur einmal, und Cla
 | [`scripts/grafiken.py`](scripts/grafiken.py) | Erzeugt die Grafiken dieser Seite |
 | [`AGENTS.md`](AGENTS.md) | Regeln für Claude, Codex und alle anderen, die hier mitarbeiten |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Mitmachen, zum Beispiel eine veraltete Adresse melden |
-| [`SECURITY.md`](SECURITY.md) | Sicherheitslücken vertraulich melden |
+| [`SECURITY.md`](SECURITY.md) | Datenschutz und Sicherheit: Hinweise vertraulich geben |
 | [`CHANGELOG.md`](CHANGELOG.md) | Was sich je Fassung ändert |
 
 Anschrift, Namen und Antragsstand gehören nicht in dieses Repo. Der Stand steht nur in deinem Postfach.

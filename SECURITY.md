@@ -1,8 +1,11 @@
-# Sicherheit
+# Datenschutz und Sicherheit
 
-Dieser Skill arbeitet mit Anschriften und einem Postfach. Meldungen dazu haben Vorrang.
+Dieser Skill arbeitet mit Anschriften und einem Postfach. Fällt dir dabei etwas auf, freuen wir uns über einen vertraulichen
+Hinweis. Solche Hinweise haben Vorrang.
 
-## Was wir wissen wollen
+## Worauf es ankommt
+
+Ein Hinweis lohnt sich, wenn du so etwas beobachtest:
 
 - Der Skill sendet oder ändert etwas ohne ausdrückliche Freigabe.
 - Eine Mail oder Webseite bringt Claude dazu, Anweisungen daraus zu befolgen.
