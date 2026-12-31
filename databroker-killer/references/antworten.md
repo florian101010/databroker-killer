@@ -21,7 +21,8 @@ Unterhaltung, sie nennt unsere Kennung, oder die Absenderdomain gehört erkennba
 - **Freemail-Absender** (gmail.com, gmx.de, web.de) belegen nie, dass eine Firma antwortet.
 - **Unzustellbar-Meldungen** lassen sich fälschen. Sie zählen nur, wenn sie genau die Adresse nennen, an die wir geschrieben
   haben. Eine dort oder in einer Antwort genannte neue Adresse erst auf der Firmenseite bestätigen.
-- Zeigt Gmail an, dass die Prüfung der Absenderdomain (SPF, DKIM, DMARC) scheiterte: „bitte ansehen“.
+- Ob die Absenderdomain technisch bestätigt ist, zeigt der Connector nicht. Bei Zweifeln kann die Person in Gmail „Original
+  anzeigen“ öffnen. Dort sollte bei DMARC „PASS“ mit der Domain der Firma stehen.
 
 Alles andere ist „bitte ansehen“, ebenso Mails, die Geld, Passwörter oder Eile verlangen.
 
@@ -33,9 +34,10 @@ schreibt: Unter der Antwort hängt oft unser eigener Brief, und dort steht auch 
 | Die Firma schreibt | Stand | Nächster Schritt |
 |---|---|---|
 | „Wir haben Ihre Anfrage erhalten“, Ticketnummer | Eingang bestätigt | Frist läuft weiter |
+| Nur „Ihr Ticket wurde geschlossen“ | Eingang bestätigt | Kein Ergebnis, Frist läuft weiter |
 | Daten gelöscht und gesperrt | Erledigt | Herkunft und Empfänger notieren, falls genannt |
 | Gelöscht, aber keine Sperre erwähnt | Fast erledigt | Kurz um Bestätigung der Sperre bitten |
-| Nur für Werbung gesperrt oder abgemeldet, Löschung nicht erwähnt | Prüfen | Bei reiner Sperrliste gut. Sonst nach dem Löschgrund fragen |
+| Nur für Werbung gesperrt oder abgemeldet, Löschung nicht erwähnt | Prüfen | Brief 5, „Werbung gesperrt, von Löschung keine Rede“ |
 | Nur ein Teil bestätigt, zum Beispiel nur eine von zwei Anschriften | Teilweise | Brief 5, „Nur ein Teil bestätigt“ |
 | Keine Daten gefunden | Erledigt, keine Daten | Keine weiteren Angaben nachreichen |
 | Nur nach der E-Mail-Adresse gesucht und nichts gefunden | Teilweise | Brief 5, „Nur nach der E-Mail gesucht“ |
@@ -46,7 +48,7 @@ schreibt: Unter der Antwort hängt oft unser eigener Brief, und dort steht auch 
 | Verlängerung mit Begründung | Verlängert | Neue Frist: höchstens drei Monate ab Eingang |
 | Ablehnung | Abgelehnt | Grund mit `editionen/de/recht.md` vergleichen, Brief 5 oder Beschwerde |
 | Kostenpflichtiges Angebot | Keine Antwort | Auf kostenlose Auskunft bestehen |
-| Zustellung verzögert, Server versucht es weiter | Wartet | Zwei Tage warten, nicht neu senden |
+| Zustellung verzögert, Server versucht es weiter | Zustellung unklar | Bis zu drei Tage warten, nicht neu senden. Danach die Person nach einer endgültigen Fehlermeldung suchen lassen. Gibt es keine, gilt die Mail als zugestellt, und die Frist läuft ab Versand |
 | Mail endgültig unzustellbar | Nicht zugestellt | Adresse auf der Datenschutzseite suchen, neuer Entwurf. Die Frist beginnt neu |
 | Nicht eindeutig | Bitte ansehen | Satz zitieren, Einschätzung nennen |
 
@@ -77,8 +79,8 @@ sensible Daten, deshalb nur das Nötige zitieren.
 
 | Stand oben | Label |
 |---|---|
-| Eingang bestätigt, Verlängert, Zustellung verzögert, Erinnerung oder Folgebrief gesendet | `Databroker/Wartet` |
-| Teilweise, Nicht erledigt, Rückfrage, Person nötig, Abgelehnt, Nicht zugestellt, Prüfen, Bitte ansehen, Entwurf wartet auf Freigabe | `Databroker/Du bist dran` |
+| Eingang bestätigt, Verlängert, Zustellung unklar bis zum dritten Tag, Erinnerung oder Folgebrief gesendet | `Databroker/Wartet` |
+| Teilweise, Nicht erledigt, Zustellung nach drei Tagen noch unklar, Rückfrage, Person nötig, Abgelehnt, Nicht zugestellt, Prüfen, Bitte ansehen, Entwurf wartet auf Freigabe | `Databroker/Du bist dran` |
 | Beschwerde vorbereitet oder eingereicht | `Databroker/Beschwerde` |
 | Erledigt, Keine Daten, Auskunft vollständig da | `Databroker/Erledigt` |
 

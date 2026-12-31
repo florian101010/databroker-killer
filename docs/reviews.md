@@ -17,3 +17,21 @@ Auskunfteien (Brief 8) und die Nachfrage, wenn eine Firma nur Kategorien von Emp
 **Bewusst nicht:** eine „letzte Frist“ nach der zweiten Ablehnung. Die Beschwerde ist kostenlos, eine weitere Mahnung kostet nur Zeit.
 
 **Nicht geprüft:** Gesetzestexte und Urteile nur über Suchergebnisse, nicht im Volltext. Firmenseiten nicht geöffnet.
+
+## Runde 2: Ablauf an Testfällen (31.12.2026)
+
+Zwei Testfälle liefen unabhängig mit einem frischen Claude, das nur den Skill und erfundene Daten kannte: `erste-welle` und
+der neue Fall `heikle-antworten`. Beide Ergebnisse waren richtig. Die Stellen, an denen der Tester raten musste, sind behoben.
+Dazu kam der Abgleich mit den echten Beschreibungen der Gmail-Werkzeuge.
+
+| Befund | Änderung |
+|---|---|
+| Das Gmail-Werkzeug `reply` sendet sofort. Ein Folgebrief hätte ohne Freigabe rausgehen können. | Folgebriefe nur mit `create_draft` und festem Empfänger |
+| Trefferlisten in Gmail können Adressen verändert zeigen. | Adressen nur aus der geöffneten Unterhaltung |
+| Ohne Gmail war unklar, welche Schritte gelten. | Eigener Ablauf |
+| „Zustellung verzögert“ hatte kein Ende, „Ticket geschlossen“ keinen Stand. | Regeln ergänzt |
+| Unklar, ob fehlende Herkunft „erledigt“ verhindert. | Nein, sie bleibt eine offene Frage |
+| Der Brief hatte Zeilenumbrüche mitten im Satz. | Beim Einsetzen entfernen |
+
+**Fehlte noch etwas?** Ja: ein Satz für den Nachsendeauftrag, der Weg für ein Postfach als Datei und der Hinweis auf die
+kostenlosen Schritte (Robinsonliste, Meldeamt) am Ende der ersten Welle.
