@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme/kopf.svg#still">
   <img src="docs/assets/readme/kopf.svg" width="100%" alt="Databroker-Killer. Ein Papierflieger startet an einem gelben Briefkasten und trifft den Turm eines Datenhändlers. Die Fenster mit den gespeicherten Personen gehen aus.">
 </picture>
+</p>
 
 <h1 align="center">Databroker-Killer</h1>
 
@@ -32,10 +34,12 @@
 Claude schlägt eine kleine erste Welle vor, zeigt dir jeden Brief und die vollständige Empfängerliste und fragt dann nach
 deinem Ja. Vorher geht keine Nachricht an eine Firma oder Behörde.
 
+<p>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme/freigabe.svg#still">
   <img src="docs/assets/readme/freigabe.svg" width="100%" alt="Kein Versand ohne dein Ja. Entwürfe warten, bis du sie freigibst.">
 </picture>
+</p>
 
 Nicht sicher, womit du anfängst? Schreib „Databroker-Killer, was kannst du?“, dann fragt Claude nach deinem
 Ziel. Kommandos musst du dir keine merken.
@@ -85,10 +89,12 @@ Antworten, sobald du nach dem Stand fragst.
 
 ## So läuft es ab
 
+<p>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme/postfach.svg#still">
   <img src="docs/assets/readme/postfach.svg" width="100%" alt="Jede Antwort wird sortiert. Mails bekommen in Gmail die Labels Wartet, Du bist dran oder Erledigt.">
 </picture>
+</p>
 
 Jeder Antrag trägt eine Kennung wie `DABRO-DE-7K2MPA`. Darüber finden Antworten zurück, auch wenn die Firma aus einem
 anderen System schreibt. In Gmail siehst du den Stand am Label:
@@ -104,10 +110,12 @@ Das Label `Databroker` setzt der Filter sofort. Den Status setzt Claude, wenn de
 
 ## Editionen
 
+<p>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme/editionen.svg#still">
   <img src="docs/assets/readme/editionen.svg" width="100%" alt="Ein Ablauf, drei Editionen. Germany, Europe und US.">
 </picture>
+</p>
 
 | Edition | Stand | Enthält |
 |---|---|---|

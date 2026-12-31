@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme/kopf.svg#still">
   <img src="docs/assets/readme/kopf.svg" width="100%" alt="Databroker-Killer. A paper plane takes off from a yellow mailbox and hits a data broker's tower. The windows representing personal records go dark.">
 </picture>
+</p>
 
 <h1 align="center">Databroker-Killer</h1>
 
@@ -35,10 +37,12 @@
 Claude suggests a small first wave, shows you every letter and the full list of recipients, and then asks for your yes.
 Before that, no message goes to any firm or authority.
 
+<p>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme/en/freigabe.svg#still">
   <img src="docs/assets/readme/en/freigabe.svg" width="100%" alt="Nothing is sent without your yes. Drafts wait until you approve them.">
 </picture>
+</p>
 
 Not sure where to start? Write “Databroker-Killer, what can you do?” and Claude asks what you want to achieve. There are no
 commands to remember.
@@ -87,10 +91,12 @@ Without it, Claude finds the replies as soon as you ask for an update.
 
 ## How it works
 
+<p>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme/en/postfach.svg#still">
   <img src="docs/assets/readme/en/postfach.svg" width="100%" alt="Every reply gets sorted. Mails are labelled Waiting, Your turn, Done or Complaint.">
 </picture>
+</p>
 
 Every request carries a reference such as `DABRO-DE-7K2MPA`. It connects replies to requests, even when the firm writes from
 a different system. In Gmail the label shows the status. The picture above translates the
@@ -107,10 +113,12 @@ The filter sets the label `Databroker` right away. Claude sets the status when t
 
 ## Editions
 
+<p>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme/en/editionen.svg#still">
   <img src="docs/assets/readme/en/editionen.svg" width="100%" alt="One workflow, three editions. Germany, Europe and US.">
 </picture>
+</p>
 
 | Edition | Status | Contains |
 |---|---|---|
