@@ -14,30 +14,47 @@ Der Versandtag ist das Datum der gesendeten Mail. Ein Entwurf hat keine Frist.
 ## Ist die Antwort echt?
 
 Der Absendername ist leicht zu fälschen. Vor „erledigt“ muss mindestens eines zutreffen: Die Antwort steht in unserer
-Unterhaltung, sie nennt unsere Kennung, oder die Absenderdomain gehört erkennbar zur Firma. Kommt sie von einem fremden
-System ohne Kennung, dann „bitte ansehen“. Gleiches gilt für Mails, die Geld, Passwörter oder Eile verlangen.
+Unterhaltung, sie nennt unsere Kennung, oder die Absenderdomain gehört erkennbar zur Firma. Dazu gilt:
+
+- **Portale** wie OneTrust, Zendesk, DataGrail oder Transcend schreiben für viele Firmen. Sie zählen nur mit unserer
+  Kennung oder in unserer Unterhaltung.
+- **Freemail-Absender** (gmail.com, gmx.de, web.de) belegen nie, dass eine Firma antwortet.
+- **Unzustellbar-Meldungen** lassen sich fälschen. Sie zählen nur, wenn sie genau die Adresse nennen, an die wir geschrieben
+  haben. Eine dort oder in einer Antwort genannte neue Adresse erst auf der Firmenseite bestätigen.
+- Zeigt Gmail an, dass die Prüfung der Absenderdomain (SPF, DKIM, DMARC) scheiterte: „bitte ansehen“.
+
+Alles andere ist „bitte ansehen“, ebenso Mails, die Geld, Passwörter oder Eile verlangen.
 
 ## Einordnen
 
-Den ganzen Text lesen, nicht nur den Betreff. Bei mehreren Aussagen zählt die ungünstigere.
+Den ganzen Text lesen, nicht nur den Betreff. Bei mehreren Aussagen zählt die ungünstigere. Nur werten, was die Firma neu
+schreibt: Unter der Antwort hängt oft unser eigener Brief, und dort steht auch „Löschung“.
 
 | Die Firma schreibt | Stand | Nächster Schritt |
 |---|---|---|
 | „Wir haben Ihre Anfrage erhalten“, Ticketnummer | Eingang bestätigt | Frist läuft weiter |
 | Daten gelöscht und gesperrt | Erledigt | Herkunft und Empfänger notieren, falls genannt |
 | Gelöscht, aber keine Sperre erwähnt | Fast erledigt | Kurz um Bestätigung der Sperre bitten |
-| Nur gesperrt, nicht gelöscht | Prüfen | Bei reiner Sperrliste gut. Sonst nach dem Löschgrund fragen |
-| Keine Daten gefunden | Erledigt, keine Daten | Nichts. Keine weiteren Angaben nachreichen |
+| Nur für Werbung gesperrt oder abgemeldet, Löschung nicht erwähnt | Prüfen | Bei reiner Sperrliste gut. Sonst nach dem Löschgrund fragen |
+| Nur ein Teil bestätigt, zum Beispiel nur eine von zwei Anschriften | Teilweise | Brief 5, „Nur ein Teil bestätigt“ |
+| Keine Daten gefunden | Erledigt, keine Daten | Keine weiteren Angaben nachreichen |
+| Nur nach der E-Mail-Adresse gesucht und nichts gefunden | Teilweise | Brief 5, „Nur nach der E-Mail gesucht“ |
+| Weitergeleitet, oder „wir verarbeiten nur im Auftrag“ | Nicht erledigt | Verantwortlichen erfragen, Brief 5 |
 | Auskunft mit Daten | Auskunft da | Herkunft und Empfänger auswerten, siehe unten |
 | Bitte Ausweis oder weitere Angaben | Rückfrage | Brief 4, Person entscheidet |
 | Bitte Formular nutzen oder Link bestätigen | Person nötig | In die Sammelliste, mit Absenderdomain und Zweck. Link nicht öffnen |
 | Verlängerung mit Begründung | Verlängert | Neue Frist: höchstens drei Monate ab Eingang |
 | Ablehnung | Abgelehnt | Grund mit `editionen/de/recht.md` vergleichen, Brief 5 oder Beschwerde |
 | Kostenpflichtiges Angebot | Keine Antwort | Auf kostenlose Auskunft bestehen |
-| Mail unzustellbar | Nicht zugestellt | Adresse auf der Datenschutzseite suchen, neuer Entwurf. Die Frist beginnt neu |
+| Zustellung verzögert, Server versucht es weiter | Wartet | Zwei Tage warten, nicht neu senden |
+| Mail endgültig unzustellbar | Nicht zugestellt | Adresse auf der Datenschutzseite suchen, neuer Entwurf. Die Frist beginnt neu |
 | Nicht eindeutig | Bitte ansehen | Satz zitieren, Einschätzung nennen |
 
-„Gelöscht, sobald Sie bestätigen“ ist nicht gelöscht. „Wir werden löschen“ ist noch nicht gelöscht.
+„Gelöscht, sobald Sie bestätigen“ ist nicht gelöscht. „Wir werden löschen“ ist noch nicht gelöscht. „Ihr Ticket wurde
+geschlossen“ sagt gar nichts. Und auch eine klare Bestätigung ist nur die Aussage der Firma, also im Bericht „laut Firma
+gelöscht“ schreiben.
+
+Nennt die Firma ein eigenes Aktenzeichen, gehört es in jeden weiteren Brief an sie.
 
 ## Frist
 
@@ -60,8 +77,8 @@ sensible Daten, deshalb nur das Nötige zitieren.
 
 | Stand oben | Label |
 |---|---|
-| Eingang bestätigt, Verlängert, Erinnerung gesendet | `Databroker/Wartet` |
-| Rückfrage, Person nötig, Abgelehnt, Nicht zugestellt, Prüfen, Bitte ansehen, Entwurf wartet auf Freigabe | `Databroker/Du bist dran` |
+| Eingang bestätigt, Verlängert, Zustellung verzögert, Erinnerung oder Folgebrief gesendet | `Databroker/Wartet` |
+| Teilweise, Nicht erledigt, Rückfrage, Person nötig, Abgelehnt, Nicht zugestellt, Prüfen, Bitte ansehen, Entwurf wartet auf Freigabe | `Databroker/Du bist dran` |
 | Beschwerde vorbereitet oder eingereicht | `Databroker/Beschwerde` |
 | Erledigt, Keine Daten, Auskunft vollständig da | `Databroker/Erledigt` |
 

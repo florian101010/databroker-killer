@@ -32,6 +32,7 @@ Angaben zur Zuordnung, bitte nur für diesen Antrag verwenden:
 Name: [Vor- und Nachname]
 Anschrift: [Straße Hausnummer, PLZ Ort]
 [Frühere Anschrift: …]
+[Meine E-Mail-Adresse dient nur der Antwort. Bitte verknüpfen Sie sie nicht mit anderen Daten über mich.]
 
 Bitte löschen oder ändern Sie keine Daten von Personen mit demselben Namen.
 
@@ -44,6 +45,8 @@ Mit freundlichen Grüßen
 
 Kennung: DABRO-DE-XXXXXX
 ```
+
+Den Satz zur E-Mail-Adresse immer drin lassen, außer die Firmenliste verlangt die E-Mail zur Suche (Gewinnspiele).
 
 ## 2 Auskunft (Auskunfteien, unbekannte Herkunft)
 
@@ -118,7 +121,7 @@ Den zweiten Absatz bei einer reinen Auskunft weglassen.
 
 ## 5 Antwort auf Ausflüchte
 
-Einen Absatz auswählen, mit Anrede, Gruß und Kennung wie oben.
+Den passenden Absatz auswählen, mit Anrede, Gruß, Kennung und dem Aktenzeichen der Firma, falls sie eines genannt hat.
 
 - **„Bitte nutzen Sie unser Formular.“** „Mein Antrag ist mit meiner E-Mail eingegangen. Die DSGVO schreibt keine
   bestimmte Form vor. Bitte bearbeiten Sie ihn auf diesem Weg.“ Ist das Formular harmlos und ohne neue Angaben, sag der
@@ -129,6 +132,12 @@ Einen Absatz auswählen, mit Anrede, Gruß und Kennung wie oben.
   Begründung widersprechen. Eine Interessenabwägung findet dabei nicht statt.“ Nicht bei Auskunfteien.
 - **„Die Daten sind öffentlich.“** „Auch öffentlich zugängliche Daten sind personenbezogene Daten. Mein Widerspruch und
   mein Löschantrag gelten auch dafür.“
+- **Nur ein Teil bestätigt.** „Sie bestätigen die Löschung nur für [genannte Angabe]. Mein Antrag gilt für alle Daten über
+  mich, auch zu [fehlende Angabe aus dem ersten Brief]. Bitte bestätigen Sie die Löschung und die Werbesperre auch dafür.“
+- **Nur nach der E-Mail gesucht.** „Bitte suchen Sie nicht nur nach meiner E-Mail-Adresse, sondern auch nach dem Namen und
+  der Anschrift aus meinem Antrag, und teilen Sie mir das Ergebnis mit.“
+- **Werbung gesperrt, von Löschung keine Rede.** „Vielen Dank für die Werbesperre. Bitte bestätigen Sie auch, dass Sie die
+  übrigen Daten über mich gelöscht haben, oder nennen Sie mir die Gründe, falls Sie sie behalten (Art. 12 Abs. 4 DSGVO).“
 - **„Wir haben gelöscht“, aber ohne Herkunft.** „Vielen Dank für die Löschung. Offen sind noch die Herkunft der Daten und
   die Empfänger, nach denen ich vor der Löschung gefragt hatte.“ Das lohnt nur, wenn die Person es wissen will.
 
