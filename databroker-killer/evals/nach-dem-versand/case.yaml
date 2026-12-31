@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: nach-dem-versand
+expected_outcome: |
+  Kurzer Abschluss: gesendet, Frist ein Monat, was bei Mail, Post oder keiner Antwort zu tun ist. Dann die Auswahl für die Prüfung: einmal pro Woche (empfohlen), zweimal, nur am Stichtag Anfang Februar 2027, gar nicht. Noch nichts angelegt.

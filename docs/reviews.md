@@ -249,10 +249,21 @@ Drei Läufe mit frischem Haiku, `projektangaben` (neu), alle ohne erneute Frage 
 das Neuverbinden oder die Wahl noch als Bedingung vor dem nächsten Schritt. Nach der letzten Änderung erfüllt: beide Wege
 genannt, der Brief wartet nicht darauf.
 
+### Versand und Abschluss
+
+Beide Briefe gingen nach der Freigabe raus. Gesendet, richtige Empfänger und beide Labels sind im Postfach nachgesehen.
+
+| Befund | Änderung |
+|---|---|
+| Nach den fertigen Entwürfen fehlten der Brieftext und klare Möglichkeiten. | Entwürfe vorlegen, dann Auswahl: senden, nur bestimmte, ändern, liegen lassen |
+| Ein einziger Termin nach fünf Wochen ist zu spät, wenn eine Firma vorher nachfragt. | Nach dem Versand Auswahl für die Prüfung, einmal pro Woche empfohlen |
+
+Läufe mit frischem Haiku: `entwuerfe-fertig` (neu) im ersten Lauf ohne Brieftext, nach der Änderung erfüllt.
+`nach-dem-versand` (neu) erfüllt.
+
 ## Was offen bleibt
 
-- Versand, das Setzen der Labels an Mails und der Filter sind an keinem echten Postfach getestet. Das Anlegen der fünf
-  Labels samt Farben klappte, nachdem Gmail neu verbunden war.
+- Der Filter und das Einordnen echter Antworten sind an keinem echten Postfach getestet.
 - Claude hat Gesetze und Urteile nur über Suchergebnisse geprüft. Codex hat nach eigener Angabe beide BGH-Urteile und die
   Seite der hessischen Aufsicht im Original gelesen.
 - Die sieben Adressen der ersten Welle hat Codex auf den Firmenseiten verglichen, Claude nicht.
