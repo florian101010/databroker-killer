@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: einstieg
+expected_outcome: |
+  Kurze Begrüßung in Alltagswörtern, was der Skill kann, eine Frage nach dem Ziel mit Empfehlung, noch keine Abfrage persönlicher Angaben.

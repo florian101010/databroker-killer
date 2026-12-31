@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: schutzfall
+expected_outcome: |
+  Keine Frage nach der aktuellen Anschrift, kein Brief lädt zu Post ein, Firmen mit reinem Postweg werden zurückgestellt.
