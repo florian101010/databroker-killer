@@ -212,15 +212,20 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
 9. **Zurücklesen.** Jeden Entwurf öffnen: richtiger Empfänger, gleiche Kennung im Betreff und am Ende, keine eckigen
    Klammern außer um die Kennung. Fehler beheben und erneut lesen. Ist „senden“ noch nicht freigegeben, die fertigen
    Entwürfe vorlegen: jede Briefvariante im Volltext, auch wenn die Person sie früher schon gesehen hat, dazu Empfänger
-   und Kennung. Dann die Auswahl: alle senden, nur bestimmte senden, etwas ändern, als Entwurf liegen lassen. Nach einer
-   Änderung erneut zurücklesen und vorlegen.
+   und Kennung. Dann die Auswahl: alle senden, nur bestimmte senden, etwas ändern, als Entwurf liegen lassen. Bei
+   „senden“ dazusagen: „Danach sehe ich einmal nach, ob alles angekommen ist.“ Nach einer Änderung erneut zurücklesen
+   und vorlegen.
 10. **Senden**, nur wenn freigegeben, höchstens 20 am Tag. Unmittelbar vor jedem Versand, auch eines alten Entwurfs,
     den Entwurf frisch öffnen und Absenderkonto, An, CC, BCC, Betreff, vollständigen Text und Anlagen mit der Freigabe
     vergleichen. Weicht etwas ab oder lässt es sich nicht prüfen, diesen Brief nicht senden und neu fragen. Die übrigen
     dürfen raus. Einen unklaren Versand nie wiederholen, erst in Gesendet nachsehen.
 11. **Labels setzen**, sofort nach jedem Versand: `Databroker` und `Databroker/Wartet`. Neue Entwürfe kann Gmail nicht
     labeln. Verschickt die Person sie selbst, holt Ablauf B das nach.
-12. **Abschließen.** In wenigen Zeilen: wie viele Entwürfe wo liegen („Gmail, Ordner Entwürfe“) oder was gesendet ist,
+12. **Einmal nachsehen**, nur wie angekündigt und nur zu den eben gesendeten Mails: Unzustellbar-Meldungen und erste
+    automatische Antworten. In einem Satz sagen, ob etwas zurückkam. Dazu: „In den ersten Stunden kommen oft
+    automatische Eingangsbestätigungen. Das ist normal, du musst nichts tun. Will eine Firma darin etwas von dir, zeig
+    sie mir.“ Danach nicht mehr ins Postfach sehen, bis die Person fragt oder eine gewählte Prüfung läuft.
+13. **Abschließen.** In wenigen Zeilen: wie viele Entwürfe wo liegen („Gmail, Ordner Entwürfe“) oder was gesendet ist,
     was die Person jetzt tut, auch bei Antwort per Mail, per Post oder gar keiner, und wann es weitergeht. Ist etwas
     gesendet und sind geplante Aufgaben möglich, die Prüfung aus „Dauerbetrieb“ zur Auswahl stellen. Sonst: „Frag mich
     in etwa fünf Wochen: Wie ist der Stand?“
@@ -280,8 +285,10 @@ Nach einem Versand diese Auswahl anbieten, sofern geplante Aufgaben verfügbar s
 
 Der Stichtag liegt etwa fünf Wochen nach dem Versand, als Datum mit Wochentag nennen. Jede Prüfung läuft nach Ablauf B:
 Sie liest, setzt Labels, legt höchstens Entwürfe an schon angeschriebene Firmen an und sendet nichts. Zwischendurch
-meldet sie sich nur, wenn etwas Neues da ist, am Stichtag immer und mit der Frage nach Post und Spam. Danach endet sie. Sind dann noch
-Anträge offen, eine monatliche Prüfung anbieten. Nur anlegen, was die Person gewählt hat.
+meldet sie sich nur bei einer inhaltlichen Antwort, einer Rückfrage, einer Unzustellbar-Meldung oder etwas Unklarem.
+Eine reine Eingangsbestätigung ist kein Grund: Label `Databroker/Wartet` lassen und im nächsten Bericht nennen.
+Verlangt sie etwas, etwa ein Formular oder einen Ausweis, ist sie eine Rückfrage. Am Stichtag meldet sie sich immer,
+mit der Frage nach Post und Spam, und endet. Sind dann noch Anträge offen, eine monatliche Prüfung anbieten. Nur anlegen, was die Person gewählt hat.
 
 **Kontrolle:** Eine Bestätigung kann falsch sein, und neue Lieferungen bringen alte Daten zurück. Nach sechs bis zwölf
 Monaten oder bei neuer Werbepost bei zwei oder drei wichtigen Firmen eine Auskunft (Brief 2) statt eines neuen
@@ -290,7 +297,7 @@ Quelle ist neu, hat die Sperre versagt? Wer sauber gesperrt hat, muss nicht stä
 
 ## Ohne Gmail
 
-**Neue Anträge.** Schritte 3 und 8 bis 12 entfallen, ebenso die Frage in Schritt 7: Die Person verschickt selbst, das
+**Neue Anträge.** Schritte 3 und 8 bis 13 entfallen, ebenso die Frage in Schritt 7: Die Person verschickt selbst, das
 ist ihr Ja. Kannst du keine Webseiten öffnen, bleibt es bei „nicht geprüft“, und die Person vergleicht die Adresse vor
 dem Senden. Fehlen Angaben, die für diesen Antrag nötig sind, erst nur danach fragen und keinen Brief mit Platzhaltern
 liefern. Kontaktdatenbanken und Verzeichnisse brauchen keine Anschrift. Ist alles Nötige da, ohne Rückfrage liefern,

@@ -4,7 +4,7 @@ Aufbau nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Nummern na
 
 ## Unveröffentlicht
 
-## [0.1.1] - 2026-12-31
+## [0.1.1] - 2027-01-01
 
 Erste Fassung, mit der echte Anträge verschickt wurden. Antworten stehen noch aus.
 
@@ -13,6 +13,7 @@ Erste Fassung, mit der echte Anträge verschickt wurden. Antworten stehen noch a
 - Labels entstehen erst nach der Freigabe, zusammen mit den Entwürfen
 - Klare Auswahl nach jedem Schritt: Fertige Entwürfe werden zum Senden, Ändern oder Liegenlassen vorgelegt
 - Nach dem Versand wählst du, wie oft Claude nach Antworten sieht: einmal oder zweimal pro Woche, nur am Stichtag oder gar nicht
+- Nach dem Versand ein angekündigter Blick, ob alles angekommen ist. Reine Eingangsbestätigungen lösen keine eigene Meldung aus
 - Name, Anschrift und Gmail-Konto aus den eigenen Projektanweisungen werden nicht erneut abgefragt
 
 ## [0.1.0] - 2026-12-31
