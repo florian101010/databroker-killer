@@ -2,9 +2,9 @@
 
 Aufbau nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Nummern nach [SemVer](https://semver.org/lang/de/).
 
-## [Unveröffentlicht]
+## [0.1.0] - 2026-12-31
 
-Erste Fassung.
+Erste Fassung. An einem echten Postfach noch nicht erprobt.
 
 - Germany Edition mit Adresshändlern, Auskunfteien, Verzeichnissen, acht Briefen und allen Aufsichtsbehörden
 - Europe Edition als Grundstock: internationale Kontaktdatenbanken und englische Briefe
@@ -16,3 +16,4 @@ Erste Fassung.
 - Vergleich jedes Briefs mit der Freigabe unmittelbar vor dem Versand
 - Kurzbrief für alle, die nur die Werbung stoppen wollen
 - README und Grafiken auch auf Englisch, mit Flaggen-Knöpfen zum Wechseln
+- Fertiges ZIP zum Herunterladen bei jeder Fassung

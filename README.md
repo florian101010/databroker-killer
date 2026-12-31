@@ -69,8 +69,8 @@ gespeichert.
 
 Du brauchst Claude mit eingeschalteter Codeausführung („Settings“ > „Capabilities“). Gmail ist empfohlen, aber kein Muss.
 
-1. **Packen.** Den Ordner [`databroker-killer/`](databroker-killer) als ZIP packen. Der Ordner selbst muss oben im ZIP liegen.
-   Ohne die Testfälle geht es so: `zip -r databroker-killer.zip databroker-killer -x '*/evals/*'`
+1. **Herunterladen.** Das fertige [`databroker-killer.zip`](https://github.com/florian101010/databroker-killer/releases/latest/download/databroker-killer.zip).
+   Nicht entpacken. Selbst packen geht auch: `zip -r databroker-killer.zip databroker-killer -x '*/evals/*'`
 2. **Hochladen.** In Claude „Plugins“ > „Add“ > „Upload plugin“. Zeigt deine Seitenleiste noch „Customize“, dann dort
    „Skills“ > „+“ > „Create skill“ > „Upload a skill“ ([Anleitung](https://support.claude.com/en/articles/12512180-use-skills-in-claude)).
 3. **Gmail verbinden.** Als Connector in Claude. Ohne Gmail bekommst du die Briefe als Text. Der Skill fragt vor jedem
