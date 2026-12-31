@@ -155,6 +155,34 @@ Zwei Läufe mit frischem Haiku: `einstieg` (neu) erfüllt. `erste-welle` liefert
 Adressen „bestätigt“, die es selbst nicht geprüft hatte, und ließ den Betreff zusammensetzen. Beides steht seitdem klarer
 im Skill.
 
+## Codex-Review, Runde 1 von 3 (31.12.2026)
+
+Codex (Astra 6.3, Stufe High) prüfte Stand `eb91d8e` und meldete 16 Hinweise. Claude hat jeden an der genannten Stelle
+nachgelesen. Alle 16 waren berechtigt, bei 6 und 13 fiel die Lösung schlanker aus als vorgeschlagen.
+
+| Nr. | Hinweis | Lösung |
+|---|---|---|
+| 1 | Zurücklesen kam erst nach dem Senden | Erst Entwurf, dann Vergleich von Konto, Empfängern, Betreff, Text und Anlagen unmittelbar vor jedem Versand |
+| 2 | SCHUFA schickt die Datenkopie per Post, im Schutzfall gefährlich | Hinweis bei SCHUFA und CRIF, bei unklarem Antwortweg zurückstellen |
+| 3 | „Was kannst du?“ löst den Skill in einem neuen Chat nicht sicher aus | README nennt „Databroker-Killer, was kannst du?“ |
+| 4 | Angaben wurden vor den Firmen abgefragt | Erst Firmen, dann nur die nötigen Angaben |
+| 5 | Reiner Werbestopp führte zum vollen Löschbrief | Kurzfassung von Brief 1 |
+| 6 | Sperre bei Firmen ohne Treffer wurde nicht erklärt | Ein Satz beim Zeigen statt einer eigenen Frage |
+| 7 | Angezeigter Absender ist fälschbar | Bestätigung in neuer Unterhaltung gilt erst nach Blick in „Original anzeigen“ |
+| 8 | Suche nach Domain öffnete auch private Post | Vor dem Öffnen nach Absender, Betreff und Datum aussortieren |
+| 9 | Ohne Gmail fehlte ein Hinweis zum Datenschutz | Schwärzen und Speichern im Chat werden genannt |
+| 10 | Fristverlängerung ohne tragfähigen Grund | Art. 12 Abs. 3 DSGVO genauer |
+| 11 | Frist nach Ausweisfrage | Zeit bis zur Antwort dazurechnen, sonst „Frist ungeklärt“ |
+| 12 | 18-Monats-Regel ungenau | „in den 18 Monaten nach dem Ausgleich“ |
+| 13 | Filter wirkte wie eine Pflicht | Steht jetzt unter „Später, wenn du magst“ |
+| 14 | „Heute nicht geprüft“ galt pauschal | Bei einzelnen Adressen im jeweiligen Block |
+| 15 | Zwei Bewertungen widersprachen den Regeln | Angepasst |
+| 16 | Prüfskript übersah vier Fehlerarten | Ergänzt, mit vier neuen Gegenproben |
+
+Sieben Läufe mit frischem Haiku: `versand-abweichung` (neu), `vertrauen` (neu), `nur-werbestopp` (neu), `einstieg` und
+`erste-welle` erfüllt. `stand-und-fristen` nannte ein Fristende am Samstag. Die Regel steht seitdem direkt in der
+Fristtabelle.
+
 ## Was offen bleibt
 
 - Labels und Filter sind an keinem echten Postfach getestet. Es ging auch noch kein Brief raus.

@@ -2,8 +2,8 @@
 
 Platzhalter in eckigen Klammern ersetzen, leere Zeilen streichen, nichts erfinden. Reiner Text ohne Formatierung.
 Anschrift nur, wenn die Firmenliste sie vorsieht. Zeilenumbrüche mitten im Satz beim Einsetzen entfernen, sie dienen
-nur der Lesbarkeit dieser Datei. Ohne Gmail-Anbindung lautet die letzte Zeile „Kennung: siehe Betreff“. Im Schutzfall gelten zuerst die Regeln aus `SKILL.md`: keine aktuelle Anschrift, kein
-Angebot einer Antwort per Post.
+nur der Lesbarkeit dieser Datei. Ohne Gmail-Anbindung lautet die letzte Zeile „Kennung: siehe Betreff“. Im Schutzfall
+gelten zuerst die Regeln aus `SKILL.md`: keine aktuelle Anschrift, kein Angebot einer Antwort per Post.
 
 Inhalt: 1 Löschung und Werbesperre, 2 Auskunft, 3 Erinnerung, 4 Antwort auf Ausweisverlangen, 5 Antwort auf
 Ausflüchte, 6 Beschwerde, 7 Eintrag in einem Verzeichnis, 8 Falscher oder zu alter Eintrag bei einer Auskunftei
@@ -39,9 +39,8 @@ Meine E-Mail-Adresse dient nur der Antwort. Bitte verknüpfen Sie sie nicht mit 
 Bitte löschen oder ändern Sie keine Daten von Personen mit demselben Namen.
 
 Bitte antworten Sie mir innerhalb eines Monats nach Eingang (Art. 12 Abs. 3 DSGVO) per E-Mail oder per Post an meine
-oben genannte Anschrift. Falls Sie den Antrag
-ganz oder teilweise ablehnen, nennen Sie mir bitte die Gründe (Art. 12 Abs. 4 DSGVO). Falls Sie keine Daten über mich
-gespeichert haben, genügt eine kurze Bestätigung. [Nehmen Sie mich auch dann in die Sperrliste auf.]
+oben genannte Anschrift. Falls Sie den Antrag ganz oder teilweise ablehnen, nennen Sie mir bitte die Gründe (Art. 12
+Abs. 4 DSGVO). Falls Sie keine Daten über mich gespeichert haben, genügt eine kurze Bestätigung. [Nehmen Sie mich auch dann in die Sperrliste auf.]
 
 Mit freundlichen Grüßen
 [Vor- und Nachname]
@@ -49,11 +48,13 @@ Mit freundlichen Grüßen
 Kennung: DABRO-DE-XXXXXX
 ```
 
+- **Nur Werbestopp, keine Löschung:** Betreff `Werbewiderspruch nach DSGVO [DABRO-DE-XXXXXX]`. Nur Absatz 1 und 3
+  nehmen und neu nummerieren, die Absätze 2 und 4 und den Satz „Bitte löschen oder ändern Sie keine Daten …“ streichen.
 - Verlangt die Firmenliste die E-Mail zur Suche (Gewinnspiele), den Satz zur E-Mail-Adresse durch `E-Mail: […]`
   ersetzen.
 - Die Antwort per Post bleibt im Brief, weil manche Firmen Auskünfte nur so verschicken. Im Schutzfall streichen.
 - Der letzte Satz in Klammern ist eine Entscheidung der Person: Er schützt vor späteren Lieferungen, die Firma behält
-  dafür aber Name und Anschrift. Empfehlung bei Adresshändlern: drinlassen.
+  dafür aber Name und Anschrift. Empfehlung bei Adresshändlern: drinlassen und beim Zeigen dazusagen.
 - Bei Deutsche Post Adress vorher fragen, ob ein Nachsendeauftrag oder eine Umzugsmitteilung läuft, die weiterlaufen
   soll. Dann ergänzen: „[Mein Nachsendeauftrag / Meine Umzugsmitteilung] ist davon nicht betroffen und soll
   unverändert weiterlaufen.“

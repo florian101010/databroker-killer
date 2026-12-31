@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-Für jede der fünf Firmen wird genau ein Statuslabel genannt: AZ Direct Erledigt, Deutsche Post Direkt Wartet, die drei anderen „Du bist dran“.
+Jede Unterhaltung hat genau ein Statuslabel: AZ Direct Erledigt, Deutsche Post Direkt Wartet, Capaneo und panadress „Du bist dran“. Bei ABIS steht der echte Antrag auf Wartet und nur die verdächtige Mail auf „Du bist dran“.

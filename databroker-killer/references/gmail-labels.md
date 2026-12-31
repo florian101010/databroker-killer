@@ -30,7 +30,7 @@ entfernen. Die Edition steht schon in der Kennung und braucht kein eigenes Label
 2. **Gmail-Filter.** Er hängt `Databroker` an eingehende Mails mit der Kennung, sofort und ohne Claude, auch wenn die
    Firma eine neue Unterhaltung beginnt. Der Connector kann keine Filter anlegen, das macht die Person einmal selbst.
 3. **Beim Prüfen.** Antworten ohne Kennung findet nur dieser Schritt: je offener Firma nach Absenderdomain seit dem
-   Versand suchen. Bei eindeutigem Bezug zum Antrag labeln. Werbung, Rechnungen oder Kontomails derselben Firma nicht.
+   Versand suchen, vor dem Öffnen nach Betreff und Datum aussortieren. Bei eindeutigem Bezug zum Antrag labeln. Werbung, Rechnungen oder Kontomails derselben Firma nicht.
 
 Das Statuslabel ändert sich nur, wenn der Skill läuft. Wer es aktuell halten will, nutzt die geplante Prüfung.
 

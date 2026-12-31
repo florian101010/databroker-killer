@@ -21,6 +21,10 @@ FAELLE = [
     ("Brief gibt es nicht", "SKILL.md", "Brief 7", "Brief 17"),
     ("Verweis ins Leere", "SKILL.md", "`references/antworten.md`", "`references/antwort.md`"),
     ("Spalte zu viel", DE + "recht.md", "| Berichtigung | 16 |", "| Berichtigung | 16 | |"),
+    ("Kopf nicht geschlossen", "SKILL.md", "license: MIT\n---\n", "license: MIT\n"),
+    ("falsche Lizenz im Kopf", "SKILL.md", "license: MIT", "license: GPL-3.0"),
+    ("Spalte falsch benannt", DE + "firmen.md", "| Firma | Empfänger |", "| Firma | Empfaenger |"),
+    ("Beispielempfänger verfälscht", "SKILL.md", "An: datenschutz@az-direct.com", "An: datenschutz@az-direkt.com"),
     ("Lizenz weicht ab", "LICENSE", "MIT License", "Andere Lizenz"),
 ]
 

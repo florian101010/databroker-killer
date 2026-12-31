@@ -32,7 +32,7 @@ deinem Ja. Vorher geht keine Nachricht an eine Firma oder Behörde.
   <img src="docs/assets/readme/freigabe.svg" width="100%" alt="Kein Versand ohne dein Ja. Entwürfe warten, bis du sie freigibst.">
 </picture>
 
-Nicht sicher, womit du anfängst? Schreib „Was kannst du?“, dann fragt Claude nach deinem Ziel. Kommandos musst du dir
+Nicht sicher, womit du anfängst? Schreib „Databroker-Killer, was kannst du?“, dann fragt Claude nach deinem Ziel. Kommandos musst du dir
 keine merken.
 
 | Das sagst du | Das passiert |
@@ -56,7 +56,9 @@ oder schon verbunden hast. Es kommt kein weiterer Dienst dazu, der dein Postfach
 | **Was speichert Anthropic?** | Was Claude aus deinen Mails liest, liegt mit im Chat. Löschst du den Chat, wird es laut Anthropic mit gelöscht ([Anthropic zu Gmail](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)). |
 | **Kann ich nachsehen?** | Ja, jede Zeile liegt offen in [`databroker-killer/`](databroker-killer). Nur einige Testfälle enthalten ein kleines Skript, das ihre Beispieldatei kopiert. Es gehört nicht ins ZIP. |
 
-Den Gmail-Connector kannst du in Claude jederzeit trennen. Ohne ihn schreibt der Skill dir die Briefe als Text.
+Den Gmail-Connector kannst du in Claude jederzeit trennen. Ohne ihn schreibt der Skill dir die Briefe als Text, und du
+fügst Antworten selbst ein. Schwärze dabei Zugangscodes, Ausweisnummern und Daten anderer Personen, denn der Chat wird
+gespeichert.
 
 ## Einrichten
 
@@ -67,8 +69,12 @@ Du brauchst Claude mit eingeschalteter Codeausführung („Settings“ > „Capa
 2. **Hochladen.** In Claude „Plugins“ > „Add“ > „Upload plugin“. Zeigt deine Seitenleiste noch „Customize“, dann dort
    „Skills“ > „+“ > „Create skill“ > „Upload a skill“ ([Anleitung](https://support.claude.com/en/articles/12512180-use-skills-in-claude)).
 3. **Gmail verbinden.** Als Connector in Claude. Ohne Gmail bekommst du die Briefe als Text.
-4. **Filter anlegen.** Einmal je Postfach, [Anleitung](databroker-killer/references/gmail-labels.md#filter-einrichten-einmal-je-gmail-konto-am-computer).
-5. **Loslegen** mit dem Satz von oben.
+4. **Loslegen** mit dem Satz von oben. Reagiert Claude nicht darauf, ist der Skill noch ausgeschaltet: in derselben
+   Liste einschalten.
+
+**Später, wenn du magst:** ein Gmail-Filter, der Antworten sofort markiert. Er geht nur am Computer und einmal je
+Postfach ([Anleitung](databroker-killer/references/gmail-labels.md#filter-einrichten-einmal-je-gmail-konto-am-computer)). Ohne ihn findet Claude die
+Antworten, sobald du nach dem Stand fragst.
 
 ## So läuft es ab
 

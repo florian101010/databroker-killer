@@ -80,8 +80,8 @@ steht in `SKILL.md`, Ablauf A, „Adresse prüfen“.
 
 | Firma | Empfänger | Belege | Zusätzliche Angaben |
 |---|---|---|---|
-| SCHUFA Holding AG, Wiesbaden | datenschutz@schufa.de | DA, DL | Name, Anschrift. Frühere nur bei Umzug in den letzten 12 Monaten. Kostenlos ist die „Datenkopie nach Art. 15 DS-GVO“, nicht die BonitätsAuskunft. |
-| CRIF GmbH, München | selbstauskunft.de@crif.com | [Verbraucherzentrale](https://www.verbraucherzentrale-niedersachsen.de/themen/internet-telefon/datenschutz/scoring-auskunftei-es-geht-um-ihre-kreditwuerdigkeit) | Name, Anschrift. Postfach für die Datenkopie, Datenschutz sonst: datenschutz.de@crif.com. Antwortet per Post und verlangt oft einen Identitätsnachweis. **Vorher sagen:** Laut CRIF können Angaben aus dem Antrag nach Prüfung in den Bestand übernommen werden. |
+| SCHUFA Holding AG, Wiesbaden | datenschutz@schufa.de | DA, DL | Name, Anschrift. Frühere nur bei Umzug in den letzten 12 Monaten. Kostenlos ist die „Datenkopie nach Art. 15 DS-GVO“, nicht die BonitätsAuskunft. Kommt laut SCHUFA per Post, im Schutzfall zurückstellen. |
+| CRIF GmbH, München | selbstauskunft.de@crif.com | [Verbraucherzentrale](https://www.verbraucherzentrale-niedersachsen.de/themen/internet-telefon/datenschutz/scoring-auskunftei-es-geht-um-ihre-kreditwuerdigkeit) | Name, Anschrift. Postfach für die Datenkopie, Datenschutz sonst: datenschutz.de@crif.com. Antwortet per Post und verlangt oft einen Identitätsnachweis, im Schutzfall zurückstellen. **Vorher sagen:** Laut CRIF können Angaben aus dem Antrag nach Prüfung in den Bestand übernommen werden. |
 | infoscore Consumer Data GmbH (Experian), Baden-Baden | ICD-Datenschutz@experian.com | DA, DL | Name, Anschrift, Geburtsdatum |
 | Verband der Vereine Creditreform e.V., Neuss | datenschutz@verband.creditreform.de | DA, DL | Name, Anschrift |
 | Besurance HIS GmbH, Wiesbaden (Hinweissystem der Versicherer) | datenschutz@besurance-his.de | DA, DL | Name, Anschrift, Geburtsdatum. Kennzeichen und Fahrgestellnummer freiwillig. |

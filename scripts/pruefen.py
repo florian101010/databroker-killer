@@ -33,6 +33,8 @@ def pruefe_empfaenger(texte, skill):
             kopf = tabelle[0][1]
             spalte = next((i for i, k in enumerate(kopf) if k in ("Empfänger", "E-Mail")), None)
             if spalte is None:
+                if any(MAIL.fullmatch(z) for _, zellen in tabelle for z in zellen):
+                    fehler.append(f"{name}:{tabelle[0][0]}: Adressen, aber keine Spalte „Empfänger“ oder „E-Mail“")
                 continue
             for nr, zellen in tabelle[2:]:
                 wert = zellen[spalte] if spalte < len(zellen) else ""
@@ -46,6 +48,9 @@ def pruefe_empfaenger(texte, skill):
                     gesehen[wert.lower()] = f"{name}:{nr}"
     if not gesehen:
         fehler.append("Keine Empfängertabelle gefunden")
+    for adresse in re.findall(r"^\s*An: (\S+)$", texte[skill / "SKILL.md"], re.M):
+        if adresse.lower() not in gesehen:
+            fehler.append(f"SKILL.md: Beispielempfänger steht in keiner Liste: {adresse}")
     return fehler
 
 
@@ -65,9 +70,15 @@ def pruefen(wurzel: Path) -> list[str]:
     texte = {p: p.read_text(encoding="utf-8") for p in sorted(skill.rglob("*.md")) if "evals" not in p.parts}
     haupt = texte[skill / "SKILL.md"]
 
-    if not re.search(rf"^name: {re.escape(skill.name)}$", haupt, re.M):
+    block = re.match(r"---\n(.*?)\n---\n", haupt, re.S)
+    kopf = block[1] if block else ""
+    if not block:
+        fehler.append("SKILL.md: YAML-Kopf fehlt oder ist nicht geschlossen")
+    if not re.search(r"^license: MIT$", kopf, re.M):
+        fehler.append("SKILL.md: „license: MIT“ fehlt im Kopf")
+    if not re.search(rf"^name: {re.escape(skill.name)}$", kopf, re.M):
         fehler.append("SKILL.md: Name fehlt oder weicht vom Ordner ab")
-    beschreibung = re.search(r'^description: "(.*)"$', haupt, re.M)
+    beschreibung = re.search(r'^description: "(.*)"$', kopf, re.M)
     if not beschreibung or len(beschreibung[1]) > 1024:
         fehler.append("SKILL.md: Beschreibung fehlt oder ist länger als 1024 Zeichen")
     if len(haupt.splitlines()) > 500:

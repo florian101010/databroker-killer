@@ -30,11 +30,12 @@ gelöscht wird.
   späteren Eingang, vorsichtshalber diesen nehmen. Bei verzögerter Zustellung gilt `references/antworten.md`.
   Beispiel: gesendet am 15. Januar, Frist 15. Februar. Fehlt der Tag im Folgemonat, zählt der letzte Tag des Monats.
   Fällt das Ende auf Samstag, Sonntag oder Feiertag, gilt der nächste Werktag.
-- **Verlängerung:** bis zu zwei weitere Monate, aber nur mit Begründung innerhalb des ersten Monats. Kommt die
-  Mitteilung später, bleibt der Antrag überfällig.
+- **Verlängerung:** bis zu zwei weitere Monate, aber nur mit Mitteilung innerhalb des ersten Monats und nur, soweit
+  Komplexität und Zahl der Anträge es nötig machen (Art. 12 Abs. 3). Kommt die Mitteilung später oder fehlt ein
+  nachvollziehbarer Grund, hilft sie der Firma nicht.
 - **Ausweisfrage:** Hat die Firma zügig und mit konkretem Grund nach der Identität gefragt, kann die Frist bis zur
   Antwort ruhen (Leitlinien 01/2022 des Europäischen Datenschutzausschusses). Deshalb bald antworten und erst danach
-  mahnen.
+  mahnen. Die Zeit bis zur ausreichenden Antwort vorsichtshalber zur Frist dazurechnen.
 - **Ablehnung:** innerhalb eines Monats mit Gründen und Hinweis auf Beschwerde und Rechtsweg (Art. 12 Abs. 4).
 - **Unsere Kulanz:** Erinnerung frühestens drei Tage nach Fristende. Nach der Erinnerung 14 Tage. Das ist unsere Wahl,
   keine gesetzliche Frist.
@@ -54,7 +55,8 @@ Werbewiderspruch passt dort nicht. Sinnvoll ist die Auskunft und danach, falls e
 Firma ihn gar nicht speichern durfte oder im Einzelfall besondere Umstände dagegen sprechen (Brief 8):
 
 - **Bezahlte Forderung:** nach den Verhaltensregeln der Branche meist drei Jahre. 18 Monate, wenn innerhalb von 100
-  Tagen nach der Meldung bezahlt wurde, seither nichts Neues gemeldet ist und nichts im Schuldnerverzeichnis oder
+  Tagen nach der Meldung bezahlt wurde, in den 18 Monaten nach dem Ausgleich keine weiteren Negativdaten gemeldet wurden
+  und nichts im Schuldnerverzeichnis oder
   Insolvenzregister steht ([Hessische
   Aufsicht](https://datenschutz.hessen.de/datenschutz/kreditwirtschaft-auskunfteien-und-inkasso/fragen-und-antworten-zu-auskunfteien/speicherung-von-bereits-ausgeglichenen-forderungen)).
   Sofortige Löschung nach Zahlung gibt es nicht automatisch, besondere Umstände des Einzelfalls muss die Auskunftei

@@ -13,3 +13,5 @@ Erste Fassung.
 - Ohne Gmail: fertige Briefe zum Kopieren
 - Prüfskript mit Gegenprobe und Testfälle mit erfundenen Postfächern
 - Klare Grenze im Postfach: nur suchen, lesen, eigene Entwürfe, eigene Labels und Versand nach Freigabe
+- Vergleich jedes Briefs mit der Freigabe unmittelbar vor dem Versand
+- Kurzbrief für alle, die nur die Werbung stoppen wollen

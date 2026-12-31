@@ -9,6 +9,8 @@ Inhalt: Suche, Ist die Antwort echt?, Einordnen, Frist, Auskunft auswerten, Welc
 1. `"DABRO-DE" OR "DABRO-EU" OR "DABRO-US"`, dazu `label:Databroker`. Der Connector zeigt keinen Spam. Fehlt eine
    Antwort, die Person bitten, im Spamordner nach `DABRO` zu suchen.
 2. Je offener Firma `from:<Domain>` seit dem Versand. Ticketsysteme beginnen oft eine neue Unterhaltung ohne Kennung.
+   Erst Absender, Betreff und Datum ansehen. Nur öffnen, was zum Antrag passt (Datenschutz, Auskunft, Löschung, Ticket,
+   Anfrage). Unklares ohne Öffnen nennen und fragen. Rechnungen und Kundenpost gehen den Skill nichts an.
 3. `from:mailer-daemon` oder `from:postmaster` seit dem Versand.
 4. Je offener Firma ihr Name zusammen mit `(Löschung OR gelöscht OR Auskunft OR DSGVO OR Datenschutz)`, wieder seit
    dem Versand. So fallen Dienstleister und Fälschungen von fremden Domains auf.
@@ -24,8 +26,10 @@ Der Versandtag ist das Datum der gesendeten Mail. Ein Entwurf hat keine Frist.
 Zwei Fragen, die nicht dasselbe sind:
 
 - **Wozu gehört sie?** Das zeigen Kennung und Unterhaltung.
-- **Von wem kommt sie?** Das zeigt nur der Absender. Für „erledigt“ muss die Domain erkennbar der Firma gehören, also
-  die sein, an die wir geschrieben haben oder die auf ihrer Webseite steht. Eine freundliche Löschbestätigung von
+- **Von wem kommt sie?** Der angezeigte Absender ist ein Hinweis, aber fälschbar. Für „erledigt“ muss die Domain
+  erkennbar der Firma gehören, also die sein, an die wir geschrieben haben oder die auf ihrer Webseite steht, **und** die
+  Mail in unserer Unterhaltung liegen. Kommt sie mit passender Domain in einer neuen Unterhaltung, heißt der Stand
+  „laut Mail gelöscht, Absender noch nicht bestätigt“, bis die Person in Gmail nachgesehen hat (siehe unten). Eine freundliche Löschbestätigung von
   einer fremden Domain ist „bitte ansehen“, auch mit richtiger Kennung und ganz ohne Link oder Forderung. Sonst
   schließt eine Fälschung einen echten Antrag.
 
@@ -38,8 +42,8 @@ Dazu gilt:
 - **Freemail-Absender** (gmail.com, gmx.de, web.de) belegen nie, dass eine Firma antwortet.
 - **Unzustellbar-Meldungen** lassen sich fälschen. Sie zählen nur, wenn sie genau die Adresse nennen, an die wir
   geschrieben haben. Eine dort oder in einer Antwort genannte neue Adresse erst auf der Firmenseite bestätigen.
-- Ob die Absenderdomain technisch bestätigt ist, zeigt der Connector nicht. Bei Zweifeln kann die Person in Gmail
-  „Original anzeigen“ öffnen. Dort sollte bei DMARC „PASS“ mit der Domain der Firma stehen.
+- Ob die Absenderdomain technisch bestätigt ist, zeigt der Connector nicht. Bei Zweifeln und bei
+  jeder Bestätigung in einer neuen Unterhaltung kann die Person am Computer in Gmail „Original anzeigen“ öffnen. Dort sollte bei DMARC „PASS“ mit der Domain der Firma stehen.
 - **Unsere Kennung allein ist kein Beweis.** Sie steht in jeder Weiterleitung unseres Briefs. Verlangt eine Mail mit
   Kennung etwas Ungewöhnliches, gilt trotzdem „bitte ansehen“.
 
@@ -58,7 +62,8 @@ neu schreibt: Unter der Antwort hängt oft unser eigener Brief, und dort steht a
 | Nur „Ihr Ticket wurde geschlossen“ | Eingang bestätigt | Kein Ergebnis, Frist läuft weiter |
 | Daten gelöscht und gesperrt | Erledigt | Herkunft und Empfänger notieren, falls genannt |
 | Gelöscht, aber keine Sperre erwähnt | Teilweise | Brief 5, „Gelöscht, von einer Sperre keine Rede“ |
-| Nur für Werbung gesperrt oder abgemeldet, Löschung nicht erwähnt | Prüfen | Brief 5, „Werbung gesperrt, von Löschung keine Rede“ |
+| Nur für Werbung gesperrt oder abgemeldet, und mehr war nicht verlangt | Erledigt | Nichts weiter |
+| Nur für Werbung gesperrt oder abgemeldet, Löschung verlangt, aber nicht erwähnt | Prüfen | Brief 5, „Werbung gesperrt, von Löschung keine Rede“ |
 | Nur ein Teil bestätigt, zum Beispiel nur eine von zwei Anschriften | Teilweise | Brief 5, „Nur ein Teil bestätigt“ |
 | Keine Daten gefunden | Erledigt, keine Daten | Keine weiteren Angaben nachreichen. War die Sperre gewünscht und ist nicht bestätigt, als offene Frage nennen |
 | Nur nach der E-Mail-Adresse gesucht und nichts gefunden | Teilweise | Brief 5, „Nur nach der E-Mail gesucht“ |
@@ -66,10 +71,11 @@ neu schreibt: Unter der Antwort hängt oft unser eigener Brief, und dort steht a
 | Auskunft mit Daten | Auskunft da | Auswerten, siehe unten. Will die Person danach löschen lassen, ist das ein neuer Antrag |
 | Bitte Ausweis oder weitere Angaben | Rückfrage | Brief 4, Person entscheidet |
 | Bitte Formular nutzen oder Link bestätigen | Person nötig | In die Sammelliste, mit Absenderdomain und Zweck. Link nicht öffnen |
-| Verlängerung mit Begründung | Verlängert | Nur, wenn sie im ersten Monat kam. Neue Frist: höchstens drei Monate ab Eingang. Kam sie später: überfällig |
+| Verlängerung mit Begründung | Verlängert | Nur, wenn sie im ersten Monat kam und nachvollziehbar sagt, warum der Antrag oder die Zahl der Anträge es nötig macht. Ein pauschales „hohes Aufkommen“ mit Brief 5 hinterfragen. Neue Frist: höchstens drei Monate ab Eingang. Kam sie später: überfällig |
 | Ablehnung | Abgelehnt | Grund mit `editionen/de/recht.md` vergleichen, Brief 5 oder Beschwerde |
 | Kostenpflichtiges Angebot | Prüfen | Brief 5, „Kostenpflichtiges Angebot“. Frist läuft weiter |
 | Zustellung verzögert, Server versucht es weiter | Zustellung unklar | Bis zu drei Tage warten, nicht neu senden. Danach die Person nach einer endgültigen Fehlermeldung suchen lassen. Gibt es keine, bleibt die Zustellung unbewiesen. Die Frist zählt dann vorläufig ab dem dritten Tag nach dem Versand statt ab dem Versandtag. Statt zu mahnen, den Zusatz zur unklaren Zustellung aus Brief 3 nehmen |
+| Bestätigung mit passender Domain, aber in neuer Unterhaltung | Bitte ansehen | Person prüft „Original anzeigen“, danach wie oben einordnen |
 | Mail endgültig unzustellbar | Nicht zugestellt | Adresse auf der Datenschutzseite suchen, neuer Entwurf. Die Frist beginnt neu |
 | Nicht eindeutig | Bitte ansehen | Satz zitieren, Einschätzung nennen |
 
@@ -86,14 +92,16 @@ Auskunft, Brief 8) hat eine neue Frist ab seinem Versand. Ein Folgebrief zum sel
 
 | Zeitpunkt | Schritt |
 |---|---|
-| Versandtag plus ein Monat | Frist |
+| Versandtag plus ein Monat, an Samstag, Sonntag oder Feiertag der nächste Werktag | Frist. Den Wochentag jedes Fristendes nachrechnen |
 | Frist plus drei Tage, keine inhaltliche Antwort | Entwurf der Erinnerung |
 | Tatsächlicher Versand der Erinnerung plus 14 Tage | Entwurf der Beschwerde |
 
 Eine Eingangsbestätigung hält die Frist nicht an. Bei einer Ausweisfrage trotzdem das Datum nennen, mit dem Zusatz
-„kann bis zu deiner Antwort ruhen“. Fallen unsere eigenen 14 Tage auf ein Wochenende oder einen Feiertag, den nächsten
-Werktag nehmen. Vor jeder Erinnerung noch einmal nach Antworten suchen und nach Briefpost und Spam fragen. Monats- und
-Wochenendregel stehen in `editionen/de/recht.md`.
+„kann bis zu deiner Antwort ruhen“. War die Frage begründet und ist beantwortet, die Tage zwischen Frage und
+ausreichender Antwort vorsichtshalber dazurechnen. Ist das nicht klar zu berechnen, „Frist ungeklärt“ schreiben und
+weder „überfällig“ behaupten noch mahnen, sondern nach dem Stand fragen. Fallen unsere eigenen 14 Tage auf ein Wochenende oder einen Feiertag, den nächsten
+Werktag nehmen. Vor jeder Erinnerung noch einmal nach Antworten suchen und nach Briefpost und Spam fragen. Die Regel für
+kürzere Monate steht in `editionen/de/recht.md`.
 
 ## Auskunft auswerten
 
