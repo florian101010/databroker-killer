@@ -36,6 +36,8 @@ Person treffen kann. Nichts hochladen.
 
 ## Brief: Auskunft
 
+Ohne Gmail-Anbindung lautet die letzte Zeile „Reference: see subject line“.
+
 Subject: `GDPR access request [DABRO-EU-XXXXXX]`
 
 ```

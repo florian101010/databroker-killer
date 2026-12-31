@@ -2,7 +2,7 @@
 
 Platzhalter in eckigen Klammern ersetzen, leere Zeilen streichen, nichts erfinden. Reiner Text ohne Formatierung.
 Anschrift nur, wenn die Firmenliste sie vorsieht. Zeilenumbrüche mitten im Satz beim Einsetzen entfernen, sie dienen
-nur der Lesbarkeit dieser Datei. Im Schutzfall gelten zuerst die Regeln aus `SKILL.md`: keine aktuelle Anschrift, kein
+nur der Lesbarkeit dieser Datei. Ohne Gmail-Anbindung lautet die letzte Zeile „Kennung: siehe Betreff“. Im Schutzfall gelten zuerst die Regeln aus `SKILL.md`: keine aktuelle Anschrift, kein
 Angebot einer Antwort per Post.
 
 Inhalt: 1 Löschung und Werbesperre, 2 Auskunft, 3 Erinnerung, 4 Antwort auf Ausweisverlangen, 5 Antwort auf
@@ -50,6 +50,8 @@ Kennung: DABRO-DE-XXXXXX
 
 - Verlangt die Firmenliste die E-Mail zur Suche (Gewinnspiele), den Satz zur E-Mail-Adresse durch `E-Mail: […]`
   ersetzen.
+- Schickt die Firma Auskünfte laut Firmenliste nur per Post (Acxiom), „per E-Mail“ ersetzen: „per E-Mail oder per Post an
+  die genannte Anschrift“. Nicht im Schutzfall.
 - Der letzte Satz in Klammern ist eine Entscheidung der Person: Er schützt vor späteren Lieferungen, die Firma behält
   dafür aber Name und Anschrift. Empfehlung bei Adresshändlern: drinlassen.
 - Bei Deutsche Post Adress vorher fragen, ob ein Nachsendeauftrag oder eine Umzugsmitteilung läuft, die weiterlaufen

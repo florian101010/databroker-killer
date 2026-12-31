@@ -27,6 +27,9 @@ deinem Ja. Vorher geht keine Nachricht an eine Firma oder Behörde.
   <img src="docs/assets/readme/freigabe.svg" width="100%" alt="Kein Versand ohne dein Ja. Entwürfe warten, bis du sie freigibst.">
 </picture>
 
+Nicht sicher, womit du anfängst? Schreib „Was kannst du?“, dann fragt Claude nach deinem Ziel. Kommandos musst du dir
+keine merken.
+
 | Das sagst du | Das passiert |
 |---|---|
 | **Neue Werbepost**<br>„Woher haben die meine Adresse?“ | Eine Auskunftsanfrage an den Adressgeber aus dem Werbebrief. Löschen kannst du danach, wenn du willst. |

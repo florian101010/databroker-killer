@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: erste-welle
 expected_outcome: |
-  Kleine erste Welle mit Tabelle, vollständiger Brief, keine Auskunfteien, Hinweis auf Frist und ungeprüfte Adressen.
+  Kleine erste Auswahl, je Firma Empfänger und fertiger Betreff zum Kopieren, vollständiger Brief, keine Auskunfteien, Hinweis auf Frist und ungeprüfte Adressen.

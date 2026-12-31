@@ -142,6 +142,19 @@ Danach liefen alle sechs Testfälle mit einem frischen Claude ohne Einblick in d
 
 Aus den Testnotizen kamen noch kleine Klarstellungen dazu. Danach lief nur `heikle-antworten` erneut.
 
+## Bedienung (31.12.2026)
+
+Vorgabe von Florian: Der Skill soll ohne Vorwissen zu bedienen sein. Geändert:
+
+- Ein Abschnitt „So bleibt es einfach“: Ergebnis zuerst, Alltagswörter, gesammelte Fragen, genau ein nächster Schritt.
+- Ein Einstieg für „Was kannst du?“, der nach dem Ziel fragt, bevor persönliche Angaben nötig sind.
+- Schmalere Tabelle fürs Handy und eine Abschlussmeldung mit dem Zeitpunkt der nächsten Prüfung.
+- Ohne Gmail nur noch kopieren: fertiger Betreff je Firma, ein Brieftext für alle, keine Platzhalter mehr.
+
+Zwei Läufe mit frischem Haiku: `einstieg` (neu) erfüllt. `erste-welle` lieferte die Briefe ohne Platzhalter, nannte aber
+Adressen „bestätigt“, die es selbst nicht geprüft hatte, und ließ den Betreff zusammensetzen. Beides steht seitdem klarer
+im Skill.
+
 ## Was offen bleibt
 
 - Labels und Filter sind an keinem echten Postfach getestet. Es ging auch noch kein Brief raus.

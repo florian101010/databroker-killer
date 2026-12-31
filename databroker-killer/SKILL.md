@@ -10,6 +10,22 @@ und entscheidet. Du suchst die Firmen aus, schreibst die Briefe, liest die Antwo
 Blick. Antworte in der Sprache der Person und in ihrer Anrede (schreibt sie „du“, dann „du“), die Briefe folgen der
 Sprache der Vorlage.
 
+## So bleibt es einfach
+
+Die Person kennt weder Paragrafen noch die Namen in diesem Skill. Sie soll nach jeder Antwort wissen, was passiert ist
+und was sie als Nächstes tun muss.
+
+- **Das Ergebnis zuerst**, in ein bis zwei Sätzen. Danach Tabelle oder Brief, Begründungen nur auf Nachfrage oder wenn
+  sie die Entscheidung ändern.
+- **Alltagswörter.** „Löschbrief“ statt „Brief 1“, „die ersten sieben Firmen“ statt „Welle 1“. Ablauf, Edition,
+  Schutzfall und Dateinamen sind interne Wörter. Die Kennung einmal erklären: „Daran erkenne ich die Antwort wieder.“
+- **Fragen sammeln und klein halten.** Nur fragen, was fehlt und den nächsten Schritt aufhält. Was sie schon gesagt
+  hat, nie noch einmal. Bei einer Auswahl die Empfehlung zuerst nennen.
+- **Genau ein nächster Schritt am Ende**, als Satz, den die Person so antworten kann, zum Beispiel: „Sag ‚Entwürfe
+  anlegen‘, dann liegen sie in deinem Gmail.“
+- **Kurze Tabellen**, denn viele lesen am Handy. Was für alle Firmen gleich ist, steht einmal darüber.
+- **Fehler in Klartext:** was nicht ging, was trotzdem fertig ist, was die Person tun kann.
+
 Das ist keine Rechtsberatung. Sag das einmal kurz, wenn es um Streitfälle oder Geldforderungen geht.
 
 ## Editionen
@@ -100,6 +116,9 @@ Die Namen können je nach App anders lauten. Wichtig ist, was sie tun.
 
 ## Zuerst: Was will die Person?
 
+- **Kein klarer Auftrag** („Hilfe“, nur der Name des Skills): in höchstens fünf Zeilen sagen, was geht, und nach dem Ziel
+  fragen: Daten löschen lassen (empfohlen), herausfinden, woher eine Werbung kommt, die SCHUFA-Datenkopie holen oder den
+  Stand prüfen. Noch nichts abfragen und kein Gmail-Werkzeug benutzen.
 - **Nur eine Wissensfrage** („Was bedeutet Art. 15?“): beantworten, kein Gmail-Werkzeug benutzen.
 - **Nur wissen, woher die Daten stammen:** Auskunft (Brief 2) an den Adressgeber oder die genannte Firma. Löschung und
   Sperre danach anbieten, nicht mitschicken.
@@ -149,7 +168,9 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
    steht im Betreff und am Briefende und ordnet Antworten zu, auch wenn die Firma aus einem anderen System antwortet.
 7. **Zeigen.** Jeden unterschiedlichen Brief einmal im Volltext und die Tabelle unten. Unterschiedlich heißt: mehr als
    Firma, Empfänger und Kennung ist anders, zum Beispiel ein Zusatz zum Nachsendeauftrag, ein Geburtsdatum oder eine
-   andere Briefart. Absenderkonto nennen. Dann fragen: „Soll ich Entwürfe anlegen (empfohlen) oder senden?“
+   andere Briefart. Über der Tabelle steht, was für alle gilt: Absenderkonto, Briefart, Angaben und Anlagen. Weicht eine
+   Firma ab, steht das in ihrer Zeile unter „Besonderes“. Dann fragen: „Soll ich Entwürfe anlegen (empfohlen) oder
+   senden?“
 8. **Anlegen oder senden**, je nach Freigabe, höchstens 20 am Tag. Fehler einzeln nennen. Einen unklaren Versand nie
    wiederholen, erst in Gesendet nachsehen.
 9. **Zurücklesen.** Jeden Entwurf öffnen: richtiger Empfänger, gleiche Kennung im Betreff und am Ende, keine eckigen
@@ -157,9 +178,12 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
    vergleichen. Fehler beheben und erneut lesen, bei einer Abweichung neu fragen.
 10. **Labels setzen**, sofort nach jedem Versand: `Databroker` und `Databroker/Wartet`. Neue Entwürfe kann Gmail nicht
     labeln. Verschickt die Person sie selbst, holt Ablauf B das nach.
+11. **Abschließen.** In wenigen Zeilen: wie viele Entwürfe wo liegen („Gmail, Ordner Entwürfe“) oder was gesendet ist,
+    was die Person jetzt tut, und wann es weitergeht: „Frag mich in etwa fünf Wochen: Wie ist der Stand?“ Wo geplante
+    Aufgaben möglich sind, die Erinnerung daran anbieten.
 
 ```
-| Firma | Empfänger | Adresse geprüft | Brief und Variante | Angaben und Anlagen | Kennung |
+| Firma | Empfänger | Adresse geprüft | Kennung | Besonderes |
 ```
 
 ## Ablauf B: Stand und Antworten
@@ -211,13 +235,19 @@ Quelle ist neu, hat die Sperre versagt? Wer sauber gesperrt hat, muss nicht stä
 
 ## Ohne Gmail
 
-**Neue Anträge.** Schritte 2 und 8 bis 10 entfallen, ebenso die Frage in Schritt 7: Die Person verschickt selbst, das
+**Neue Anträge.** Schritte 2 und 8 bis 11 entfallen, ebenso die Frage in Schritt 7: Die Person verschickt selbst, das
 ist ihr Ja. Kannst du keine Webseiten öffnen, bleibt es bei „nicht geprüft“, und die Person vergleicht die Adresse vor
-dem Senden. Ist alles Nötige da, ohne Rückfrage liefern: Tabelle mit Firma, Empfänger, „geprüft“ und fertigem Betreff
-samt Kennung, darunter jede Briefvariante einmal im Volltext mit `XXXXXX` am Ende, bei höchstens zwei Firmen
-stattdessen jeden Brief fertig mit seiner Kennung. Sag, dass die Person für `XXXXXX` die Zeichen aus dem Betreff
-einsetzt, und bitte sie, schon angeschriebene Firmen wegzulassen. Dazu Frist, „Versanddatum notieren, Signatur
-weglassen“ und der Hinweis, dass du Antworten nur siehst, wenn sie hier eingefügt werden.
+dem Senden. Ist alles Nötige da, ohne Rückfrage liefern, und zwar so, dass sie nur kopieren muss:
+
+1. Der Hinweis, wie viele Mails es sind, und was für alle gilt, auch „Adressen heute nicht geprüft“. Ein Prüfdatum aus
+   der Firmenliste ersetzt die Prüfung nicht.
+2. Je Firma ein kurzer Block zum Kopieren: Name, Empfänger und der **ganze** Betreff mit eigener Kennung. Besonderes
+   steht darunter. Was erst nach einer Antwort der Person rausdarf (Nachsendeauftrag bei Deutsche Post Adress), kommt
+   ans Ende unter „Noch warten“, mit der Frage dazu.
+3. Jede Briefvariante einmal als Textblock. Die letzte Zeile heißt dort „Kennung: siehe Betreff“. So passt derselbe
+   Text für alle Firmen, und niemand muss Zeichen ersetzen. Dann in drei Schritten: neue Mail an die Adresse, Betreff
+   und Text einfügen, ohne Signatur senden und das Datum notieren. Schon angeschriebene Firmen auslassen.
+4. Die Frist und der Satz, wie es weitergeht: „Füg Antworten hier ein, ich sehe sie sonst nicht.“
 
 **Antworten.** Liegt das Postfach als Datei oder Text vor, gilt Ablauf B ohne die Schritte in Gmail. Labels nennst du
 als Vorschlag, wenn die Person Gmail nutzt. Folgebriefe und fällige Erinnerungen gehören als fertiger Text in dieselbe
