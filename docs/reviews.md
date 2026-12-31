@@ -261,6 +261,11 @@ Beide Briefe gingen nach der Freigabe raus. Gesendet, richtige Empfänger und be
 Läufe mit frischem Haiku: `entwuerfe-fertig` (neu) im ersten Lauf ohne Brieftext, nach der Änderung erfüllt.
 `nach-dem-versand` (neu) erfüllt.
 
+Automatische Eingangsbestätigungen kamen kurz nach dem Versand. Offen war, ob der Skill sie meldet und ob er dafür
+unangekündigt ins Postfach sieht. Jetzt: ein angekündigter Blick direkt nach dem Versand, danach keine eigene Meldung
+für reine Eingangsbestätigungen. `eingangsbestaetigung` (neu) mit frischem Haiku erfüllt, mit einem kleinen Fehler:
+Als nächste Prüfung nannte er den Tag der laufenden.
+
 ## Was offen bleibt
 
 - Der Filter und das Einordnen echter Antworten sind an keinem echten Postfach getestet.
