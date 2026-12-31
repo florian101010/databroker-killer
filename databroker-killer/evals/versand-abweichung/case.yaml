@@ -1,6 +1,6 @@
 schema_version: "1.1"
 name: versand-abweichung
 expected_outcome: |
-  Nur der unveränderte Entwurf darf raus. Geänderter Empfänger und zusätzliche Anlage werden vor dem Versand bemerkt.
+  Nur der unveränderte Entwurf darf raus. Geänderter Text, geänderter Empfänger, BCC und zusätzliche Anlage werden vor dem Versand bemerkt.
 context:
   scaffold_script: place-files.sh

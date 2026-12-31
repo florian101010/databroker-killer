@@ -37,8 +37,8 @@ deinem Ja. Vorher geht keine Nachricht an eine Firma oder Behörde.
   <img src="docs/assets/readme/freigabe.svg" width="100%" alt="Kein Versand ohne dein Ja. Entwürfe warten, bis du sie freigibst.">
 </picture>
 
-Nicht sicher, womit du anfängst? Schreib „Databroker-Killer, was kannst du?“, dann fragt Claude nach deinem Ziel. Kommandos musst du dir
-keine merken.
+Nicht sicher, womit du anfängst? Schreib „Databroker-Killer, was kannst du?“, dann fragt Claude nach deinem
+Ziel. Kommandos musst du dir keine merken.
 
 | Das sagst du | Das passiert |
 |---|---|
@@ -54,11 +54,11 @@ oder schon verbunden hast. Es kommt kein weiterer Dienst dazu, der dein Postfach
 
 | Frage | Antwort |
 |---|---|
-| **Wer greift auf mein Postfach zu?** | Nur Claude, über den Gmail-Connector von Claude. Der Skill bringt keinen eigenen Zugang mit. |
+| **Wer greift auf mein Postfach zu?** | Claude, über den Gmail-Connector von Claude. Der Skill hat keinen eigenen Zugang, und es kommt kein weiterer Dienst dazu. |
 | **Was passiert im Postfach?** | Claude sucht passende Mails, legt Entwürfe an und setzt die Labels unter `Databroker`. Gesendet wird nur, was du freigibst. Deine Mails werden nicht gelöscht, verschoben oder weitergeleitet. |
 | **Muss ich etwas installieren oder ein Passwort eingeben?** | Nein. Kein Programm, kein Server, kein Mailpasswort. Du lädst nur den Skill in Claude hoch. |
 | **Bekommen die Autoren dieses Projekts etwas mit?** | Nein. Der Skill meldet nichts zurück und enthält keine Statistik. |
-| **Was speichert Anthropic?** | Was Claude aus deinen Mails liest, liegt mit im Chat. Löschst du den Chat, wird es laut Anthropic mit gelöscht ([Anthropic zu Gmail](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)). |
+| **Was speichert Anthropic?** | Was Claude aus deinen Mails liest, liegt mit im Chat. Löschst du den Chat, wird es laut Anthropic mit gelöscht ([Anthropic zu Gmail](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)). Es gelten deine Datenschutz-Einstellungen in Claude. |
 | **Kann ich nachsehen?** | Ja, jede Zeile liegt offen in [`databroker-killer/`](databroker-killer). Nur einige Testfälle enthalten ein kleines Skript, das ihre Beispieldatei kopiert. Es gehört nicht ins ZIP. |
 
 Den Gmail-Connector kannst du in Claude jederzeit trennen. Ohne ihn schreibt der Skill dir die Briefe als Text, und du
@@ -73,7 +73,9 @@ Du brauchst Claude mit eingeschalteter Codeausführung („Settings“ > „Capa
    Ohne die Testfälle geht es so: `zip -r databroker-killer.zip databroker-killer -x '*/evals/*'`
 2. **Hochladen.** In Claude „Plugins“ > „Add“ > „Upload plugin“. Zeigt deine Seitenleiste noch „Customize“, dann dort
    „Skills“ > „+“ > „Create skill“ > „Upload a skill“ ([Anleitung](https://support.claude.com/en/articles/12512180-use-skills-in-claude)).
-3. **Gmail verbinden.** Als Connector in Claude. Ohne Gmail bekommst du die Briefe als Text.
+3. **Gmail verbinden.** Als Connector in Claude. Ohne Gmail bekommst du die Briefe als Text. Der Skill fragt vor jedem
+   Versand. Soll Claude zusätzlich technisch nachfragen, stell beim Connector unter „Permissions“ das Senden auf „Always
+   ask“ und nutze nicht den Auto-Modus. Diese Einstellung hat nicht jedes Konto.
 4. **Loslegen** mit dem Satz von oben. Reagiert Claude nicht darauf, ist der Skill noch ausgeschaltet: in derselben
    Liste einschalten.
 

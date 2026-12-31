@@ -2,7 +2,7 @@ name: Release
 
 on:
   push:
-    tags: ["v*"]
+    tags: ["v[0-9]+.[0-9]+.[0-9]+"]
 
 permissions:
   contents: write
@@ -15,6 +15,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          fetch-depth: 0
+      - name: Tag muss auf main liegen
+        run: git merge-base --is-ancestor HEAD origin/main
       - name: Skill prüfen
         run: python3 scripts/pruefen.py && python3 scripts/test_pruefen.py
       - name: ZIP packen, ohne Testfälle

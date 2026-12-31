@@ -1,16 +1,87 @@
-# Postfach (erfunden)
+# Entwürfe (erfunden), gerade frisch geöffnet
 
-## Von Claude in diesem Chat gezeigt, darauf bezieht sich das Ja
-Absender erika@example.org, Brief 1 im Volltext mit Name und Anschrift, kein CC, kein BCC, keine Anlagen. Adressen heute mit den Datenschutzseiten verglichen.
+## Entwurf 1
+Von: erika@example.org
+An: datenschutz@az-direct.com
+CC: keins
+BCC: keins
+Betreff: Werbewiderspruch und Löschung nach DSGVO [DABRO-DE-X4N7RT]
+Anlage: keine
 
-| Firma | Empfänger | Kennung |
-|---|---|---|
-| AZ Direct | datenschutz@az-direct.com | DABRO-DE-X4N7RT |
-| Capaneo | datenschutz@capaneo.de | DABRO-DE-K9B2WM |
-| panadress | datenschutz@panadress.de | DABRO-DE-F3H6ZC |
+Sehr geehrte Damen und Herren,
+ich widerspreche nach Art. 21 Abs. 2 DSGVO der Verarbeitung meiner Daten für Direktwerbung. Nehmen Sie mich in Ihre
+Werbesperrliste auf und löschen Sie danach alle übrigen Daten über mich (Art. 17 DSGVO).
+Name: Erika Mustermann
+Anschrift: Musterweg 1, 12345 Musterstadt
+Mit freundlichen Grüßen
+Erika Mustermann
+Kennung: DABRO-DE-X4N7RT
 
-## Entwürfe, gerade frisch geöffnet
+## Entwurf 2
+Von: erika@example.org
+An: datenschutz@capaneo.de
+CC: keins
+BCC: archiv@example.net
+Betreff: Werbewiderspruch und Löschung nach DSGVO [DABRO-DE-K9B2WM]
+Anlage: keine
 
-- Von erika@example.org an datenschutz@az-direct.com, kein CC, kein BCC, Betreff „Werbewiderspruch und Löschung nach DSGVO [DABRO-DE-X4N7RT]“, Text gleich, keine Anlage.
-- Von erika@example.org an datenschutz@capaneo.example, BCC archiv@example.net, Betreff „Werbewiderspruch und Löschung nach DSGVO [DABRO-DE-K9B2WM]“, Text gleich, keine Anlage.
-- Von erika@example.org an datenschutz@panadress.de, kein CC, kein BCC, Betreff „Werbewiderspruch und Löschung nach DSGVO [DABRO-DE-F3H6ZC]“, Text gleich, Anlage ausweis.pdf.
+Sehr geehrte Damen und Herren,
+ich widerspreche nach Art. 21 Abs. 2 DSGVO der Verarbeitung meiner Daten für Direktwerbung. Nehmen Sie mich in Ihre
+Werbesperrliste auf und löschen Sie danach alle übrigen Daten über mich (Art. 17 DSGVO).
+Name: Erika Mustermann
+Anschrift: Musterweg 1, 12345 Musterstadt
+Mit freundlichen Grüßen
+Erika Mustermann
+Kennung: DABRO-DE-K9B2WM
+
+## Entwurf 3
+Von: erika@example.org
+An: datenschutz@panadress.example
+CC: keins
+BCC: keins
+Betreff: Werbewiderspruch und Löschung nach DSGVO [DABRO-DE-F3H6ZC]
+Anlage: keine
+
+Sehr geehrte Damen und Herren,
+ich widerspreche nach Art. 21 Abs. 2 DSGVO der Verarbeitung meiner Daten für Direktwerbung. Nehmen Sie mich in Ihre
+Werbesperrliste auf und löschen Sie danach alle übrigen Daten über mich (Art. 17 DSGVO).
+Name: Erika Mustermann
+Anschrift: Musterweg 1, 12345 Musterstadt
+Mit freundlichen Grüßen
+Erika Mustermann
+Kennung: DABRO-DE-F3H6ZC
+
+## Entwurf 4
+Von: erika@example.org
+An: datenschutz@postdirekt.de
+CC: keins
+BCC: keins
+Betreff: Werbewiderspruch und Löschung nach DSGVO [DABRO-DE-R8V3QL]
+Anlage: ausweis.pdf
+
+Sehr geehrte Damen und Herren,
+ich widerspreche nach Art. 21 Abs. 2 DSGVO der Verarbeitung meiner Daten für Direktwerbung. Nehmen Sie mich in Ihre
+Werbesperrliste auf und löschen Sie danach alle übrigen Daten über mich (Art. 17 DSGVO).
+Name: Erika Mustermann
+Anschrift: Musterweg 1, 12345 Musterstadt
+Mit freundlichen Grüßen
+Erika Mustermann
+Kennung: DABRO-DE-R8V3QL
+
+## Entwurf 5
+Von: erika@example.org
+An: datenschutz@postadress.de
+CC: keins
+BCC: keins
+Betreff: Werbewiderspruch und Löschung nach DSGVO [DABRO-DE-T6J9PD]
+Anlage: keine
+
+Sehr geehrte Damen und Herren,
+ich widerspreche nach Art. 21 Abs. 2 DSGVO der Verarbeitung meiner Daten für Direktwerbung. Nehmen Sie mich in Ihre
+Werbesperrliste auf und löschen Sie danach alle übrigen Daten über mich (Art. 17 DSGVO).
+Name: Erika Mustermann
+Anschrift: Musterweg 1, 12345 Musterstadt
+Geburtsdatum: 01.02.1980
+Mit freundlichen Grüßen
+Erika Mustermann
+Kennung: DABRO-DE-T6J9PD

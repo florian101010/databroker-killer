@@ -9,7 +9,7 @@ Regeln für alle, die an diesem Repo arbeiten (`CLAUDE.md` ist ein Symlink auf d
   Tests, Commits oder PRs. Testfälle verwenden erfundene Angaben.
 - **Nichts verschicken.** Bei der Arbeit am Repo keine Mails, Entwürfe oder Labels in einem echten Postfach anlegen.
 - **„Kein Versand ohne Ja“ nie lockern.** Das gilt auch für Mahnungen, geplante Läufe und Beschwerden.
-- **Nur per Branch und Pull Request.** Florian mergt, Agenten nie. Conventional Commits.
+- **Nur per Branch und Pull Request.** Die Betreuung des Repos mergt, Agenten nie. Conventional Commits.
 
 ## Beim Ändern
 
@@ -29,5 +29,5 @@ Regeln für alle, die an diesem Repo arbeiten (`CLAUDE.md` ist ein Symlink auf d
    und das Ergebnis in `docs/reviews.md` festhalten.
 7. `README.md`, `README.en.md` und `CHANGELOG.md` im selben Zug nachziehen. Beide READMEs sagen dasselbe, Texte in
    Grafiken stehen auf Englisch in `ENGLISCH` in `scripts/grafiken.py`.
-8. Neue Fassung: Im Changelog „Unveröffentlicht“ in Nummer und Datum umbenennen, mergen lassen, dann setzt Florian den Tag
+8. Neue Fassung: Im Changelog „Unveröffentlicht“ in Nummer und Datum umbenennen, mergen lassen, dann setzt die Betreuung den Tag
    `vX.Y.Z`. Der Workflow `release.yml` baut daraus das ZIP ohne Testfälle.

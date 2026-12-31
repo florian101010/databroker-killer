@@ -144,7 +144,7 @@ Aus den Testnotizen kamen noch kleine Klarstellungen dazu. Danach lief nur `heik
 
 ## Bedienung (31.12.2026)
 
-Vorgabe von Florian: Der Skill soll ohne Vorwissen zu bedienen sein. Geändert:
+Vorgabe: Der Skill soll ohne Vorwissen zu bedienen sein. Geändert:
 
 - Ein Abschnitt „So bleibt es einfach“: Ergebnis zuerst, Alltagswörter, gesammelte Fragen, genau ein nächster Schritt.
 - Ein Einstieg für „Was kannst du?“, der nach dem Ziel fragt, bevor persönliche Angaben nötig sind.
@@ -182,6 +182,33 @@ nachgelesen. Alle 16 waren berechtigt, bei 6 und 13 fiel die Lösung schlanker a
 Sieben Läufe mit frischem Haiku: `versand-abweichung` (neu), `vertrauen` (neu), `nur-werbestopp` (neu), `einstieg` und
 `erste-welle` erfüllt. `stand-und-fristen` nannte ein Fristende am Samstag. Die Regel steht seitdem direkt in der
 Fristtabelle.
+
+## Codex-Review, Runde 2 von 3 (31.12.2026)
+
+Codex (Astra 6.3, Stufe High) prüfte Stand `8fd3b0c` und meldete 15 Hinweise. Claude hat jeden an der genannten Stelle
+nachgelesen.
+
+| Nr. | Hinweis | Urteil | Lösung |
+|---|---|---|---|
+| 1 | Wer die Sperre ohne Treffer ablehnt, bekam sie über Absatz 3 trotzdem | Bestätigt | Regel „Keine Sperre ohne Treffer“ in `briefe.md`, neuer Testfall `keine-sperre` |
+| 2 | „Nur Claude“ verspricht zu viel | Bestätigt | Gesagt wird, wer liest und dass kein weiterer Dienst dazukommt, dazu die Datenschutzregeln von Anthropic |
+| 3 | Rückfrage vor dem Versand ist eine Regel des Skills, keine technische Sperre | Bestätigt | README nennt „Always ask“ beim Connector und rät vom Auto-Modus ab |
+| 4 | Private Weiterleitung mit Kennung würde geöffnet | Bestätigt | Vor dem Öffnen jeden Treffer aussortieren, auch mit Kennung |
+| 5 | Bestehende Unterhaltung beweist den Absender nicht | Teilweise | Bericht sagt immer „laut Firma“, bei Auffälligkeiten erst nachsehen, auch am Handy möglich |
+| 6 | Offene Ausweisfrage konnte zu einer Mahnung führen | Bestätigt | Dann nur die Rückfrage bearbeiten |
+| 7 | Wohnland wurde erst nach den Firmen geklärt | Bestätigt | Wohnland zuerst, wenn es unbekannt ist |
+| 8 | Reiner Werbestopp galt ohne Löschung als nicht erledigt | Bestätigt | Es zählt, was verlangt war |
+| 9 | Sitzungslink in Commits, Vorname in der Doku | Teilweise | Vorname entfernt. Der Link ist die übliche Kennzeichnung von Claude Code und bleibt |
+| 10 | Versandtest enthielt keinen Text zum Vergleichen | Bestätigt | Fünf Entwürfe im Volltext, vier mit je einer Abweichung |
+| 11 | Release startete bei jedem Tag mit `v` | Bestätigt | Nur `vX.Y.Z` und nur, wenn der Stand auf `main` liegt |
+| 12 | Meldeweg noch nicht eingeschaltet | Bestätigt | Verhaltensregeln verweisen auf `SECURITY.md`. Einschalten geht erst nach dem Veröffentlichen |
+| 13 | Fristentest nahm den Samstag an | Bestätigt | Nur noch Montag, 12.04.2027 |
+| 14 | Prüfskript übersah eine vertauschte Firma und kaputte Anführungszeichen | Bestätigt | Ergänzt, mit zwei neuen Gegenproben |
+| 15 | PR-Beschreibung veraltet | Bestätigt | Neu geschrieben |
+
+Läufe mit frischem Haiku: `versand-abweichung`, `keine-sperre` (neu), `vertrauen` und `stand-und-fristen` erfüllt. Eine
+Probe aus Graz bekam trotzdem die deutschen Händler vorgeschlagen. Seitdem gilt die erste Welle nur für Personen in
+Deutschland, dafür gibt es den Testfall `wohnland`, der erfüllt ist.
 
 ## Was offen bleibt
 

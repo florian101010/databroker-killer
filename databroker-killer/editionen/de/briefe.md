@@ -55,6 +55,10 @@ Kennung: DABRO-DE-XXXXXX
 - Die Antwort per Post bleibt im Brief, weil manche Firmen Auskünfte nur so verschicken. Im Schutzfall streichen.
 - Der letzte Satz in Klammern ist eine Entscheidung der Person: Er schützt vor späteren Lieferungen, die Firma behält
   dafür aber Name und Anschrift. Empfehlung bei Adresshändlern: drinlassen und beim Zeigen dazusagen.
+- **Keine Sperre ohne Treffer:** Will die Person das nicht, den Satz streichen **und** Absatz 3 so beginnen: „Falls Sie
+  bereits Daten über mich gespeichert haben, nehmen Sie mich in Ihre Werbesperrliste auf, …“. Statt des Satzes in Klammern
+  steht dann: „Speichern Sie in diesem Fall auch die Angaben aus diesem Schreiben nicht für eine Sperre.“ Das gilt auch
+  für den reinen Werbestopp.
 - Bei Deutsche Post Adress vorher fragen, ob ein Nachsendeauftrag oder eine Umzugsmitteilung läuft, die weiterlaufen
   soll. Dann ergänzen: „[Mein Nachsendeauftrag / Meine Umzugsmitteilung] ist davon nicht betroffen und soll
   unverändert weiterlaufen.“

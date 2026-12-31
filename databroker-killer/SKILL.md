@@ -80,8 +80,8 @@ Lies nur, was der Schritt braucht.
   Muss etwas bestätigt werden, ruft die Person die Seite der Firma selbst auf. Anhänge nur lesen, wenn sie für den
   Stand nötig sind, und nie Zahlungen oder Passwörter vorbereiten.
 - **Belegt statt vermutet.** „Gesendet“ ist nicht „gelöscht“. Eine Eingangsbestätigung ist keine Antwort. Als erledigt
-  zählt nur eine ausdrückliche Bestätigung, deren Herkunft nach `references/antworten.md` passt und die Löschung und Sperre für alle
-  genannten Angaben abdeckt. Fehlt nur Herkunft oder Empfänger, ist es erledigt mit offener Frage.
+  zählt nur eine ausdrückliche Bestätigung, deren Herkunft nach `references/antworten.md` passt und die alles abdeckt, was
+  verlangt war: Löschung und Sperre, beim reinen Werbestopp nur die Sperre. Fehlt nur Herkunft oder Empfänger, ist es erledigt mit offener Frage.
 - **Nichts zusätzlich ablegen.** Schreib Anschrift, Geburtsdatum oder Status nicht in diesen Skill, in ein Repo, in
   Notizen oder ins Gedächtnis von Claude. Frag die Angaben je Sitzung ab. In Entwürfen und in der Antwort an die
   Person selbst dürfen sie stehen. Sag vor dem ersten Zugriff auf Gmail einmal: Was du dort liest, wird im Chat
@@ -124,10 +124,12 @@ Die Namen können je nach App anders lauten. Wichtig ist, was sie tun.
 - **Kein klarer Auftrag** („Hilfe“, nur der Name des Skills): in höchstens fünf Zeilen sagen, was geht, und nach dem Ziel
   fragen: Daten löschen lassen (empfohlen), herausfinden, woher eine Werbung kommt, die SCHUFA-Datenkopie holen oder den
   Stand prüfen. Noch nichts abfragen und kein Gmail-Werkzeug benutzen.
-- **„Ist das sicher?“, „Wer sieht meine Mails?“:** kurz und ohne Werkzeug antworten, zuerst „Nur Claude.“ Alles läuft in Claude über den
-  Gmail-Connector, den die Person selbst verbunden hat. Der Skill ist nur eine Textanleitung, ohne eigenen Zugang und
-  ohne Rückmeldung an seine Autoren. Dann sagen, was im Postfach passiert (siehe „Werkzeuge in Gmail“), dass nichts ohne
-  Ja gesendet wird und dass Gelesenes mit dem Chat gespeichert wird.
+- **„Ist das sicher?“, „Wer sieht meine Mails?“:** kurz und ohne Werkzeug antworten, zuerst: „Claude liest die nötigen Mails über
+  den Gmail-Connector, den du selbst verbunden hast. Ein weiterer Dienst kommt nicht dazu.“ Der Skill ist nur eine
+  Textanleitung, ohne eigenen Zugang und ohne Rückmeldung an seine Autoren. Nicht behaupten, dass außer Claude niemand
+  je etwas sehen kann: Für die Verarbeitung gelten die Datenschutzregeln von Anthropic. Dann sagen, was im Postfach passiert (siehe „Werkzeuge in Gmail“), dass nichts ohne
+  Ja gesendet wird und dass Gelesenes mit dem Chat gespeichert wird. Wer zusätzlich eine technische Rückfrage möchte,
+  stellt in Claude beim Gmail-Connector das Senden auf „Immer fragen“, sofern es das im Konto gibt.
 - **Nur eine Wissensfrage** („Was bedeutet Art. 15?“): beantworten, kein Gmail-Werkzeug benutzen.
 - **Nur wissen, woher die Daten stammen:** Auskunft (Brief 2) an den Adressgeber oder die genannte Firma. Löschung und
   Sperre danach anbieten, nicht mitschicken.
@@ -152,12 +154,16 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
 - [ ] Nach dem Versand Labels gesetzt
 ```
 
-1. **Auswählen.** Nennt die Person Firmen, gelten diese, der Rest dieses Schritts entfällt. Sonst schlag Welle 1 aus
+1. **Auswählen.** Das Wohnland bestimmt die Edition. Ist es weder genannt noch aus der Anschrift klar, frag nur danach,
+   bevor du Firmen vorschlägst. Deutsch zu schreiben ist kein Beleg für Deutschland. Wohnt sie
+   woanders, Welle 1 nicht vorschlagen: Diese Firmen handeln vor allem mit deutschen Anschriften und würden ihre erst
+   durch den Brief erfahren. Dann sagen, dass es für ihr Land noch keine Firmenliste gibt, und nach dem Adressgeber auf
+   ihrer Werbepost fragen oder internationale Kontaktdatenbanken anbieten. Nennt die Person Firmen, gelten diese, der Rest dieses Schritts entfällt. Sonst schlag Welle 1 aus
    der Firmenliste vor, nicht alle. Kleine Wellen halten die Antworten überschaubar und geben die Anschrift nicht
    unnötig herum. Hat die Person Werbepost bekommen, geht der dort genannte Adressgeber vor. Kennt sie ihn nicht,
    trotzdem mit Welle 1 anfangen und sagen, wo er steht. Zum Schluss die kostenlosen Schritte aus „Was die Person
    selbst tun kann“ in `editionen/de/firmen.md` nennen.
-2. **Klären.** Erst jetzt steht fest, was die Firmen brauchen. Frag gesammelt nur, was dafür fehlt: Name, Wohnland und je
+2. **Klären.** Erst jetzt steht fest, was die Firmen brauchen. Frag gesammelt nur, was dafür fehlt: Name und je
    nach Liste die aktuelle Anschrift oder eine E-Mail-Adresse. Ist Gmail verbunden, auch welches Konto antworten soll,
    bei mehreren nicht raten. Frühere Anschriften nur, wenn die Person sie von sich aus angeben will.
 3. **Gmail vorbereiten und Bestand prüfen.** Erst wenn das Konto feststeht: `references/gmail-labels.md` lesen,
@@ -186,7 +192,8 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
    andere Briefart. Über der Tabelle steht, was für alle gilt: Absenderkonto, Briefart, Angaben und Anlagen. Weicht eine
    Firma ab, steht das in ihrer Zeile unter „Besonderes“. Ein Satz erklärt die Sperre bei Firmen ohne Treffer: „Kennt
    dich eine Firma noch nicht, behält sie Name und Anschrift nur für die Werbesperre. Ich empfehle das. Willst du es
-   nicht, nehme ich den Satz heraus.“ Dann fragen: „Soll ich Entwürfe anlegen (empfohlen) oder
+   nicht, gilt die Sperre nur für Firmen, die dich schon kennen.“ Lehnt sie ab, den Brief nach der Regel „Keine Sperre
+   ohne Treffer“ in `editionen/de/briefe.md` ändern. Dann fragen: „Soll ich Entwürfe anlegen (empfohlen) oder
    senden?“
 8. **Entwürfe anlegen**, auch wenn „senden“ freigegeben ist. Fehler einzeln nennen.
 9. **Zurücklesen.** Jeden Entwurf öffnen: richtiger Empfänger, gleiche Kennung im Betreff und am Ende, keine eckigen
@@ -209,8 +216,9 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
 
 1. `references/antworten.md` lesen, beim Setzen von Labels auch `references/gmail-labels.md`. Alle Unterhaltungen mit
    Kennung oder Label `Databroker` suchen, dazu Mails der angeschriebenen Domains ohne Kennung und
-   Unzustellbar-Meldungen. Bei Treffern ohne Kennung erst Absender, Betreff und Datum ansehen und nur öffnen, was nach
-   einer Antwort auf den Antrag aussieht. Rechnungen und Kundenpost derselben Firma bleiben zu. Danach die **Entwurfsliste** nach den Kennungen durchsuchen. Nicht gesendete Erstanträge
+   Unzustellbar-Meldungen. Bei jedem Treffer, auch mit Kennung oder Label, erst Absender, Betreff und Datum ansehen und
+   nur öffnen, was zu einem unserer Anträge passt: eine private Weiterleitung kann die Kennung auch enthalten. Unklares
+   nennen und fragen. Rechnungen und Kundenpost derselben Firma bleiben zu. Danach die **Entwurfsliste** nach den Kennungen durchsuchen. Nicht gesendete Erstanträge
    sind eine eigene Gruppe „noch nicht gesendet“, ohne Frist. Auch bei ihnen den Empfänger mit der Firmenliste
    vergleichen.
 2. Jede zugehörige Unterhaltung ganz lesen und einordnen. Fristen vom tatsächlichen Versanddatum rechnen, nicht vom Entwurf.
@@ -221,10 +229,12 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
    was die Person selbst tun muss (Formulare, Ausweisfragen, Post). Nicht für jede Firma einzeln fragen.
 5. Für überfällige oder ausweichende Firmen den passenden Folgebrief als Entwurf in derselben Unterhaltung
    vorschlagen. Vor jeder Erinnerung oder Beschwerde muss geklärt sein: kein Brief gekommen, nichts im Spam, keine
-   offene Rückfrage der Firma. Sonst gilt der Entwurf als vorläufig und sagt das. Ein Erinnerungsbrief je Antrag,
+   offene Rückfrage der Firma. Fehlt nur der Blick in Post und Spam, gilt der Entwurf als vorläufig, und du sagst das der
+   Person. Bei einer offenen Rückfrage oder „Frist ungeklärt“ keine Erinnerung schreiben, sondern nur die Rückfrage
+   bearbeiten. Ein Erinnerungsbrief je Antrag,
    danach die Beschwerde. Mehr Mahnen bringt nichts. Ein Folgebrief nach Brief 5 vor Fristende ist keine Erinnerung
    und verschiebt die Frist nicht. Antwortet die Firma in unserer Unterhaltung von ihrer eigenen Domain, muss die
-   Adresse nicht neu geprüft werden.
+   Empfängeradresse für den Folgebrief nicht neu geprüft werden.
 
 ```
 | Firma | Gesendet | Stand | Frist | Nächster Schritt |
@@ -257,7 +267,8 @@ Quelle ist neu, hat die Sperre versagt? Wer sauber gesperrt hat, muss nicht stä
 
 **Neue Anträge.** Schritte 3 und 8 bis 12 entfallen, ebenso die Frage in Schritt 7: Die Person verschickt selbst, das
 ist ihr Ja. Kannst du keine Webseiten öffnen, bleibt es bei „nicht geprüft“, und die Person vergleicht die Adresse vor
-dem Senden. Ist alles Nötige da, ohne Rückfrage liefern, und zwar so, dass sie nur kopieren muss:
+dem Senden. Fehlen Name oder Anschrift, erst nur danach fragen und keinen Brief mit Platzhaltern
+liefern. Ist alles Nötige da, ohne Rückfrage liefern, und zwar so, dass sie nur kopieren muss:
 
 1. Der Hinweis, wie viele Mails es sind, und was für alle gilt, auch der Satz zur Sperre aus Schritt 7. Hast du
    keine Adresse geprüft, steht hier „Adressen heute nicht geprüft“. Fehlt die Prüfung nur bei einzelnen, steht es in

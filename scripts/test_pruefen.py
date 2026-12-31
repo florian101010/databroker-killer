@@ -25,6 +25,8 @@ FAELLE = [
     ("falsche Lizenz im Kopf", "SKILL.md", "license: MIT", "license: GPL-3.0"),
     ("Spalte falsch benannt", DE + "firmen.md", "| Firma | Empfänger |", "| Firma | Empfaenger |"),
     ("Beispielempfänger verfälscht", "SKILL.md", "An: datenschutz@az-direct.com", "An: datenschutz@az-direkt.com"),
+    ("Beispielempfänger einer anderen Firma", "SKILL.md", "An: datenschutz@az-direct.com", "An: datenschutz@capaneo.de"),
+    ("Anführungszeichen im Kopf", "SKILL.md", 'description: "', 'description: "Der "beste" Skill. '),
     ("englische README ohne Abschnitt", "../README.en.md", "## Limits\n", ""),
     ("README mit totem Sprungziel", "../README.md", 'href="#einrichten"', 'href="#einrichtung"'),
     ("README verweist ins Leere", "../README.en.md", "](CONTRIBUTING.md)", "](CONTRIBUTE.md)"),

@@ -48,9 +48,10 @@ def pruefe_empfaenger(texte, skill):
                     gesehen[wert.lower()] = f"{name}:{nr}"
     if not gesehen:
         fehler.append("Keine Empfängertabelle gefunden")
-    for adresse in re.findall(r"^\s*An: (\S+)$", texte[skill / "SKILL.md"], re.M):
-        if adresse.lower() not in gesehen:
-            fehler.append(f"SKILL.md: Beispielempfänger steht in keiner Liste: {adresse}")
+    listen = "\n".join(texte.values())
+    for firma, adresse in re.findall(r"^\s*(\S.*)\n\s*An: (\S+)$", texte[skill / "SKILL.md"], re.M):
+        if not re.search(rf"^\| {re.escape(firma)}[^|]*\| {re.escape(adresse)} \|", listen, re.M):
+            fehler.append(f"SKILL.md: Beispielempfänger gehört laut Liste nicht zu {firma}: {adresse}")
     return fehler
 
 
@@ -106,7 +107,7 @@ def pruefen(wurzel: Path) -> list[str]:
         fehler.append("SKILL.md: „license: MIT“ fehlt im Kopf")
     if not re.search(rf"^name: {re.escape(skill.name)}$", kopf, re.M):
         fehler.append("SKILL.md: Name fehlt oder weicht vom Ordner ab")
-    beschreibung = re.search(r'^description: "(.*)"$', kopf, re.M)
+    beschreibung = re.search(r'^description: "((?:[^"\\]|\\.)*)"$', kopf, re.M)
     if not beschreibung or len(beschreibung[1]) > 1024:
         fehler.append("SKILL.md: Beschreibung fehlt oder ist länger als 1024 Zeichen")
     if len(haupt.splitlines()) > 500:

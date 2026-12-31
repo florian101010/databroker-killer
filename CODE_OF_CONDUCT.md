@@ -5,5 +5,5 @@
 - Niemals persönliche Daten anderer veröffentlichen. Dieses Projekt hilft Menschen, genau solche Daten loszuwerden.
 - Keine Aufrufe gegen einzelne Mitarbeitende von Firmen oder Behörden. Wir schreiben Datenschutzstellen an, keine Personen.
 
-Verstöße kannst du über „Report content“ am jeweiligen Beitrag an die Betreuung melden. Beiträge, die dagegen verstoßen,
+Verstöße kannst du vertraulich auf dem Weg aus [`SECURITY.md`](SECURITY.md) melden. Beiträge, die dagegen verstoßen,
 werden bearbeitet oder entfernt. Bei Wiederholung folgt der Ausschluss.

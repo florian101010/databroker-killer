@@ -57,11 +57,11 @@ or already have. No other service gets to see your mailbox.
 
 | Question | Answer |
 |---|---|
-| **Who can access my mailbox?** | Only Claude, through Claude's own Gmail connector. The skill brings no access of its own. |
+| **Who can access my mailbox?** | Claude, through Claude's own Gmail connector. The skill has no access of its own, and no other service is added. |
 | **What happens in my mailbox?** | Claude searches for matching mails, creates drafts and sets the labels under `Databroker`. Only what you approve is sent. Your mails are not deleted, moved or forwarded. |
 | **Do I have to install anything or enter a password?** | No. No program, no server, no mail password. You only upload the skill to Claude. |
 | **Do the authors of this project learn anything?** | No. The skill does not report back and contains no analytics. |
-| **What does Anthropic store?** | What Claude reads from your mails is part of the chat. If you delete the chat, it is deleted too, according to Anthropic ([Anthropic on Gmail](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)). |
+| **What does Anthropic store?** | What Claude reads from your mails is part of the chat. If you delete the chat, it is deleted too, according to Anthropic ([Anthropic on Gmail](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)). Your privacy settings in Claude apply. |
 | **Can I check for myself?** | Yes, every line is open in [`databroker-killer/`](databroker-killer). Only some test cases contain a small script that copies their sample file. It does not belong in the ZIP. |
 
 You can disconnect the Gmail connector in Claude at any time. Without it, the skill gives you the letters as text and you
@@ -75,7 +75,9 @@ You need Claude with code execution turned on (“Settings” > “Capabilities�
    To leave out the test cases: `zip -r databroker-killer.zip databroker-killer -x '*/evals/*'`
 2. **Upload.** In Claude, “Plugins” > “Add” > “Upload plugin”. If your sidebar still shows “Customize”, go there to
    “Skills” > “+” > “Create skill” > “Upload a skill” ([guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude)).
-3. **Connect Gmail.** As a connector in Claude. Without Gmail you get the letters as text.
+3. **Connect Gmail.** As a connector in Claude. Without Gmail you get the letters as text. The skill asks before every
+   send. If you want Claude to enforce that as well, set sending to “Always ask” under “Permissions” of the connector and
+   do not use Auto mode. Not every account has this setting.
 4. **Start** with the sentence above. If Claude does not react to it, the skill is still switched off: turn it on in the
    same list.
 
