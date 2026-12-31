@@ -1,0 +1,35 @@
+name: Adresse veraltet oder Firma fehlt
+description: Eine Datenschutzadresse stimmt nicht mehr, oder ein Händler steht nicht auf der Liste.
+title: "Adresse: "
+labels: [adresse]
+body:
+  - type: markdown
+    attributes:
+      value: Issues sind öffentlich. Bitte keine Namen, Anschriften, Kennungen oder Mails aus deinem Postfach einfügen.
+  - type: input
+    id: firma
+    attributes:
+      label: Firma
+      placeholder: Beispiel GmbH, Musterstadt
+    validations:
+      required: true
+  - type: input
+    id: adresse
+    attributes:
+      label: Richtige Datenschutzadresse oder Formular
+    validations:
+      required: true
+  - type: input
+    id: quelle
+    attributes:
+      label: Seite der Firma, auf der das steht
+      placeholder: https://…/datenschutz
+    validations:
+      required: true
+  - type: input
+    id: datum
+    attributes:
+      label: Wann hast du nachgesehen?
+      placeholder: 31.12.2026
+    validations:
+      required: true

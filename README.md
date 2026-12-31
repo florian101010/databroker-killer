@@ -15,6 +15,11 @@
   <a href="#einrichten"><strong>Einrichten</strong></a> · <a href="#editionen">Editionen</a> · <a href="#so-läuft-es-ab">Ablauf</a> · <a href="#verglichen-mit-anderen-projekten">Vergleich</a> · <a href="docs/reviews.md">Prüfberichte</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/florian101010/databroker-killer/actions/workflows/pruefen.yml"><img src="https://github.com/florian101010/databroker-killer/actions/workflows/pruefen.yml/badge.svg?branch=main" alt="Prüfung"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Lizenz-MIT-a6e3a1?style=flat-square" alt="Lizenz MIT"></a>
+</p>
+
 ## Ein Satz genügt
 
 > Lass meine Daten bei den großen Adresshändlern löschen.
@@ -99,9 +104,12 @@ Alle Editionen stecken in einem Skill. So gibt es jede Regel nur einmal, und Cla
 | [`databroker-killer/references/`](databroker-killer/references) | Labels, Antworten einordnen, neue Edition |
 | [`databroker-killer/evals/`](databroker-killer/evals) | Testfälle mit erfundenem Postfach |
 | [`docs/reviews.md`](docs/reviews.md) | Was geprüft wurde, was sich änderte, was offen ist |
-| [`scripts/pruefen.py`](scripts/pruefen.py) | Prüft Verweise, Tabellen, Empfänger und Filter. [`test_pruefen.py`](scripts/test_pruefen.py) prüft den Prüfer mit eingebauten Fehlern |
+| [`scripts/pruefen.py`](scripts/pruefen.py) | Prüft Verweise, Tabellen, Empfänger und Filter. [`test_pruefen.py`](scripts/test_pruefen.py) prüft den Prüfer mit eingebauten Fehlern. Beides läuft bei jedem Pull Request |
 | [`scripts/grafiken.py`](scripts/grafiken.py) | Erzeugt die Grafiken dieser Seite |
 | [`AGENTS.md`](AGENTS.md) | Regeln für Claude, Codex und alle anderen, die hier mitarbeiten |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Mitmachen, zum Beispiel eine veraltete Adresse melden |
+| [`SECURITY.md`](SECURITY.md) | Sicherheitslücken vertraulich melden |
+| [`CHANGELOG.md`](CHANGELOG.md) | Was sich je Fassung ändert |
 
 Anschrift, Namen und Antragsstand gehören nicht in dieses Repo. Der Stand steht nur in deinem Postfach.
 

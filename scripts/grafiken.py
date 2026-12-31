@@ -259,8 +259,23 @@ def editionen():
          ("Ein Ablauf,", "drei Editionen."), ("Recht, Briefe und Firmen", "liegen je Land getrennt."), fenster, stil, 12)
 
 
+def vorschau():
+    """Vorschaubild für geteilte Links, 1280 x 640. Das PNG entsteht daraus im Browser, siehe AGENTS.md."""
+    kopfbild = (ZIEL / "kopf.svg").read_text(encoding="utf-8")
+    innen = kopfbild[kopfbild.index("<style>"):kopfbild.rindex("</svg>")]
+    text = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Databroker-Killer. Hol deine Daten bei Datenhändlern heraus.">
+<path fill="#0a0918" d="M0 0H1280V640H0Z"/><svg width="1280" height="448" viewBox="0 0 720 252">{innen}</svg>
+<g font-family="{SANS}"><text x="66" y="528" font-weight="700" font-size="46" letter-spacing="-.8" fill="{HELL}">Hol deine Daten bei Datenhändlern heraus.</text>
+<text x="66" y="582" font-size="29" fill="{MATT}">Ein Skill für Claude. Kein Versand ohne dein Ja.</text></g>
+</svg>
+'''
+    (ZIEL.parent / "social-preview.svg").write_text(text, encoding="utf-8")
+    print(f"social-preview.svg: {len(text) // 1024} KB")
+
+
 if __name__ == "__main__":
     kopf()
     freigabe()
     postfach()
     editionen()
+    vorschau()

@@ -1,0 +1,32 @@
+name: Fehler im Skill
+description: Claude hat etwas falsch gemacht, übersehen oder unverständlich erklärt.
+title: "Fehler: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues sind öffentlich. Ersetze persönliche Angaben durch erfundene, zum Beispiel „Erika Mustermann“.
+  - type: textarea
+    id: auftrag
+    attributes:
+      label: Was hast du Claude gesagt?
+    validations:
+      required: true
+  - type: textarea
+    id: ergebnis
+    attributes:
+      label: Was ist passiert, und was hättest du erwartet?
+    validations:
+      required: true
+  - type: input
+    id: umgebung
+    attributes:
+      label: App und Modell
+      placeholder: Claude am iPhone, Opus
+  - type: checkboxes
+    id: daten
+    attributes:
+      label: Datenschutz
+      options:
+        - label: Der Text enthält keine persönlichen Daten.
+          required: true

@@ -1,0 +1,25 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Skill prüfen
+        run: python3 scripts/pruefen.py && python3 scripts/test_pruefen.py
+      - name: ZIP packen, ohne Testfälle
+        run: zip -r databroker-killer.zip databroker-killer -x '*/evals/*'
+      - name: Release anlegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" databroker-killer.zip --verify-tag --title "$GITHUB_REF_NAME" --notes "Was sich geändert hat, steht im [CHANGELOG](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/CHANGELOG.md)."

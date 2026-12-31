@@ -20,8 +20,13 @@ Regeln für alle, die an diesem Repo arbeiten (`CLAUDE.md` ist ein Symlink auf d
    `editionen/<land>/`.
 3. Neue Adresse nur mit Quelle und Datum. Rechtsaussagen nur mit Fundstelle.
 4. `python3 scripts/pruefen.py` muss „Alles in Ordnung“ melden. Wer das Prüfskript ändert, lässt auch
-   `python3 scripts/test_pruefen.py` laufen. Es gibt bewusst keine CI, die Prüfung läuft lokal.
-5. Grafiken nie von Hand ändern, sondern `scripts/grafiken.py` anpassen und ausführen.
+   `python3 scripts/test_pruefen.py` laufen. Beides läuft auch bei jedem Pull Request (`.github/workflows/pruefen.yml`). Workflows laufen nur auf
+   GitHubs eigenen Runnern (`ubuntu-latest`), nie auf selbst gehosteten: In einem öffentlichen Repo könnte sonst ein
+   fremder Pull Request dort Code ausführen.
+5. Grafiken nie von Hand ändern, sondern `scripts/grafiken.py` anpassen und ausführen. Das Vorschaubild `docs/assets/social-preview.png` danach
+   aus der gleichnamigen SVG in Chromium mit reduzierter Bewegung als Screenshot in 1280 x 640 erzeugen.
 6. Ändert sich das Verhalten, den passenden Testfall in `databroker-killer/evals/` mit einem frischen Claude laufen lassen
    und das Ergebnis in `docs/reviews.md` festhalten.
-7. README im selben Zug nachziehen.
+7. README und `CHANGELOG.md` im selben Zug nachziehen.
+8. Neue Fassung: Im Changelog „Unveröffentlicht“ in Nummer und Datum umbenennen, mergen lassen, dann setzt Florian den Tag
+   `vX.Y.Z`. Der Workflow `release.yml` baut daraus das ZIP ohne Testfälle.
