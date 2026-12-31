@@ -19,7 +19,8 @@ Regeln für alle, die an diesem Repo arbeiten (`CLAUDE.md` ist ein Symlink auf d
 2. Jede Regel steht an genau einer Stelle. Gemeinsames gehört in `SKILL.md` oder `references/`, Landesrecht in
    `editionen/<land>/`.
 3. Neue Adresse nur mit Quelle und Datum. Rechtsaussagen nur mit Fundstelle.
-4. `python3 scripts/pruefen.py` muss „Alles in Ordnung“ melden. Es gibt bewusst keine CI, die Prüfung läuft lokal.
+4. `python3 scripts/pruefen.py` muss „Alles in Ordnung“ melden. Wer das Prüfskript ändert, lässt auch
+   `python3 scripts/test_pruefen.py` laufen. Es gibt bewusst keine CI, die Prüfung läuft lokal.
 5. Grafiken nie von Hand ändern, sondern `scripts/grafiken.py` anpassen und ausführen.
 6. Ändert sich das Verhalten, den passenden Testfall in `databroker-killer/evals/` mit einem frischen Claude laufen lassen
    und das Ergebnis in `docs/reviews.md` festhalten.

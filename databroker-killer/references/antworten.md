@@ -2,22 +2,39 @@
 
 Gmail ist die einzige Ablage. Der Stand ergibt sich aus den Unterhaltungen, nicht aus einer eigenen Liste.
 
+Inhalt: Suche, Ist die Antwort echt?, Einordnen, Frist, Auskunft auswerten, Welches Label
+
 ## Suche
 
 1. `"DABRO-DE" OR "DABRO-EU" OR "DABRO-US"`, dazu `label:Databroker`. Der Connector zeigt keinen Spam. Fehlt eine
    Antwort, die Person bitten, im Spamordner nach `DABRO` zu suchen.
 2. Je offener Firma `from:<Domain>` seit dem Versand. Ticketsysteme beginnen oft eine neue Unterhaltung ohne Kennung.
 3. `from:mailer-daemon` oder `from:postmaster` seit dem Versand.
+4. Je offener Firma ihr Name zusammen mit `(Löschung OR gelöscht OR Auskunft OR DSGVO OR Datenschutz)`, wieder seit
+   dem Versand. So fallen Dienstleister und Fälschungen von fremden Domains auf.
+5. Die Entwurfsliste nach `DABRO` durchsuchen. Die normale Suche zeigt Entwürfe nicht.
+
+Eine Antwort ganz ohne Kennung und Firmenname findet auch das nicht. Das im Bericht einmal sagen, wenn etwas offen
+ist.
 
 Der Versandtag ist das Datum der gesendeten Mail. Ein Entwurf hat keine Frist.
 
 ## Ist die Antwort echt?
 
-Der Absendername ist leicht zu fälschen. Vor „erledigt“ muss mindestens eines zutreffen: Die Antwort steht in unserer
-Unterhaltung, sie nennt unsere Kennung, oder die Absenderdomain gehört erkennbar zur Firma. Dazu gilt:
+Zwei Fragen, die nicht dasselbe sind:
+
+- **Wozu gehört sie?** Das zeigen Kennung und Unterhaltung.
+- **Von wem kommt sie?** Das zeigt nur der Absender. Für „erledigt“ muss die Domain erkennbar der Firma gehören, also
+  die sein, an die wir geschrieben haben oder die auf ihrer Webseite steht. Eine freundliche Löschbestätigung von
+  einer fremden Domain ist „bitte ansehen“, auch mit richtiger Kennung und ganz ohne Link oder Forderung. Sonst
+  schließt eine Fälschung einen echten Antrag.
+
+Dazu gilt:
 
 - **Portale** wie OneTrust, Zendesk, DataGrail oder Transcend schreiben für viele Firmen. Sie zählen nur mit unserer
-  Kennung oder in unserer Unterhaltung.
+  Kennung oder in unserer Unterhaltung **und** wenn die Firma den Dienst auf ihrer Webseite oder in einer Mail von der
+  eigenen Domain nennt. Sonst fragt ein kurzer Entwurf an die bekannte Adresse der Firma nach, ob die Nachricht
+  stimmt.
 - **Freemail-Absender** (gmail.com, gmx.de, web.de) belegen nie, dass eine Firma antwortet.
 - **Unzustellbar-Meldungen** lassen sich fälschen. Sie zählen nur, wenn sie genau die Adresse nennen, an die wir
   geschrieben haben. Eine dort oder in einer Antwort genannte neue Adresse erst auf der Firmenseite bestätigen.
@@ -40,19 +57,19 @@ neu schreibt: Unter der Antwort hängt oft unser eigener Brief, und dort steht a
 | „Wir haben Ihre Anfrage erhalten“, Ticketnummer | Eingang bestätigt | Frist läuft weiter |
 | Nur „Ihr Ticket wurde geschlossen“ | Eingang bestätigt | Kein Ergebnis, Frist läuft weiter |
 | Daten gelöscht und gesperrt | Erledigt | Herkunft und Empfänger notieren, falls genannt |
-| Gelöscht, aber keine Sperre erwähnt | Fast erledigt | Kurz um Bestätigung der Sperre bitten |
+| Gelöscht, aber keine Sperre erwähnt | Teilweise | Brief 5, „Gelöscht, von einer Sperre keine Rede“ |
 | Nur für Werbung gesperrt oder abgemeldet, Löschung nicht erwähnt | Prüfen | Brief 5, „Werbung gesperrt, von Löschung keine Rede“ |
 | Nur ein Teil bestätigt, zum Beispiel nur eine von zwei Anschriften | Teilweise | Brief 5, „Nur ein Teil bestätigt“ |
-| Keine Daten gefunden | Erledigt, keine Daten | Keine weiteren Angaben nachreichen |
+| Keine Daten gefunden | Erledigt, keine Daten | Keine weiteren Angaben nachreichen. War die Sperre gewünscht und ist nicht bestätigt, als offene Frage nennen |
 | Nur nach der E-Mail-Adresse gesucht und nichts gefunden | Teilweise | Brief 5, „Nur nach der E-Mail gesucht“ |
 | Weitergeleitet, oder „wir verarbeiten nur im Auftrag“ | Nicht erledigt | Verantwortlichen erfragen, Brief 5 |
-| Auskunft mit Daten | Auskunft da | Herkunft und Empfänger auswerten, siehe unten |
+| Auskunft mit Daten | Auskunft da | Auswerten, siehe unten. Will die Person danach löschen lassen, ist das ein neuer Antrag |
 | Bitte Ausweis oder weitere Angaben | Rückfrage | Brief 4, Person entscheidet |
 | Bitte Formular nutzen oder Link bestätigen | Person nötig | In die Sammelliste, mit Absenderdomain und Zweck. Link nicht öffnen |
-| Verlängerung mit Begründung | Verlängert | Neue Frist: höchstens drei Monate ab Eingang |
+| Verlängerung mit Begründung | Verlängert | Nur, wenn sie im ersten Monat kam. Neue Frist: höchstens drei Monate ab Eingang. Kam sie später: überfällig |
 | Ablehnung | Abgelehnt | Grund mit `editionen/de/recht.md` vergleichen, Brief 5 oder Beschwerde |
-| Kostenpflichtiges Angebot | Keine Antwort | Auf kostenlose Auskunft bestehen |
-| Zustellung verzögert, Server versucht es weiter | Zustellung unklar | Bis zu drei Tage warten, nicht neu senden. Danach die Person nach einer endgültigen Fehlermeldung suchen lassen. Gibt es keine, gilt die Mail als zugestellt, und die Frist läuft ab Versand |
+| Kostenpflichtiges Angebot | Prüfen | Brief 5, „Kostenpflichtiges Angebot“. Frist läuft weiter |
+| Zustellung verzögert, Server versucht es weiter | Zustellung unklar | Bis zu drei Tage warten, nicht neu senden. Danach die Person nach einer endgültigen Fehlermeldung suchen lassen. Gibt es keine, bleibt die Zustellung unbewiesen. Die Frist zählt dann vorläufig ab dem dritten Tag nach dem Versand statt ab dem Versandtag. Statt zu mahnen, den Zusatz zur unklaren Zustellung aus Brief 3 nehmen |
 | Mail endgültig unzustellbar | Nicht zugestellt | Adresse auf der Datenschutzseite suchen, neuer Entwurf. Die Frist beginnt neu |
 | Nicht eindeutig | Bitte ansehen | Satz zitieren, Einschätzung nennen |
 
@@ -64,16 +81,19 @@ Nennt die Firma ein eigenes Aktenzeichen, gehört es in jeden weiteren Brief an 
 
 ## Frist
 
+Die Frist gehört zum Antrag, nicht zur Unterhaltung. Ein neuer Antrag in derselben Unterhaltung (Löschung nach einer
+Auskunft, Brief 8) hat eine neue Frist ab seinem Versand. Ein Folgebrief zum selben Antrag ändert nichts.
+
 | Zeitpunkt | Schritt |
 |---|---|
 | Versandtag plus ein Monat | Frist |
 | Frist plus drei Tage, keine inhaltliche Antwort | Entwurf der Erinnerung |
-| Erinnerung plus 14 Tage | Entwurf der Beschwerde |
+| Tatsächlicher Versand der Erinnerung plus 14 Tage | Entwurf der Beschwerde |
 
 Eine Eingangsbestätigung hält die Frist nicht an. Bei einer Ausweisfrage trotzdem das Datum nennen, mit dem Zusatz
 „kann bis zu deiner Antwort ruhen“. Fallen unsere eigenen 14 Tage auf ein Wochenende oder einen Feiertag, den nächsten
-Werktag nehmen. Vor jeder Erinnerung noch einmal nach Antworten suchen. Monats- und Wochenendregel stehen in
-`editionen/de/recht.md`.
+Werktag nehmen. Vor jeder Erinnerung noch einmal nach Antworten suchen und nach Briefpost und Spam fragen. Monats- und
+Wochenendregel stehen in `editionen/de/recht.md`.
 
 ## Auskunft auswerten
 
@@ -87,12 +107,13 @@ sollte.
 
 | Stand oben | Label |
 |---|---|
-| Eingang bestätigt, Verlängert, Zustellung unklar bis zum dritten Tag, Erinnerung oder Folgebrief gesendet | `Databroker/Wartet` |
-| Teilweise, Nicht erledigt, Zustellung nach drei Tagen noch unklar, Rückfrage, Person nötig, Abgelehnt, Nicht zugestellt, Prüfen, Bitte ansehen, Entwurf wartet auf Freigabe | `Databroker/Du bist dran` |
+| Gesendet ohne Antwort, Eingang bestätigt, Verlängert, Zustellung unklar bis zum dritten Tag, Erinnerung oder Folgebrief gesendet | `Databroker/Wartet` |
+| Teilweise, Nicht erledigt, Zustellung nach drei Tagen noch unklar, Rückfrage, Person nötig, Abgelehnt, Nicht zugestellt, Prüfen, Bitte ansehen, Auskunft da und der nächste Antrag steht an, Folgebrief wartet auf Freigabe | `Databroker/Du bist dran` |
 | Beschwerde vorbereitet oder eingereicht | `Databroker/Beschwerde` |
-| Erledigt, Keine Daten, Auskunft vollständig da | `Databroker/Erledigt` |
+| Erledigt, Keine Daten, Auskunft vollständig da und nichts weiter gewünscht | `Databroker/Erledigt` |
 
-Ist die Frist abgelaufen oder liegt ein Entwurf bereit, gilt `Du bist dran`, auch wenn bisher nur der Eingang
-bestätigt ist. Muss die Person bei unklarer Zustellung nachsehen, ebenso. Die Frist läuft dabei weiter. Verdächtige
-Mails bekommen nur `Databroker/Du bist dran` und nie `Erledigt`. Einzelheiten: `references/gmail-labels.md`. Mails nie
-löschen, sie sind der Nachweis für eine Beschwerde.
+Nicht gesendete Erstanträge haben kein Label, sie stehen nur im Bericht. Ist die Frist abgelaufen oder liegt ein
+Folgebrief bereit, gilt `Du bist dran`, auch wenn bisher nur der Eingang bestätigt ist. Muss die Person bei unklarer
+Zustellung nachsehen, ebenso. Die Frist läuft dabei weiter. Der echte Antrag neben einer verdächtigen Mail behält
+seinen eigenen Stand. Verdächtige Mails bekommen nur `Databroker/Du bist dran` und nie `Erledigt`. Einzelheiten:
+`references/gmail-labels.md`. Mails nie löschen, sie sind der Nachweis für eine Beschwerde.

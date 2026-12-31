@@ -7,6 +7,56 @@ from pathlib import Path
 
 WURZEL = Path(__file__).resolve().parent.parent
 MAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+OHNE_LINK = {"SKILL.md", "THIRD-PARTY.md"}
+FILTER = {"hasTheWord": '"DABRO-DE" OR "DABRO-EU" OR "DABRO-US"', "label": "Databroker"}
+APPS = "{http://schemas.google.com/apps/2006}"
+
+
+def tabellen(text):
+    """Liefert je Tabelle die Zeilen als Listen: (Zeilennummer, Zellen)."""
+    tabelle = []
+    for nr, zeile in enumerate(text.splitlines() + [""], 1):
+        if zeile.startswith("|"):
+            tabelle.append((nr, [z.strip() for z in zeile.strip().strip("|").split("|")]))
+        elif tabelle:
+            yield tabelle
+            tabelle = []
+
+
+def pruefe_empfaenger(texte, skill):
+    fehler, gesehen = [], {}
+    for pfad, text in texte.items():
+        if "editionen" not in pfad.parts:
+            continue
+        name = pfad.relative_to(skill)
+        for tabelle in tabellen(text):
+            kopf = tabelle[0][1]
+            spalte = next((i for i, k in enumerate(kopf) if k in ("Empfänger", "E-Mail")), None)
+            if spalte is None:
+                continue
+            for nr, zellen in tabelle[2:]:
+                wert = zellen[spalte] if spalte < len(zellen) else ""
+                if wert.startswith("Formular: "):
+                    continue
+                if not MAIL.fullmatch(wert):
+                    fehler.append(f"{name}:{nr}: keine gültige Empfängeradresse: {wert or 'leer'}")
+                elif wert.lower() in gesehen:
+                    fehler.append(f"{name}:{nr}: Empfänger doppelt: {wert} (auch {gesehen[wert.lower()]})")
+                else:
+                    gesehen[wert.lower()] = f"{name}:{nr}"
+    if not gesehen:
+        fehler.append("Keine Empfängertabelle gefunden")
+    return fehler
+
+
+def pruefe_filter(datei):
+    eintraege = [e for e in ET.parse(datei).getroot() if e.tag.endswith("entry")]
+    if len(eintraege) != 1:
+        return ["gmail-filter.xml: es muss genau ein Filter sein"]
+    werte = [(e.get("name"), e.get("value")) for e in eintraege[0].iter(f"{APPS}property")]
+    if sorted(werte) != sorted(FILTER.items()):
+        return ["gmail-filter.xml: nur die drei Kennungen suchen und das Label Databroker setzen, sonst nichts"]
+    return []
 
 
 def pruefen(wurzel: Path) -> list[str]:
@@ -15,6 +65,8 @@ def pruefen(wurzel: Path) -> list[str]:
     texte = {p: p.read_text(encoding="utf-8") for p in sorted(skill.rglob("*.md")) if "evals" not in p.parts}
     haupt = texte[skill / "SKILL.md"]
 
+    if not re.search(rf"^name: {re.escape(skill.name)}$", haupt, re.M):
+        fehler.append("SKILL.md: Name fehlt oder weicht vom Ordner ab")
     beschreibung = re.search(r'^description: "(.*)"$', haupt, re.M)
     if not beschreibung or len(beschreibung[1]) > 1024:
         fehler.append("SKILL.md: Beschreibung fehlt oder ist länger als 1024 Zeichen")
@@ -28,37 +80,27 @@ def pruefen(wurzel: Path) -> list[str]:
                 fehler.append(f"{name}: Verweis ins Leere: {ziel}")
         if text.count("```") % 2:
             fehler.append(f"{name}: Codeblock nicht geschlossen")
-        if len(text.splitlines()) > 100 and pfad.name != "SKILL.md" and not re.search(r"^(Inhalt|Abschnitte)", text, re.M):
-            fehler.append(f"{name}: über 100 Zeilen, aber kein Inhaltsverzeichnis am Anfang")
-        if pfad.name != "SKILL.md" and str(name) not in haupt:
-            fehler.append(f"{name}: in SKILL.md nicht verlinkt")
-        spalten = None
-        for nr, zeile in enumerate(text.splitlines(), 1):
-            if zeile.startswith("|"):
-                anzahl = zeile.count("|")
-                if spalten not in (None, anzahl):
-                    fehler.append(f"{name}:{nr}: Tabelle hat {anzahl - 1} statt {spalten - 1} Spalten")
-                spalten = spalten or anzahl
-            else:
-                spalten = None
+        if pfad.name not in OHNE_LINK:
+            if len(text.splitlines()) > 100 and not re.search(r"^(Inhalt|Abschnitte)", text, re.M):
+                fehler.append(f"{name}: über 100 Zeilen, aber kein Inhaltsverzeichnis am Anfang")
+            if str(name) not in haupt:
+                fehler.append(f"{name}: in SKILL.md nicht verlinkt")
+        for tabelle in tabellen(text):
+            spalten = len(tabelle[0][1])
+            for nr, zellen in tabelle:
+                if len(zellen) != spalten:
+                    fehler.append(f"{name}:{nr}: Tabelle hat {len(zellen)} statt {spalten} Spalten")
 
-    for land in ("de", "eu"):
-        for pfad in (skill / "editionen" / land).glob("*.md"):
-            zeilen = [z for z in texte[pfad].splitlines() if z.startswith("|")]
-            adressen = [m.lower() for z in zeilen for m in MAIL.findall(z.split("|")[2])]
-            for doppelt in sorted({a for a in adressen if adressen.count(a) > 1}):
-                fehler.append(f"{pfad.name}: Empfänger doppelt: {doppelt}")
+    fehler += pruefe_empfaenger(texte, skill)
 
-    briefe = texte[skill / "editionen/de/briefe.md"]
-    nummern = set(re.findall(r"^## (\d+) ", briefe, re.M))
+    nummern = re.findall(r"^## (\d+) ", texte[skill / "editionen/de/briefe.md"], re.M)
+    if nummern != [str(i) for i in range(1, len(nummern) + 1)]:
+        fehler.append("briefe.md: Briefnummern doppelt oder lückenhaft")
     for pfad, text in texte.items():
-        for nummer in set(re.findall(r"\bBrief (\d+)", text)) - nummern:
+        for nummer in sorted(set(re.findall(r"\bBrief (\d+)", text)) - set(nummern)):
             fehler.append(f"{pfad.relative_to(skill)}: Brief {nummer} gibt es nicht")
 
-    filterdatei = skill / "assets/gmail-filter.xml"
-    werte = {e.get("name"): e.get("value") for e in ET.parse(filterdatei).iter() if e.get("name")}
-    if werte.get("label") != "Databroker" or "shouldNeverSpam" in werte:
-        fehler.append("gmail-filter.xml: falsches Label oder Spamschutz ausgeschaltet")
+    fehler += pruefe_filter(skill / "assets/gmail-filter.xml")
 
     for fall in sorted((skill / "evals").iterdir()):
         if not (fall / "prompt.md").exists() or not list((fall / "graders").glob("*.md")):

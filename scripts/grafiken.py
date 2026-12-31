@@ -220,7 +220,7 @@ def freigabe():
 
 def postfach():
     zeilen = [("Wir prüfen Ihr Anliegen.", "Wartet", GELB), ("Senden Sie Ihren Ausweis.", "Du bist dran", ROT),
-              ("Ihre Daten sind gelöscht.", "Erledigt", GRUEN), ("Frist und Erinnerung vorbei.", "Beschwerde", FLIEDER)]
+              ("Gelöscht und gesperrt.", "Erledigt", GRUEN), ("Frist und Erinnerung vorbei.", "Beschwerde", FLIEDER)]
     fenster, stil = "", ""
     for i, (betreff, label, farbe) in enumerate(zeilen):
         y, b, p = 24 + i * 53, 24 + len(label) * 9.3, 8 + i * 13

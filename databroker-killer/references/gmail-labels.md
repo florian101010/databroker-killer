@@ -23,9 +23,10 @@ entfernen. Die Edition steht schon in der Kennung und braucht kein eigenes Label
 
 ## Drei Wege, damit nichts fehlt
 
-1. **Beim Schreiben.** Direkt nach dem Anlegen eines Entwurfs oder nach dem Senden `Databroker` an die ganze
-   Unterhaltung hängen (`Gmail:label_thread`), nach dem Senden auch `Databroker/Wartet`. Laut Connector gilt das auch für
-   spätere Mails derselben Unterhaltung. Klappt es bei einem Entwurf nicht, beim nächsten Lauf nachholen.
+1. **Nach dem Senden** `Databroker` und `Databroker/Wartet` an die ganze Unterhaltung hängen (`Gmail:label_thread`).
+   Entwürfe nehmen keine eigenen Labels an, und später eintreffende Mails erben sie laut
+   [Gmail-Doku](https://developers.google.com/workspace/gmail/api/guides/labels) nicht. Deshalb nie nur nach dem Label
+   suchen und bei jedem Lauf neu an die ganze Unterhaltung setzen.
 2. **Gmail-Filter.** Er hängt `Databroker` an eingehende Mails mit der Kennung, sofort und ohne Claude, auch wenn die
    Firma eine neue Unterhaltung beginnt. Der Connector kann keine Filter anlegen, das macht die Person einmal selbst.
 3. **Beim Prüfen.** Antworten ohne Kennung findet nur dieser Schritt: je offener Firma nach Absenderdomain seit dem
@@ -57,4 +58,4 @@ darin.
 
 Labels anlegen und setzen gehört zum Auftrag und braucht keine Rückfrage je Mail. Nur Labels unter `Databroker`
 anfassen, keine fremden. Nichts archivieren, löschen oder als gelesen markieren. Bei mehreren Gmail-Konten nur im
-gewählten Konto.
+gewählten Konto, und erst, wenn feststeht, welches das ist. Bei reinen Wissensfragen nichts anlegen.

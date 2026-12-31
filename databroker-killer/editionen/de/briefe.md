@@ -2,7 +2,8 @@
 
 Platzhalter in eckigen Klammern ersetzen, leere Zeilen streichen, nichts erfinden. Reiner Text ohne Formatierung.
 Anschrift nur, wenn die Firmenliste sie vorsieht. Zeilenumbrüche mitten im Satz beim Einsetzen entfernen, sie dienen
-nur der Lesbarkeit dieser Datei.
+nur der Lesbarkeit dieser Datei. Im Schutzfall gelten zuerst die Regeln aus `SKILL.md`: keine aktuelle Anschrift, kein
+Angebot einer Antwort per Post.
 
 Inhalt: 1 Löschung und Werbesperre, 2 Auskunft, 3 Erinnerung, 4 Antwort auf Ausweisverlangen, 5 Antwort auf
 Ausflüchte, 6 Beschwerde, 7 Eintrag in einem Verzeichnis, 8 Falscher oder zu alter Eintrag bei einer Auskunftei
@@ -23,11 +24,11 @@ Einwilligung stützen, widerrufe ich sie nach Art. 7 Abs. 3 DSGVO.
 2. Bitte teilen Sie mir vor der Löschung mit, welche Daten Sie über mich gespeichert haben, woher sie stammen und
 welchen konkreten Empfängern Sie sie offengelegt haben (Art. 15 Abs. 1 DSGVO).
 
-3. Löschen Sie danach alle Daten über mich (Art. 17 Abs. 1 DSGVO, insbesondere Buchst. c), und teilen Sie die
-Löschung den Empfängern mit (Art. 19 DSGVO).
-
-4. Nehmen Sie mich in Ihre Werbesperrliste auf, damit meine Daten nicht erneut in Ihren Bestand gelangen. Bewahren
+3. Nehmen Sie mich in Ihre Werbesperrliste auf, damit meine Daten nicht erneut in Ihren Bestand gelangen. Bewahren
 Sie dafür nur das unbedingt Notwendige auf und nutzen Sie es ausschließlich für die Sperre.
+
+4. Löschen Sie danach alle übrigen Daten über mich (Art. 17 Abs. 1 DSGVO, insbesondere Buchst. c). Ausgenommen ist nur
+dieser Sperrvermerk. Teilen Sie die Löschung den Empfängern mit (Art. 19 DSGVO).
 
 Angaben zur Zuordnung, bitte nur für diesen Antrag verwenden:
 Name: [Vor- und Nachname]
@@ -39,7 +40,7 @@ Bitte löschen oder ändern Sie keine Daten von Personen mit demselben Namen.
 
 Bitte antworten Sie mir innerhalb eines Monats nach Eingang (Art. 12 Abs. 3 DSGVO) per E-Mail. Falls Sie den Antrag
 ganz oder teilweise ablehnen, nennen Sie mir bitte die Gründe (Art. 12 Abs. 4 DSGVO). Falls Sie keine Daten über mich
-gespeichert haben, genügt eine kurze Bestätigung samt Aufnahme in die Sperrliste.
+gespeichert haben, genügt eine kurze Bestätigung. [Nehmen Sie mich auch dann in die Sperrliste auf.]
 
 Mit freundlichen Grüßen
 [Vor- und Nachname]
@@ -49,8 +50,11 @@ Kennung: DABRO-DE-XXXXXX
 
 - Verlangt die Firmenliste die E-Mail zur Suche (Gewinnspiele), den Satz zur E-Mail-Adresse durch `E-Mail: […]`
   ersetzen.
-- Läuft gerade ein Nachsendeauftrag, bei Deutsche Post Adress ergänzen: „Mein laufender Nachsendeauftrag ist davon
-  nicht betroffen und soll unverändert weiterlaufen.“ Vorher die Person fragen.
+- Der letzte Satz in Klammern ist eine Entscheidung der Person: Er schützt vor späteren Lieferungen, die Firma behält
+  dafür aber Name und Anschrift. Empfehlung bei Adresshändlern: drinlassen.
+- Bei Deutsche Post Adress vorher fragen, ob ein Nachsendeauftrag oder eine Umzugsmitteilung läuft, die weiterlaufen
+  soll. Dann ergänzen: „[Mein Nachsendeauftrag / Meine Umzugsmitteilung] ist davon nicht betroffen und soll
+  unverändert weiterlaufen.“
 
 ## 2 Auskunft (Auskunfteien, unbekannte Herkunft)
 
@@ -76,14 +80,17 @@ Name: [Vor- und Nachname]
 Anschrift: [Straße Hausnummer, PLZ Ort]
 [Geburtsdatum: nur wenn die Firmenliste es nennt]
 
-Bitte antworten Sie innerhalb eines Monats nach Eingang (Art. 12 Abs. 3 DSGVO). Die Kopie können Sie mir per Post an
-die genannte Anschrift senden.
+Bitte antworten Sie innerhalb eines Monats nach Eingang (Art. 12 Abs. 3 DSGVO). [Die Kopie können Sie mir per Post an
+die genannte Anschrift senden.]
 
 Mit freundlichen Grüßen
 [Vor- und Nachname]
 
 Kennung: DABRO-DE-XXXXXX
 ```
+
+Geht es nur um die Herkunft einer Werbung, vor der Liste ergänzen: „Anlass ist Ihre Werbung vom [Datum].“ Die Frage
+nach der Rechtsgrundlage ist eine Bitte. Fehlt nur sie in der Antwort, ist das kein Grund für eine Beschwerde.
 
 ## 3 Erinnerung (einmal, als Antwort in derselben Unterhaltung)
 
@@ -94,7 +101,8 @@ am [Versanddatum] habe ich Ihnen den unten stehenden Antrag nach der DSGVO gesen
 Art. 12 Abs. 3 DSGVO ist am [Fristende] abgelaufen. [Eine inhaltliche Antwort liegt mir nicht vor. / Ihre Nachricht vom
 [Datum] beantwortet den Antrag nicht, weil [Grund].]
 
-Bitte holen Sie die Antwort bis zum [heute + 14 Tage] nach. Andernfalls werde ich mich bei der zuständigen
+Bitte holen Sie die Antwort innerhalb von 14 Tagen nach Erhalt dieser Nachricht nach.
+Andernfalls werde ich mich bei der zuständigen
 Datenschutzaufsichtsbehörde beschweren (Art. 77 DSGVO).
 
 Mit freundlichen Grüßen
@@ -103,14 +111,18 @@ Mit freundlichen Grüßen
 Kennung: DABRO-DE-XXXXXX
 ```
 
+Kein festes Datum einsetzen, denn der Entwurf geht vielleicht erst später raus. War die Zustellung des Antrags unklar,
+den Satz zum Fristende ersetzen: „Eine Antwort habe ich nicht erhalten. Sollte der Antrag Sie nicht erreicht haben,
+gilt er mit dieser Nachricht als gestellt.“ Dann auch den Satz zur Beschwerde streichen. Die Frist beginnt neu.
+
 ## 4 Antwort auf ein Ausweisverlangen
 
 ```
 Sehr geehrte Damen und Herren,
 
 zusätzliche Angaben zur Identität dürfen Sie nach Art. 12 Abs. 6 DSGVO nur bei begründeten Zweifeln verlangen. Bitte
-teilen Sie mir mit, worauf sich Ihre Zweifel stützen. Name und Anschrift liegen Ihnen vor. Sie können Ihre Antwort
-gern per Post an diese Anschrift senden, damit erreicht sie nur mich.
+teilen Sie mir mit, worauf sich Ihre Zweifel stützen. [Name und Anschrift liegen Ihnen vor. Sie können Ihre Antwort gern
+per Post an diese Anschrift senden.]
 
 Für den Widerspruch gegen Direktwerbung ist ein Ausweis nach meiner Auffassung nicht erforderlich. Bitte setzen Sie die
 Werbesperre daher sofort um.
@@ -121,7 +133,8 @@ Mit freundlichen Grüßen
 Kennung: DABRO-DE-XXXXXX
 ```
 
-Den zweiten Absatz bei einer reinen Auskunft weglassen.
+Den zweiten Absatz bei einer reinen Auskunft weglassen. Die Sätze in Klammern nur, wenn die Anschrift aktuell ist und
+niemand anderes dort die Post öffnet.
 
 ## 5 Antwort auf Ausflüchte
 
@@ -131,13 +144,18 @@ der Firma, falls sie eines genannt hat.
 - **„Bitte nutzen Sie unser Formular.“** „Mein Antrag ist mit meiner E-Mail eingegangen. Die DSGVO schreibt keine
   bestimmte Form vor. Bitte bearbeiten Sie ihn auf diesem Weg.“ Ist das Formular harmlos und ohne neue Angaben, sag
   der Person, dass es oft schneller geht.
-- **„Wir sind nur Auftragsverarbeiter.“** „Bitte nennen Sie mir den Verantwortlichen mit Kontaktdaten und leiten Sie
-  meinen Antrag dorthin weiter. Soweit Sie Daten über mich in eigener Verantwortung speichern, gilt er auch für Sie.“
-  Hat die Firma schon weitergeleitet: „Bitte teilen Sie mir mit, an wen und wann.“
+- **„Wir sind nur Auftragsverarbeiter.“** „Bitte nennen Sie mir den Verantwortlichen mit Kontaktdaten. Bitte leiten
+  Sie meinen Antrag nicht weiter. Soweit Sie Daten über mich in eigener Verantwortung speichern, gilt er für Sie.“ Der
+  Verantwortliche ist eine neue Firma: Adresse prüfen, eigener Antrag, eigenes Ja. Hat die Firma schon weitergeleitet:
+  „Bitte teilen Sie mir mit, an wen und wann.“
 - **„Wir haben ein berechtigtes Interesse.“** „Gegen Direktwerbung kann ich nach Art. 21 Abs. 2 und 3 DSGVO ohne
   Begründung widersprechen. Eine Interessenabwägung findet dabei nicht statt.“ Nicht bei Auskunfteien.
 - **„Die Daten sind öffentlich.“** „Auch öffentlich zugängliche Daten sind personenbezogene Daten. Mein Widerspruch
   und mein Löschantrag gelten auch dafür.“
+- **Kostenpflichtiges Angebot.** „Ich möchte kein kostenpflichtiges Produkt. Bitte erteilen Sie die Auskunft nach Art.
+  15 DSGVO. Die erste Kopie ist kostenlos (Art. 12 Abs. 5 und Art. 15 Abs. 3 DSGVO).“
+- **Gelöscht, von einer Sperre keine Rede.** „Vielen Dank für die Löschung. Bitte bestätigen Sie auch die Werbesperre,
+  damit meine Daten nicht mit der nächsten Lieferung zurückkommen.“
 - **Nur ein Teil bestätigt.** „Sie bestätigen die Löschung nur für [genannte Angabe]. Mein Antrag gilt für alle Daten
   über mich, auch zu [fehlende Angabe aus dem ersten Brief]. Bitte bestätigen Sie die Löschung und die Werbesperre
   auch dafür.“
@@ -166,20 +184,26 @@ ich beschwere mich nach Art. 77 DSGVO über:
 Sachverhalt:
 - [Datum]: Antrag nach Art. [15 / 17 und 21] DSGVO per E-Mail an [Adresse].
 - [Datum]: [Eingangsbestätigung / keine Reaktion / Ablehnung mit der Begründung …].
-- [Datum]: Erinnerung mit Frist bis [Datum].
+- [[Datum]: Erinnerung mit einer Nachfrist von 14 Tagen.]
 - Bis heute: [keine inhaltliche Antwort / keine Löschung / …].
 
-Aus meiner Sicht verstößt die Firma gegen Art. 12 Abs. 3 [und Art. 15 / 17 / 21] DSGVO. Ich bitte Sie, den Vorgang zu
+Aus meiner Sicht verstößt die Firma gegen [passende Vorschriften] DSGVO. Ich bitte Sie, den Vorgang zu
 prüfen, auf die Erfüllung meines Antrags hinzuwirken und mich über das Ergebnis zu unterrichten.
 
-Anlagen: Antrag, Erinnerung, bisherige Antworten
+Anlagen: Antrag[, Erinnerung][, bisherige Antworten]
 
 Mit freundlichen Grüßen
 [Vor- und Nachname, Anschrift, E-Mail]
 ```
 
-Nur Daten einsetzen, die im Postfach belegt sind. In den Anlagen schwärzt die Person, was die Behörde nicht braucht,
-zum Beispiel Kontostände oder Scorewerte.
+| Was geschah | Vorschriften |
+|---|---|
+| Keine Antwort in der Frist | Art. 12 Abs. 3 und das verlangte Recht (15, 16, 17, 18 oder 21) |
+| Abgelehnt ohne Gründe oder ohne Hinweis auf Beschwerde und Gericht | Art. 12 Abs. 4 |
+| Rechtzeitig abgelehnt, aber der Grund trägt nicht | Nur das verlangte Recht, nicht Art. 12 Abs. 3 |
+
+Nur Daten einsetzen, die belegt sind. Eine Erinnerung ist keine Voraussetzung und steht nur drin, wenn es sie gab. In
+den Anlagen schwärzt die Person, was die Behörde nicht braucht, zum Beispiel Kontostände oder Scorewerte.
 
 ## 7 Eintrag in einem Verzeichnis oder einer Personensuche
 
@@ -207,9 +231,14 @@ Mit freundlichen Grüßen
 Kennung: DABRO-DE-XXXXXX
 ```
 
-Nur angeben, was im Eintrag schon steht. Den Grund nennt die Person, nicht erfinden. Nach der Bestätigung die Seite
-selbst ansehen. Suchmaschinen zeigen alte Treffer noch eine Weile, Google hat dafür das Werkzeug „Veraltete Inhalte
-entfernen“.
+**Telefonbuch:** Hat die Person den Eintrag beim Anbieter löschen lassen, braucht der Brief keinen persönlichen Grund.
+Den Absatz mit dem Widerspruch ersetzen: „Mein Telefonanbieter hat den Eintrag auf meinen Wunsch gelöscht (§ 17 Abs. 3
+TDDDG). Eine etwaige Einwilligung widerrufe ich.“
+
+Nur angeben, was im Eintrag schon steht. Bei allen anderen Seiten nennt die Person den Grund, so knapp wie möglich.
+Nichts erfinden. Nach
+der Bestätigung die Seite selbst ansehen. Suchmaschinen zeigen alte Treffer noch eine Weile, Google hat dafür das
+Werkzeug „Veraltete Inhalte entfernen“.
 
 ## 8 Falscher oder zu alter Eintrag bei einer Auskunftei
 
@@ -222,7 +251,8 @@ in Ihrer Auskunft vom [Datum] steht folgender Eintrag: [Eintrag mit Datum und Ak
 
 [Der Eintrag ist falsch, weil [Grund]. Bitte berichtigen oder löschen Sie ihn (Art. 16 und 17 DSGVO) und schränken Sie die
 Verarbeitung ein, solange Sie das prüfen (Art. 18 Abs. 1 Buchst. a DSGVO). / Der Eintrag ist seit [Datum] erledigt, und die
-Speicherfrist ist aus meiner Sicht abgelaufen. Bitte löschen Sie ihn (Art. 17 Abs. 1 Buchst. a DSGVO).]
+Speicherfrist ist aus meiner Sicht abgelaufen. Bitte löschen Sie ihn (Art. 17 Abs. 1 Buchst. a DSGVO). / Ich widerspreche
+der weiteren Speicherung nach Art. 21 Abs. 1 DSGVO, weil in meinem Fall besondere Umstände vorliegen: [Umstände].]
 
 Einen Nachweis füge ich bei. Bitte teilen Sie die Änderung den Empfängern mit (Art. 19 DSGVO) und bestätigen Sie sie mir
 innerhalb eines Monats nach Eingang (Art. 12 Abs. 3 DSGVO).
@@ -233,4 +263,5 @@ Mit freundlichen Grüßen
 Kennung: DABRO-DE-XXXXXX
 ```
 
-Den Nachweis hängt die Person an. Auch beim Gläubiger nachfragen, der den Eintrag gemeldet hat.
+Das ist ein neuer Antrag mit eigener Frist ab seinem Versand. Den Nachweis hängt die Person an. Auch beim Gläubiger
+nachfragen, der den Eintrag gemeldet hat.

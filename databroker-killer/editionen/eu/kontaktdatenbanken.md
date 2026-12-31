@@ -8,7 +8,8 @@ sind sie der wichtigste Teil des US-Datenhandels. Klassische US-Personensuchmasc
 US-Anschrift. Dorthin nur schreiben, wenn die Person sich dort selbst gefunden hat.
 
 **Vorgehen:** Erst Auskunft mit Name und einer E-Mail-Adresse, keine Anschrift, keine Telefonnummer. Nur bei einem
-Treffer den Löschbrief als Antwort in derselben Unterhaltung. So lernt eine Firma ohne Daten möglichst wenig.
+Treffer den Löschbrief als Antwort in derselben Unterhaltung. Er ist ein neuer Antrag mit eigener Frist. So lernt eine
+Firma ohne Daten möglichst wenig.
 
 Stand 31.12.2026, Quelle Delistd (MIT), abgeglichen mit f-ck_data_brokers (MIT) und den dort enthaltenen
 US-Händlerregistern. Dort zuletzt im Dezember 2026 geprüft, soweit nicht anders vermerkt. Webseiten beim Erstellen
@@ -27,7 +28,7 @@ nicht geöffnet, vor dem Versand prüfen.
 | SignalHire | support@signalhire.com | signalhire.com/opt-out | geprüft November 2026 |
 | Apollo.io | privacy@apollo.io | apollo.io/privacy-policy/remove | Beides steht auch im US-Händlerregister |
 | ZoomInfo | privacy@zoominfo.com | zoominfo.com/trust-center/privacy-request | Adresse aus dem US-Händlerregister, laut Delistd unbestätigt. Formular bevorzugen. |
-| LiveRamp | privacy.de@liveramp.com | liveramp.com/privacy | Werbedaten, geprüft Oktober 2026 |
+| LiveRamp | privacy.de@liveramp.com | liveramp.com/privacy | Werbedaten, geprüft Dezember 2026. Auf einer Unterseite steht ein Tippfehler (liveamp.com), nicht übernehmen. |
 
 **Gesichtersuche:** Clearview AI (clearview.ai/privacy-and-requests) und PimEyes (pimeyes.com/en/opt-out-request-form)
 verlangen für den Antrag ein Foto, PimEyes auch einen Ausweis mit Schwärzungen. Das ist eine Abwägung, die nur die
@@ -65,8 +66,8 @@ Reference: DABRO-EU-XXXXXX
 Dear Privacy Team,
 
 thank you for your reply. I object to the processing of my personal data for direct marketing, including its sale or
-disclosure to customers for that purpose (Article 21(2) GDPR). I also object to the publication of my contact profile.
-If you rely on consent, I withdraw it (Article 7(3)).
+disclosure to customers for that purpose (Article 21(2) GDPR). [I also object to the publication of my contact profile
+(Article 21(1)), because [one short reason].] If you rely on consent, I withdraw it (Article 7(3)).
 
 Please erase all personal data about me (Article 17(1)) and inform every recipient of the erasure (Article 19). Please
 add me to your suppression list so that my profile is not created again, and keep only the minimum needed for that
@@ -81,6 +82,9 @@ Kind regards,
 Reference: DABRO-EU-XXXXXX
 ```
 
+Den Satz in Klammern nur mit einem Grund, den die Person nennt, etwa unerwünschte Anrufe. Der Werbewiderspruch davor
+braucht keinen.
+
 ## Brief: Erinnerung
 
 ```
@@ -89,7 +93,8 @@ Dear Privacy Team,
 on [date] I sent you the request below. The one-month period under Article 12(3) GDPR ended on [date], and I have not
 received a substantive answer.
 
-Please reply by [today + 14 days]. Otherwise I intend to lodge a complaint with my data protection authority
+Please reply within 14 days of receiving this message.
+Otherwise I intend to lodge a complaint with my data protection authority
 (Article 77 GDPR).
 
 Kind regards,
@@ -109,5 +114,6 @@ Wie Brief 5 in `editionen/de/briefe.md`, mit Anrede, Gruß, Kennung und dem Akte
   data, or give me your reasons for keeping it (Article 12(4) GDPR).”
 - **Formular verlangt:** “I submitted my request by email. The GDPR does not prescribe a form. Please process it
   here.”
-- **DSGVO gelte nicht:** “I live in [Germany], and you offer data about people in the EU. Please explain why you
-  believe Article 3(2) GDPR does not apply.”
+- **DSGVO gelte nicht:** “I live in [Germany]. Please tell me whether you have an establishment in the EU (Article
+  3(1) GDPR), whether you offer services to or monitor people in the EU (Article 3(2)), and on what grounds you
+  consider the GDPR not applicable.” Nichts behaupten, was nicht belegt ist.

@@ -4,8 +4,9 @@ Stand 31.12.2026. Belege:
 
 - **DA** = datenanfragen.de (CC0), **DL** = Delistd (MIT), **FD** = f-ck_data_brokers (MIT). Das Datum bei FD ist der
   Tag, an dem jenes Projekt die Firma zuletzt geprüft hat.
-- Je mehr Belege, desto sicherer. Für diesen Skill wurden die Webseiten selbst **nicht** geöffnet. Deshalb vor jedem
-  Versand die Datenschutzseite ansehen.
+- Je mehr Belege, desto sicherer. Am 31.12.2026 wurden die sieben Adressen aus Welle 1 auf den Firmenseiten
+  verglichen: sechs bestätigt, Acxiom nur eingeschränkt. Die übrigen sind nicht geöffnet. Vor jedem Versand die
+  Datenschutzseite ansehen.
 - Ist der Stand älter als sechs Monate, der Person sagen, dass Adressen und Hinweise veraltet sein können.
 - Ein Eintrag ist kein Vorwurf und kein Beweis, dass die Firma Daten der Person hat.
 
@@ -16,12 +17,12 @@ selbst tun kann, Andere Firma gefragt
 
 | Firma | Empfänger | Belege | Hinweis |
 |---|---|---|---|
-| AZ Direct GmbH, Gütersloh | datenschutz@az-direct.com | DA, DL, FD 02.12. | Bertelsmann. Frühere Anschriften der letzten zwei Jahre freiwillig. |
+| AZ Direct GmbH, Gütersloh | datenschutz@az-direct.com | DA, DL, FD 02.12. | Bertelsmann. Antwortet per Post. Frühere Anschriften der letzten zwei Jahre freiwillig. |
 | Deutsche Post Direkt GmbH, Troisdorf | datenschutz@postdirekt.de | DA, DL, FD 02.12. | |
-| Deutsche Post Adress GmbH & Co. KG, Gütersloh | datenschutz@postadress.de | DA | Umzugsadressen. Betrifft nicht einen laufenden Nachsendeauftrag, das im Brief klarstellen, falls einer läuft. |
+| Deutsche Post Adress GmbH & Co. KG, Gütersloh | datenschutz@postadress.de | DA | Umzugsadressen. Vorher nach Nachsendeauftrag und Umzugsmitteilung fragen, Zusatz in Brief 1. |
 | Capaneo GmbH (früher Schober), Leinfelden-Echterdingen | datenschutz@capaneo.de | DA, DL, FD 02.12. | |
 | panadress marketing intelligence GmbH, München | datenschutz@panadress.de | DA, DL, FD 02.12. | |
-| Acxiom Deutschland GmbH, Frankfurt | datenschutz@acxiom.com | DA, DL, FD 31.12. | Mail geht an die Datenschutzbeauftragte und ist zulässig. Laut DL wünscht die Firma Post (Datenschutz, Speicherstraße 59, 60327 Frankfurt) oder ihr Formular acxiom.de/datenschutzanfragen und schickt Auskünfte nur per Post. Standard bleibt die Mail, Antwort per Post erlauben |
+| Acxiom Deutschland GmbH, Frankfurt | datenschutz@acxiom.com | DA, DL, FD 31.12. | Mail geht an die Datenschutzbeauftragte und ist zulässig. Laut DL wünscht die Firma Post (Datenschutz, Speicherstraße 57–59, 60327 Frankfurt) oder ihr Formular acxiom.de/datenschutzanfragen und schickt Auskünfte nur per Post. Standard bleibt die Mail, Antwort per Post erlauben |
 | ABIS GmbH, Frankfurt | datenschutz@abis-online.de | DA | |
 
 ## Welle 2: weitere Adresshändler (Brief 1)
@@ -40,7 +41,7 @@ weiterverfolgen.
 | GEMINI DIRECT marketing solutions GmbH | datenschutz@geminidirect.de | DA, DL, FD 29.12. | Führt laut DL eine eigene Sperrliste. |
 | E2Ma GmbH, Hamburg | datenschutz@e2ma.de | DA | |
 | Nexiga GmbH, Bonn | datenschutzbeauftragter@nexiga.com | DA | Geodaten, ob mit Personenbezug ist ungeprüft. |
-| SkyHire GmbH, Ratingen | datenschutz@skyhire.de | DA | |
+| SkyHire GmbH (Sitz prüfen: Ratingen oder Düsseldorf) | datenschutz@skyhire.de | DA | Personalvermittlung. Nur, wenn sie als Quelle genannt ist. |
 | Uniserv GmbH, Pforzheim | datenschutz@uniserv.com | DA | Software für Adresspflege, eigener Bestand ungeprüft. |
 | WINDATEN, Großbottwar | info@win-daten.de | DA | |
 | yourdata GmbH, Stuttgart | datenschutz@yourdata.de | DA | |
@@ -67,8 +68,8 @@ Diese Händler führen Firmenadressen. Privatpersonen ohne Gewerbe lassen sie we
 
 ## Nicht anschreiben
 
-Beide stehen in älteren Listen. Ein Brief dorthin verrät nur die Anschrift und bringt nichts. Ausnahme: Die Firma
-steht selbst als Adressquelle auf der Werbepost.
+Beide stehen in älteren Listen. Ein Brief dorthin verrät nur die Anschrift und bringt nichts. Die einzige Ausnahme
+steht in `SKILL.md`, Ablauf A, „Adresse prüfen“.
 
 | Firma | Grund |
 |---|---|
@@ -80,7 +81,7 @@ steht selbst als Adressquelle auf der Werbepost.
 | Firma | Empfänger | Belege | Zusätzliche Angaben |
 |---|---|---|---|
 | SCHUFA Holding AG, Wiesbaden | datenschutz@schufa.de | DA, DL | Name, Anschrift. Frühere nur bei Umzug in den letzten 12 Monaten. Kostenlos ist die „Datenkopie nach Art. 15 DS-GVO“, nicht die BonitätsAuskunft. |
-| CRIF GmbH, München | datenschutz.de@crif.com | DA, DL | Name, Anschrift |
+| CRIF GmbH, München | selbstauskunft.de@crif.com | [Verbraucherzentrale](https://www.verbraucherzentrale-niedersachsen.de/themen/internet-telefon/datenschutz/scoring-auskunftei-es-geht-um-ihre-kreditwuerdigkeit) | Name, Anschrift. Postfach für die Datenkopie, Datenschutz sonst: datenschutz.de@crif.com. Antwortet per Post und verlangt oft einen Identitätsnachweis. **Vorher sagen:** Laut CRIF können Angaben aus dem Antrag nach Prüfung in den Bestand übernommen werden. |
 | infoscore Consumer Data GmbH (Experian), Baden-Baden | ICD-Datenschutz@experian.com | DA, DL | Name, Anschrift, Geburtsdatum |
 | Verband der Vereine Creditreform e.V., Neuss | datenschutz@verband.creditreform.de | DA, DL | Name, Anschrift |
 | Besurance HIS GmbH, Wiesbaden (Hinweissystem der Versicherer) | datenschutz@besurance-his.de | DA, DL | Name, Anschrift, Geburtsdatum. Kennzeichen und Fahrgestellnummer freiwillig. |
@@ -111,9 +112,8 @@ kehrt der Eintrag mit der nächsten Lieferung zurück. Danach das Verzeichnis an
 
 - ichhabediewahl.de: Liste des Deutschen Dialogmarketing Verbands gegen adressierte Werbebriefe.
 - robinsonliste.de: Liste des I.D.I., neben Briefen auch Telefon und E-Mail.
-
-- **Meldeamt:** Übermittlungssperre nach § 50 Abs. 5 Bundesmeldegesetz, damit die Meldebehörde Daten nicht an
-  Adressbuchverlage, Parteien und für Jubiläen weitergibt. Ohne Begründung, Formular bei der Gemeinde, oft online.
+- **Meldeamt:** Übermittlungssperre nach § 50 Abs. 5 Bundesmeldegesetz, damit die Meldebehörde Daten nicht an Parteien
+  und für Jubiläen weitergibt. Ohne Begründung, Formular bei der Gemeinde, oft online.
 - **Handy:** Firmen, die nur die Werbe-ID kennen, finden mit Name und Anschrift nichts. Ein Brief hilft dort nicht.
   Besser App-Tracking abschalten und die Werbe-ID löschen (iPhone: Datenschutz & Sicherheit, Tracking).
 

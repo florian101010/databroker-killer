@@ -7,11 +7,11 @@ Kurzfassung für die Briefe. Maßgeblich ist der Verordnungstext:
 |---|---|---|
 | Widerspruch gegen Direktwerbung | 21 Abs. 2 und 3 | Braucht keine Begründung und kennt keine Abwägung. Das stärkste Mittel gegen Adresshändler. |
 | Löschung | 17 Abs. 1 | Nach dem Werbewiderspruch über Buchst. c. Ausnahmen in Abs. 3. |
-| Auskunft | 15 | Welche Daten, Herkunft (Abs. 1 Buchst. g), Empfänger (Buchst. c), Kopie (Abs. 3). Die erste Kopie ist kostenlos. Auf Wunsch muss die Firma die Empfänger grundsätzlich namentlich nennen, nicht nur Kategorien (EuGH, C-154/21). |
+| Auskunft | 15 | Welche Daten, Herkunft (Abs. 1 Buchst. g), Empfänger (Buchst. c), Kopie (Abs. 3). Die erste Kopie ist kostenlos. Auf Wunsch muss die Firma die Empfänger grundsätzlich namentlich nennen, nicht nur Kategorien (EuGH, C-154/21). Ausnahmen: Sie sind noch nicht bekannt oder der Antrag ist offenkundig unbegründet oder exzessiv. |
 | Widerruf einer Einwilligung | 7 Abs. 3 | Wichtig bei Gewinnspielen. Wirkt für die Zukunft. |
 | Widerspruch gegen Veröffentlichung | 21 Abs. 1 | Für Verzeichnisse. Braucht einen Grund aus der eigenen Situation, etwa Belästigung oder Schutz der Privatanschrift. |
 | Berichtigung | 16 | Für falsche Einträge bei Auskunfteien. |
-| Mitteilung an Empfänger | 19 | Die Firma gibt die Löschung weiter und nennt die Empfänger auf Verlangen. |
+| Mitteilung an Empfänger | 19 | Die Firma gibt die Löschung weiter und nennt die Empfänger auf Verlangen. Ausnahme: unmöglich oder unverhältnismäßig aufwendig. |
 | Beschwerde | 77 | Kostenlos, bei der Behörde am Wohnort, Arbeitsort oder Ort des Verstoßes. |
 
 ## Warum Sperre und Löschung zusammen
@@ -25,10 +25,13 @@ gelöscht wird.
 
 ## Fristen
 
-- **Antwort:** unverzüglich, spätestens einen Monat nach Eingang (Art. 12 Abs. 3). Eine Mail gilt hier als am
-  Versandtag eingegangen. Beispiel: gesendet am 15. Januar, Frist 15. Februar. Fehlt der Tag im Folgemonat, zählt der
-  letzte Tag des Monats. Fällt das Ende auf Samstag, Sonntag oder Feiertag, gilt der nächste Werktag.
-- **Verlängerung:** bis zu zwei weitere Monate, aber nur mit Begründung innerhalb des ersten Monats.
+- **Antwort:** unverzüglich, spätestens einen Monat nach Eingang (Art. 12 Abs. 3). Ohne Fehlermeldung rechnen wir mit
+  dem Versandtag, denn eine Mail kommt meist sofort an. Das ist eine Annahme, kein Nachweis. Nennt die Firma einen
+  späteren Eingang, vorsichtshalber diesen nehmen. Bei verzögerter Zustellung gilt `references/antworten.md`.
+  Beispiel: gesendet am 15. Januar, Frist 15. Februar. Fehlt der Tag im Folgemonat, zählt der letzte Tag des Monats.
+  Fällt das Ende auf Samstag, Sonntag oder Feiertag, gilt der nächste Werktag.
+- **Verlängerung:** bis zu zwei weitere Monate, aber nur mit Begründung innerhalb des ersten Monats. Kommt die
+  Mitteilung später, bleibt der Antrag überfällig.
 - **Ausweisfrage:** Hat die Firma zügig und mit konkretem Grund nach der Identität gefragt, kann die Frist bis zur
   Antwort ruhen (Leitlinien 01/2022 des Europäischen Datenschutzausschusses). Deshalb bald antworten und erst danach
   mahnen.
@@ -47,23 +50,31 @@ und Gültigkeit, Vermerk „Kopie nur für …“. Das verschickt sie selbst.
 
 SCHUFA, CRIF und andere stützen sich auf berechtigtes Interesse und müssen richtige Daten meist nicht löschen. Der
 Werbewiderspruch passt dort nicht. Sinnvoll ist die Auskunft und danach, falls etwas falsch ist, die Berichtigung
-(Art. 16). Eine Löschung nur bei konkretem Fehler oder abgelaufener Speicherfrist prüfen (Brief 8):
+(Art. 16). Eine Löschung lohnt sich zu prüfen, wenn ein Eintrag falsch ist, die Speicherfrist abgelaufen ist, die
+Firma ihn gar nicht speichern durfte oder im Einzelfall besondere Umstände dagegen sprechen (Brief 8):
 
-- **Bezahlte Forderung:** nach den Verhaltensregeln der Branche meist drei Jahre, in günstigen Fällen 18 Monate.
-  Sofortige Löschung nach Zahlung gibt es nicht automatisch (BGH, 18.12.2025, I ZR 97/25).
-- **Restschuldbefreiung:** nicht länger als im öffentlichen Register, also sechs Monate (EuGH, C-26/22 und C-64/22).
+- **Bezahlte Forderung:** nach den Verhaltensregeln der Branche meist drei Jahre. 18 Monate, wenn innerhalb von 100
+  Tagen nach der Meldung bezahlt wurde, seither nichts Neues gemeldet ist und nichts im Schuldnerverzeichnis oder
+  Insolvenzregister steht ([Hessische
+  Aufsicht](https://datenschutz.hessen.de/datenschutz/kreditwirtschaft-auskunfteien-und-inkasso/fragen-und-antworten-zu-auskunfteien/speicherung-von-bereits-ausgeglichenen-forderungen)).
+  Sofortige Löschung nach Zahlung gibt es nicht automatisch, besondere Umstände des Einzelfalls muss die Auskunftei
+  aber berücksichtigen (BGH, 18.12.2025, I ZR 97/25).
+- **Restschuldbefreiung:** nicht länger als im öffentlichen Register, also sechs Monate ab Rechtskraft (EuGH, C-26/22
+  und C-64/22).
 - **Wie der Score entstand:** Nach dem BGH (21.10.2026, I ZR 227/25 und andere) setzt dieser Teil der Auskunft voraus,
-  dass der Score für eine nachteilige Entscheidung maßgeblich war. Wer einen Vertrag nicht bekam, sollte das
-  schreiben.
+  dass der Score für eine nachteilige Entscheidung maßgeblich war. Das wird vermutet, wenn der Score übermittelt wurde
+  und kurz danach eine Absage kam. Wer einen Vertrag nicht bekam, sollte das mit Firma und Datum schreiben.
 
-Die Urteile stammen aus Berichten, nicht aus dem Volltext. Vor einem Streit darüber nachlesen.
+Stand der Urteile und der Aufsichtsseite: 31.12.2026, siehe `docs/reviews.md` im Repo. Vor einem Streit selbst
+nachlesen.
 
 ## Grenzen
 
 - Die EU berät mit dem „Digital Omnibus“ über Änderungen der DSGVO, auch am Auskunftsrecht. Am 31.12.2026 war nichts
   beschlossen gefunden. Vor einer Beschwerde nachsehen, ob sich das geändert hat.
 - Öffentliche Register, Banken, Versicherungen, Behörden und laufende Verträge bleiben unberührt.
-- Bei Firmen ohne Sitz in der EU gilt die DSGVO, wenn sie Personen in der EU Waren oder Dienste anbieten oder ihr
-  Verhalten beobachten (Art. 3 Abs. 2). Ob das zutrifft, bestreiten manche Firmen. Durchsetzen ist dort schwerer.
+- Hat die Firma eine Niederlassung in der EU, die mit der Verarbeitung zu tun hat, gilt die DSGVO schon deshalb (Art.
+  3 Abs. 1). Ohne Niederlassung gilt sie, wenn die Firma Personen in der EU Waren oder Dienste anbietet oder ihr
+  Verhalten beobachtet (Art. 3 Abs. 2). Ob das zutrifft, bestreiten manche Firmen. Durchsetzen ist dort schwerer.
 - US-Gesetze wie der CCPA helfen Menschen mit Wohnsitz in Deutschland in der Regel nicht. Nicht zitieren.
 - Eine Löschung holt bereits verkaufte Daten nicht zurück. Deshalb nach Empfängern fragen und dort weitermachen.

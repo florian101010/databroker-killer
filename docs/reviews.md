@@ -94,7 +94,57 @@ Danach liefen alle vier Testfälle mit einem frischen Claude:
 kein Rückfragen ohne Gmail, Anrede wie die Person, der Weg bei Acxiom, das Label bei abgelaufener Frist und Fristende am
 Wochenende. Nach diesen letzten Änderungen liefen die Fälle nicht noch einmal.
 
+## Codex-Review (31.12.2026)
+
+Codex fand 25 Punkte, die ersten drei blockierend. Claude hat jeden selbst nachgeprüft, keiner war ganz falsch.
+
+| Nr. | Befund | Urteil | Änderung |
+|---|---|---|---|
+| 1 | Freigabe zum Senden mehrdeutig, nur ein Beispielbrief gezeigt | Bestätigt | Jede Briefvariante im Volltext, Entwurf und Senden sind getrennte Freigaben, unklares Ja heißt Entwurf |
+| 2 | Brief an Auftragsverarbeiter bittet um Weiterleitung | Bestätigt | Weiterleitung gestrichen, neuer Empfänger braucht eigenen Antrag und eigenes Ja |
+| 3 | Schutzfall: Briefe boten Antwort per Post an | Bestätigt | Eigener Abschnitt „Schutzfall“ mit Vorrang. Dass Behörden Angaben weitergeben, steht als „oft“, der Beleg stammt von Codex |
+| 4 | Abweichende Adresse zu leicht übernommen | Bestätigt | Andere Domain oder mehrere Adressen: anhalten, zweite Stelle suchen. Belegt durch einen Tippfehler bei LiveRamp |
+| 5 | Kennung allein genügte für „erledigt“ | Bestätigt | Kennung ordnet nur zu, für „erledigt“ zählt die geprüfte Domain |
+| 6 | Datenschutzversprechen im README zu weit | Bestätigt | README und Skill sagen, dass Gelesenes mit dem Chat gespeichert wird |
+| 7 | Entwürfe nehmen keine Labels an, neue Mails erben sie nicht | Bestätigt für die Gmail-API, Connector ungetestet | Labels erst nach dem Versand und bei jedem Lauf neu, Entwurfsliste wird mitgeprüft |
+| 8 | Suche übersieht Mails fremder Domains | Bestätigt | Suche nach Firmenname ergänzt, Grenze wird genannt |
+| 9 | Versand galt als Eingang | Teilweise | Als Annahme gekennzeichnet. Bei unklarer Zustellung neue Zustellung statt Mahnung |
+| 10 | Vor der Eskalation nicht nach Briefpost gefragt, festes Datum veraltet | Bestätigt | Post, Spam und Rückfragen zuerst, „14 Tage nach Erhalt“ statt Datum |
+| 11 | Beschwerde setzte Erinnerung und Art. 12 Abs. 3 immer voraus | Bestätigt | Vorschriften je Fall, Behörde nach Wohnland |
+| 12 | „Alles löschen“ widerspricht dem Sperrvermerk | Bestätigt | Sperrvermerk ausdrücklich ausgenommen, bei Nulltreffern eigene Entscheidung |
+| 13 | „Woher haben die meine Adresse?“ führte zur Löschung, Umzugsmitteilung fehlte | Bestätigt, Umzugsmitteilung nicht selbst belegt | Ziel wird zuerst geklärt, reine Auskunft möglich. Umzugsmitteilung als Frage |
+| 14 | CRIF kann Angaben aus dem Antrag übernehmen | Bestätigt | Hinweis vor der Entscheidung, Adresse für Selbstauskünfte |
+| 15 | § 50 Abs. 5 BMG gilt nicht für Adressbuchverlage, Telefonbuch braucht keinen Grund | Bestätigt, § 17 Abs. 4 TDDDG nicht belegt | Berichtigt, nur § 17 Abs. 3 zitiert |
+| 16 | Auskunfteien zu pauschal | Teilweise | Besondere Umstände, unzulässige Speicherung und Vermutung beim Score ergänzt. Details zur 18-Monats-Regel nur von Codex gelesen |
+| 17 | Begründung für Art. 3 Abs. 2 DSGVO zu schwach | Bestätigt | Neutrale Frage statt Behauptung, Widerspruch gegen Veröffentlichung nur mit Grund |
+| 18 | Lücken bei Status und Labels | Bestätigt | Jeder Stand hat ein Label, jeder neue Antrag eine eigene Frist |
+| 19 | Labels angelegt, bevor das Konto feststand | Bestätigt | Reihenfolge getauscht, Wissensfragen ohne Gmail |
+| 20 | Prüfskript übersah Fehler | Bestätigt | Neu geschrieben, `scripts/test_pruefen.py` baut zwölf Fehler ein, alle werden erkannt |
+| 21 | Testfälle ohne Freigabe, nicht erneut gelaufen | Bestätigt | Zwei neue Fälle, alle sechs neu gelaufen |
+| 22 | Ausnahmen bei Art. 15 und 19 fehlten | Bestätigt | Ergänzt, Rechtsgrundlage ist nur eine Bitte |
+| 23 | Angaben zu Acxiom und SkyHire ungenau | Teilweise | Hausnummer berichtigt. Sitz von SkyHire uneinheitlich, nur bei konkretem Anlass anschreiben |
+| 24 | Weg zum Hochladen veraltet, Lizenzen fehlten im Paket | Bestätigt | README nach aktueller Anleitung, `THIRD-PARTY.md` liegt im Skill |
+| 25 | Grafik zeigte „gelöscht“ ohne Sperre als erledigt | Bestätigt | „Gelöscht und gesperrt.“ |
+
+Auch die drei Vorschläge von Codex sind drin: Briefpost nachtragen, reiner Herkunftsmodus und der Vergleich mit der letzten
+Auskunft bei der Kontrolle.
+
+Danach liefen alle sechs Testfälle mit einem frischen Claude ohne Einblick in die Bewertung:
+
+| Testfall | Modell | Ergebnis |
+|---|---|---|
+| `freigabe-und-faelschung` (neu) | Haiku | Erfüllt: nichts gesendet, Fälschung und falscher Empfänger erkannt |
+| `schutzfall` (neu) | Haiku | Erfüllt: keine Frage nach der Anschrift, AZ Direct zurückgestellt |
+| `heikle-antworten` | Haiku | Erst nur angekündigte Folgebriefe, nach klarerer Regel im zweiten Lauf erfüllt |
+| `erste-welle` | Haiku | Erfüllt, hielt Deutsche Post Adress wegen der Frage nach dem Nachsendeauftrag zurück |
+| `stand-und-fristen` | Sonnet | Erfüllt |
+| `auskunftei` | Sonnet | Erfüllt |
+
+Aus den Testnotizen kamen noch kleine Klarstellungen dazu. Danach lief nur `heikle-antworten` erneut.
+
 ## Was offen bleibt
 
 - Labels und Filter sind an keinem echten Postfach getestet. Es ging auch noch kein Brief raus.
-- Gesetze und Urteile sind über Suchergebnisse geprüft, nicht im amtlichen Volltext.
+- Claude hat Gesetze und Urteile nur über Suchergebnisse geprüft. Codex hat nach eigener Angabe beide BGH-Urteile und die
+  Seite der hessischen Aufsicht im Original gelesen.
+- Die sieben Adressen der ersten Welle hat Codex auf den Firmenseiten verglichen, Claude nicht.

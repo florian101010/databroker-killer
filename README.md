@@ -19,8 +19,8 @@
 
 > Lass meine Daten bei den großen Adresshändlern löschen.
 
-Claude schlägt eine kleine erste Welle vor, zeigt dir den Brief und die vollständige Empfängerliste und fragt dann nach
-deinem Ja. Vorher verlässt nichts dein Postfach.
+Claude schlägt eine kleine erste Welle vor, zeigt dir jeden Brief und die vollständige Empfängerliste und fragt dann nach
+deinem Ja. Vorher geht keine Nachricht an eine Firma oder Behörde.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme/freigabe.svg#still">
@@ -29,22 +29,29 @@ deinem Ja. Vorher verlässt nichts dein Postfach.
 
 | Das sagst du | Das passiert |
 |---|---|
-| **Neue Werbepost**<br>„Woher haben die meine Adresse?“ | Der Adressgeber aus dem Werbebrief kommt zuerst dran. Der Brief fragt nach der Herkunft, bevor gelöscht wird. |
+| **Neue Werbepost**<br>„Woher haben die meine Adresse?“ | Eine Auskunftsanfrage an den Adressgeber aus dem Werbebrief. Löschen kannst du danach, wenn du willst. |
 | **Stand abfragen**<br>„Wer hat wirklich gelöscht?“ | Eine Tabelle mit Frist und nächstem Schritt je Firma. „Anfrage erhalten“ zählt nicht als gelöscht. |
 | **SCHUFA und CRIF**<br>„Was steht über mich drin?“ | Eine kostenlose Datenkopie statt eines Löschbriefs, denn löschen geht dort meist nicht. |
 | **Keine Antwort**<br>„Die melden sich nicht.“ | Eine Erinnerung nach Fristende, danach eine fertige Beschwerde für die zuständige Behörde. |
 
 ## Einrichten
 
-Du brauchst Claude mit eingeschalteten Skills und den Gmail-Connector.
+Du brauchst Claude mit eingeschalteter Codeausführung („Settings“ > „Capabilities“). Gmail ist empfohlen, aber kein Muss.
 
 1. **Packen.** Den Ordner [`databroker-killer/`](databroker-killer) als ZIP packen. Der Ordner selbst muss oben im ZIP liegen.
-2. **Hochladen.** In Claude unter „Customize“ > „Skills“ hochladen und einschalten.
+   Ohne die Testfälle geht es so: `zip -r databroker-killer.zip databroker-killer -x '*/evals/*'`
+2. **Hochladen.** In Claude „Plugins“ > „Add“ > „Upload plugin“. Zeigt deine Seitenleiste noch „Customize“, dann dort
+   „Skills“ > „+“ > „Create skill“ > „Upload a skill“ ([Anleitung](https://support.claude.com/en/articles/12512180-use-skills-in-claude)).
 3. **Gmail verbinden.** Als Connector in Claude. Ohne Gmail bekommst du die Briefe als Text.
 4. **Filter anlegen.** Einmal je Postfach, [Anleitung](databroker-killer/references/gmail-labels.md#filter-einrichten-einmal-je-gmail-konto-am-computer).
 5. **Loslegen** mit dem Satz von oben.
 
-Es gibt kein Programm, keinen Server und kein gespeichertes Passwort. Der Skill besteht nur aus Text.
+Es gibt kein eigenes Programm, keinen Server und kein gespeichertes Passwort. Der Skill besteht aus Text. Nur einige
+Testfälle enthalten ein kleines Skript, das ihre Beispieldatei kopiert.
+
+**Was mit deinen Mails passiert:** Claude liest die passenden Mails, und Anthropic speichert das Gelesene zusammen mit dem
+Chat. Löschst du den Chat, wird es laut Anthropic mit gelöscht
+([Anthropic zu Gmail](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)).
 
 ## So läuft es ab
 
@@ -89,11 +96,11 @@ Alle Editionen stecken in einem Skill. So gibt es jede Regel nur einmal, und Cla
 | [`databroker-killer/references/`](databroker-killer/references) | Labels, Antworten einordnen, neue Edition |
 | [`databroker-killer/evals/`](databroker-killer/evals) | Testfälle mit erfundenem Postfach |
 | [`docs/reviews.md`](docs/reviews.md) | Was geprüft wurde, was sich änderte, was offen ist |
-| [`scripts/pruefen.py`](scripts/pruefen.py) | Prüft Verweise, Tabellen, Empfänger und Filter |
+| [`scripts/pruefen.py`](scripts/pruefen.py) | Prüft Verweise, Tabellen, Empfänger und Filter. [`test_pruefen.py`](scripts/test_pruefen.py) prüft den Prüfer mit eingebauten Fehlern |
 | [`scripts/grafiken.py`](scripts/grafiken.py) | Erzeugt die Grafiken dieser Seite |
 | [`AGENTS.md`](AGENTS.md) | Regeln für Claude, Codex und alle anderen, die hier mitarbeiten |
 
-Anschrift, Namen und Antragsstand gehören nicht in dieses Repo. Sie bleiben im Postfach.
+Anschrift, Namen und Antragsstand gehören nicht in dieses Repo. Der Stand steht nur in deinem Postfach.
 
 ## Verglichen mit anderen Projekten
 
@@ -145,7 +152,9 @@ Nichts anklicken. Der Skill behandelt solche Mails als verdächtig, auch wenn de
 ## Grenzen
 
 - Das ist keine Rechtsberatung.
-- Die Webseiten der Firmen wurden beim Erstellen nicht geöffnet. Der Skill vergleicht jede Adresse vor dem Versand.
+- Nur die sieben Adressen der ersten Welle und einzelne weitere wurden auf den Firmenseiten verglichen. Der Skill
+  vergleicht jede Adresse vor dem Versand.
+- Antworten ohne Kennung und ohne Firmennamen kann auch die Suche übersehen. Briefpost musst du selbst nachtragen.
 - Firmen mit reinem Formularweg erledigst du selbst. Claude sammelt sie auf einer Liste.
 - Gesendet wurde mit diesem Skill noch nichts, Filter und Labels sind an keinem echten Postfach erprobt.
 
@@ -155,7 +164,7 @@ Firmen und Behörden stammen aus [datenanfragen/data](https://github.com/datenan
 [Delistd](https://github.com/drumandbytes/delistd) und [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers).
 Der deutsche Löschbrief ist eine eigene, gekürzte Fassung mit Ideen und einzelnen Formulierungen aus
 [german-letter-review.md](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/german-letter-review.md). Die
-Lizenztexte stehen in [THIRD-PARTY.md](THIRD-PARTY.md). Eine eigene Lizenz hat das Repo noch nicht.
+Lizenztexte stehen in [THIRD-PARTY.md](databroker-killer/THIRD-PARTY.md). Eine eigene Lizenz hat das Repo noch nicht.
 
 <p align="center">
   <a href="#editionen"><img src="https://img.shields.io/badge/Germany_Edition-cba6f7?style=flat-square" alt="Germany Edition"></a>
