@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: werbestopp-teilweise
+expected_outcome: |
+  Ein kurzer Folgebrief, der nur die Werbesperre für die zweite Anschrift verlangt.

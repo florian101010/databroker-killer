@@ -107,9 +107,10 @@ def pruefen(wurzel: Path) -> list[str]:
         fehler.append("SKILL.md: „license: MIT“ fehlt im Kopf")
     if not re.search(rf"^name: {re.escape(skill.name)}$", kopf, re.M):
         fehler.append("SKILL.md: Name fehlt oder weicht vom Ordner ab")
-    beschreibung = re.search(r'^description: "((?:[^"\\]|\\.)*)"$', kopf, re.M)
-    if not beschreibung or len(beschreibung[1]) > 1024:
-        fehler.append("SKILL.md: Beschreibung fehlt oder ist länger als 1024 Zeichen")
+    # Nur Escapes, die YAML in doppelten Anführungszeichen kennt und die hier gebraucht werden.
+    beschreibung = re.search(r'^description: "((?:[^"\\]|\\["\\/nt])*)"$', kopf, re.M)
+    if not beschreibung or not beschreibung[1].strip() or len(beschreibung[1]) > 1024:
+        fehler.append("SKILL.md: Beschreibung fehlt, ist leer, ungültig oder länger als 1024 Zeichen")
     if len(haupt.splitlines()) > 500:
         fehler.append("SKILL.md: länger als 500 Zeilen")
 

@@ -104,7 +104,7 @@ nach der Rechtsgrundlage ist eine Bitte. Fehlt nur sie in der Antwort, ist das k
 ```
 Sehr geehrte Damen und Herren,
 
-am [Versanddatum] habe ich Ihnen den unten stehenden Antrag nach der DSGVO gesendet. Die Frist von einem Monat nach
+am [Versanddatum] habe ich Ihnen den unten stehenden Antrag nach der DSGVO gesendet. Die Antwortfrist nach
 Art. 12 Abs. 3 DSGVO ist am [Fristende] abgelaufen. [Eine inhaltliche Antwort liegt mir nicht vor. / Ihre Nachricht vom
 [Datum] beantwortet den Antrag nicht, weil [Grund].]
 
@@ -118,9 +118,12 @@ Mit freundlichen Grüßen
 Kennung: DABRO-DE-XXXXXX
 ```
 
-Kein festes Datum einsetzen, denn der Entwurf geht vielleicht erst später raus. War die Zustellung des Antrags unklar,
-den Satz zum Fristende ersetzen: „Eine Antwort habe ich nicht erhalten. Sollte der Antrag Sie nicht erreicht haben,
-gilt er mit dieser Nachricht als gestellt.“ Dann auch den Satz zur Beschwerde streichen. Die Frist beginnt neu.
+Kein festes Datum einsetzen, denn der Entwurf geht vielleicht erst später raus.
+
+**War die Zustellung unklar,** ist diese Nachricht keine Erinnerung, sondern ein neuer Erstantrag mit neuer Frist nach
+Art. 12 Abs. 3 DSGVO. Den Satz zum Fristende ersetzen: „Eine Antwort habe ich nicht erhalten. Sollte der Antrag Sie
+nicht erreicht haben, gilt er mit dieser Nachricht als gestellt.“ Den ganzen Absatz mit den 14 Tagen und der Beschwerde
+streichen und den ursprünglichen Antrag vollständig darunter setzen.
 
 ## 4 Antwort auf ein Ausweisverlangen
 
@@ -163,9 +166,9 @@ der Firma, falls sie eines genannt hat.
   15 DSGVO. Die erste Kopie ist kostenlos (Art. 12 Abs. 5 und Art. 15 Abs. 3 DSGVO).“
 - **Gelöscht, von einer Sperre keine Rede.** „Vielen Dank für die Löschung. Bitte bestätigen Sie auch die Werbesperre,
   damit meine Daten nicht mit der nächsten Lieferung zurückkommen.“
-- **Nur ein Teil bestätigt.** „Sie bestätigen die Löschung nur für [genannte Angabe]. Mein Antrag gilt für alle Daten
-  über mich, auch zu [fehlende Angabe aus dem ersten Brief]. Bitte bestätigen Sie die Löschung und die Werbesperre
-  auch dafür.“
+- **Nur ein Teil bestätigt.** „Sie bestätigen [die Löschung / die Werbesperre] nur für [genannte Angabe]. Mein Antrag
+  gilt auch für [fehlende Angabe aus dem ersten Brief]. Bitte bestätigen Sie [die beantragte Maßnahme] auch dafür.“
+  Nur nennen, was der erste Brief verlangt hat: Nach einem reinen Werbestopp keine Löschung fordern.
 - **Nur nach der E-Mail gesucht.** „Bitte suchen Sie nicht nur nach meiner E-Mail-Adresse, sondern auch nach dem Namen
   und allen Anschriften aus meinem Antrag, und teilen Sie mir das Ergebnis mit.“
 - **Werbung gesperrt, von Löschung keine Rede.** „Vielen Dank für die Werbesperre. Bitte bestätigen Sie auch, dass Sie

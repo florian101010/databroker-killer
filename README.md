@@ -58,7 +58,7 @@ oder schon verbunden hast. Es kommt kein weiterer Dienst dazu, der dein Postfach
 | **Was passiert im Postfach?** | Claude sucht passende Mails, legt Entwürfe an und setzt die Labels unter `Databroker`. Gesendet wird nur, was du freigibst. Deine Mails werden nicht gelöscht, verschoben oder weitergeleitet. |
 | **Muss ich etwas installieren oder ein Passwort eingeben?** | Nein. Kein Programm, kein Server, kein Mailpasswort. Du lädst nur den Skill in Claude hoch. |
 | **Bekommen die Autoren dieses Projekts etwas mit?** | Nein. Der Skill meldet nichts zurück und enthält keine Statistik. |
-| **Was speichert Anthropic?** | Was Claude aus deinen Mails liest, liegt mit im Chat. Löschst du den Chat, wird es laut Anthropic mit gelöscht ([Anthropic zu Gmail](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)). Es gelten deine Datenschutz-Einstellungen in Claude. |
+| **Was speichert Anthropic?** | Was Claude aus deinen Mails liest, liegt mit im Chat. Löschst du den Chat, wird es laut Anthropic mit gelöscht ([Anthropic zu Gmail](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)). Es gelten deine Datenschutz-Einstellungen in Claude. Ist dort das [Gedächtnis](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context) eingeschaltet, kann Claude sich Teile des Chats zusammenfassen. Bei heiklen Anträgen schaltest du es besser vorher aus. |
 | **Kann ich nachsehen?** | Ja, jede Zeile liegt offen in [`databroker-killer/`](databroker-killer). Nur einige Testfälle enthalten ein kleines Skript, das ihre Beispieldatei kopiert. Es gehört nicht ins ZIP. |
 
 Den Gmail-Connector kannst du in Claude jederzeit trennen. Ohne ihn schreibt der Skill dir die Briefe als Text, und du
@@ -76,8 +76,8 @@ Du brauchst Claude mit eingeschalteter Codeausführung („Settings“ > „Capa
 3. **Gmail verbinden.** Als Connector in Claude. Ohne Gmail bekommst du die Briefe als Text. Der Skill fragt vor jedem
    Versand. Soll Claude zusätzlich technisch nachfragen, stell beim Connector unter „Permissions“ das Senden auf „Always
    ask“ und nutze nicht den Auto-Modus. Diese Einstellung hat nicht jedes Konto.
-4. **Loslegen** mit dem Satz von oben. Reagiert Claude nicht darauf, ist der Skill noch ausgeschaltet: in derselben
-   Liste einschalten.
+4. **Loslegen** mit dem Satz von oben. Reagiert Claude nicht darauf, prüf in derselben Liste, ob der Skill
+   eingeschaltet ist, und nenn ihn beim Namen: „Nutze den Databroker-Killer.“
 
 **Später, wenn du magst:** ein Gmail-Filter, der Antworten sofort markiert. Er geht nur am Computer und einmal je
 Postfach ([Anleitung](databroker-killer/references/gmail-labels.md#filter-einrichten-einmal-je-gmail-konto-am-computer)). Ohne ihn findet Claude die
@@ -133,7 +133,8 @@ Alle Editionen stecken in einem Skill. So gibt es jede Regel nur einmal, und Cla
 | [`SECURITY.md`](SECURITY.md) | Datenschutz und Sicherheit: Hinweise vertraulich geben |
 | [`CHANGELOG.md`](CHANGELOG.md) | Was sich je Fassung ändert |
 
-Anschrift, Namen und Antragsstand gehören nicht in dieses Repo. Der Stand steht nur in deinem Postfach.
+Anschrift, Namen und Antragsstand gehören nicht in dieses Repo. Der Skill führt keine eigene Statusdatei. Er liest den
+Stand aus deinem Postfach und zeigt ihn im Chat.
 
 ## Verglichen mit anderen Projekten
 

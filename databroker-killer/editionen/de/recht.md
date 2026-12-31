@@ -45,7 +45,8 @@ gelöscht wird.
 Die Firma darf zusätzliche Angaben nur bei begründeten Zweifeln an der Identität verlangen (Art. 12 Abs. 6). Ein
 pauschales „bitte Ausweis senden“ reicht nicht. Reihenfolge: Grund erfragen, mildere Angabe anbieten (zum Beispiel
 Antwort per Post an die gespeicherte Anschrift). Nur wenn die Person es will: geschwärzte Kopie mit Name, Anschrift
-und Gültigkeit, Vermerk „Kopie nur für …“. Das verschickt sie selbst.
+und Gültigkeit, Vermerk „Kopie nur für …“. Das verschickt sie selbst. Was CRIF dazu verlangt, steht
+in `editionen/de/firmen.md`.
 
 ## Auskunfteien
 
@@ -64,8 +65,9 @@ Firma ihn gar nicht speichern durfte oder im Einzelfall besondere Umstände dage
 - **Restschuldbefreiung:** nicht länger als im öffentlichen Register, also sechs Monate ab Rechtskraft (EuGH, C-26/22
   und C-64/22).
 - **Wie der Score entstand:** Nach dem BGH (21.10.2026, I ZR 227/25 und andere) setzt dieser Teil der Auskunft voraus,
-  dass der Score für eine nachteilige Entscheidung maßgeblich war. Das wird vermutet, wenn der Score übermittelt wurde
-  und kurz danach eine Absage kam. Wer einen Vertrag nicht bekam, sollte das mit Firma und Datum schreiben.
+  dass der Score für eine nachteilige Entscheidung maßgeblich war. Das wird vermutet, wenn der Score an ein
+  Unternehmen übermittelt wurde und kurz danach dieses oder ein verbundenes Unternehmen absagte. Wer einen Vertrag
+  nicht bekam, sollte das mit Firma und Datum schreiben.
 
 Stand der Urteile und der Aufsichtsseite: 31.12.2026, siehe `docs/reviews.md` im Repo. Vor einem Streit selbst
 nachlesen.

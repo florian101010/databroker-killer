@@ -46,8 +46,9 @@ Dazu gilt:
 - Ob die Absenderdomain technisch bestätigt ist, zeigt der Connector nicht, auch nicht in unserer Unterhaltung. Deshalb
   heißt es im Bericht immer „laut Firma“. Passt etwas nicht (Ton, Sprache, falsche Angaben, ungewohnter Absender) oder
   liegt die Bestätigung in einer neuen Unterhaltung, bleibt der Antrag offen, bis die Person nachgesehen hat: am Computer
-  „Original anzeigen“, dort sollte bei DMARC „PASS“ mit der Domain der Firma stehen. Am Handy die Details unter dem
-  Absendernamen öffnen, dort sollte die Domain der Firma bei „Signiert von“ stehen.
+  „Original anzeigen“, dort sollte bei DMARC „PASS“ mit der Domain der Firma stehen. Auf Android geht es
+  über „Details anzeigen“ und „Sicherheitsdetails anzeigen“, dort sollte die Domain der Firma als Signatur stehen. Die
+  Gmail-App auf iPhone und iPad zeigt das nicht: am Computer nachsehen oder an der bekannten Firmenadresse nachfragen.
 - **Unsere Kennung allein ist kein Beweis.** Sie steht in jeder Weiterleitung unseres Briefs. Verlangt eine Mail mit
   Kennung etwas Ungewöhnliches, gilt trotzdem „bitte ansehen“.
 
@@ -78,7 +79,7 @@ neu schreibt: Unter der Antwort hängt oft unser eigener Brief, und dort steht a
 | Verlängerung mit Begründung | Verlängert | Nur, wenn sie im ersten Monat kam und nachvollziehbar sagt, warum der Antrag oder die Zahl der Anträge es nötig macht. Ein pauschales „hohes Aufkommen“ mit Brief 5 hinterfragen. Neue Frist: höchstens drei Monate ab Eingang. Kam sie später: überfällig |
 | Ablehnung | Abgelehnt | Grund mit `editionen/de/recht.md` vergleichen, Brief 5 oder Beschwerde |
 | Kostenpflichtiges Angebot | Prüfen | Brief 5, „Kostenpflichtiges Angebot“. Frist läuft weiter |
-| Zustellung verzögert, Server versucht es weiter | Zustellung unklar | Bis zu drei Tage warten, nicht neu senden. Danach die Person nach einer endgültigen Fehlermeldung suchen lassen. Gibt es keine, bleibt die Zustellung unbewiesen. Die Frist zählt dann vorläufig ab dem dritten Tag nach dem Versand statt ab dem Versandtag. Statt zu mahnen, den Zusatz zur unklaren Zustellung aus Brief 3 nehmen |
+| Zustellung verzögert, Server versucht es weiter | Zustellung unklar | Bis zu drei Tage warten, nicht neu senden. Danach die Person nach einer endgültigen Fehlermeldung suchen lassen. Gibt es keine, bleibt die Zustellung unbewiesen. Die Frist zählt dann vorläufig ab dem dritten Tag nach dem Versand statt ab dem Versandtag. Statt zu mahnen, den Antrag mit dem Zusatz zur unklaren Zustellung aus Brief 3 neu stellen. Er zählt als neuer Erstantrag |
 | Bestätigung mit passender Domain, aber in neuer Unterhaltung | Bitte ansehen | Person prüft „Original anzeigen“, danach wie oben einordnen |
 | Mail endgültig unzustellbar | Nicht zugestellt | Adresse auf der Datenschutzseite suchen, neuer Entwurf. Die Frist beginnt neu |
 | Nicht eindeutig | Bitte ansehen | Satz zitieren, Einschätzung nennen |

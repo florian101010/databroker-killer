@@ -81,7 +81,7 @@ steht in `SKILL.md`, Ablauf A, „Adresse prüfen“.
 | Firma | Empfänger | Belege | Zusätzliche Angaben |
 |---|---|---|---|
 | SCHUFA Holding AG, Wiesbaden | datenschutz@schufa.de | DA, DL | Name, Anschrift. Frühere nur bei Umzug in den letzten 12 Monaten. Kostenlos ist die „Datenkopie nach Art. 15 DS-GVO“, nicht die BonitätsAuskunft. Kommt laut SCHUFA per Post, im Schutzfall zurückstellen. |
-| CRIF GmbH, München | selbstauskunft.de@crif.com | [Verbraucherzentrale](https://www.verbraucherzentrale-niedersachsen.de/themen/internet-telefon/datenschutz/scoring-auskunftei-es-geht-um-ihre-kreditwuerdigkeit) | Name, Anschrift. Postfach für die Datenkopie, Datenschutz sonst: datenschutz.de@crif.com. Antwortet per Post und verlangt oft einen Identitätsnachweis, im Schutzfall zurückstellen. **Vorher sagen:** Laut CRIF können Angaben aus dem Antrag nach Prüfung in den Bestand übernommen werden. |
+| CRIF GmbH, München | selbstauskunft.de@crif.com | [Verbraucherzentrale](https://www.verbraucherzentrale-niedersachsen.de/themen/internet-telefon/datenschutz/scoring-auskunftei-es-geht-um-ihre-kreditwuerdigkeit) | Name, Anschrift. Postfach für die Datenkopie, Datenschutz sonst: datenschutz.de@crif.com. Antwortet per Post und verlangt oft einen Identitätsnachweis, im Schutzfall zurückstellen. Entscheidet sich die Person nach der Rückfrage selbst für eine Ausweiskopie, will CRIF darauf auch das Geburtsdatum lesen und die Vorgangsnummer im Betreff. **Vorher sagen:** Laut CRIF können Angaben aus dem Antrag nach Prüfung in den Bestand übernommen werden. |
 | infoscore Consumer Data GmbH (Experian), Baden-Baden | ICD-Datenschutz@experian.com | DA, DL | Name, Anschrift, Geburtsdatum |
 | Verband der Vereine Creditreform e.V., Neuss | datenschutz@verband.creditreform.de | DA, DL | Name, Anschrift |
 | Besurance HIS GmbH, Wiesbaden (Hinweissystem der Versicherer) | datenschutz@besurance-his.de | DA, DL | Name, Anschrift, Geburtsdatum. Kennzeichen und Fahrgestellnummer freiwillig. |
@@ -115,7 +115,8 @@ kehrt der Eintrag mit der nächsten Lieferung zurück. Danach das Verzeichnis an
 - **Meldeamt:** Übermittlungssperre nach § 50 Abs. 5 Bundesmeldegesetz, damit die Meldebehörde Daten nicht an Parteien
   und für Jubiläen weitergibt. Ohne Begründung, Formular bei der Gemeinde, oft online.
 - **Handy:** Firmen, die nur die Werbe-ID kennen, finden mit Name und Anschrift nichts. Ein Brief hilft dort nicht.
-  Besser App-Tracking abschalten und die Werbe-ID löschen (iPhone: Datenschutz & Sicherheit, Tracking).
+  Besser auf dem iPhone unter „Datenschutz & Sicherheit“, „Tracking“ den Apps das Tracking verbieten, auf Android in
+  den Google-Einstellungen unter „Werbung“ die Werbe-ID löschen.
 
 Bei den Robinsonlisten gleichen Firmen freiwillig ab. Ein Widerspruch direkt bei der Firma ist verbindlich.
 

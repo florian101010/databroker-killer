@@ -85,7 +85,8 @@ Lies nur, was der Schritt braucht.
 - **Nichts zusätzlich ablegen.** Schreib Anschrift, Geburtsdatum oder Status nicht in diesen Skill, in ein Repo, in
   Notizen oder ins Gedächtnis von Claude. Frag die Angaben je Sitzung ab. In Entwürfen und in der Antwort an die
   Person selbst dürfen sie stehen. Sag vor dem ersten Zugriff auf Gmail einmal: Was du dort liest, wird im Chat
-  verarbeitet und mit ihm gespeichert.
+  verarbeitet und mit ihm gespeichert. Bei heiklen Fällen ergänzen: Ist in Claude das Gedächtnis eingeschaltet, kann
+  daraus auch eine Zusammenfassung entstehen. Abschalten lässt es sich in den Einstellungen.
 
 ## Schutzfall
 
@@ -154,15 +155,16 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
 - [ ] Nach dem Versand Labels gesetzt
 ```
 
-1. **Auswählen.** Das Wohnland bestimmt die Edition. Ist es weder genannt noch aus der Anschrift klar, frag nur danach,
-   bevor du Firmen vorschlägst. Deutsch zu schreiben ist kein Beleg für Deutschland. Wohnt sie
-   woanders, Welle 1 nicht vorschlagen: Diese Firmen handeln vor allem mit deutschen Anschriften und würden ihre erst
-   durch den Brief erfahren. Dann sagen, dass es für ihr Land noch keine Firmenliste gibt, und nach dem Adressgeber auf
-   ihrer Werbepost fragen oder internationale Kontaktdatenbanken anbieten. Nennt die Person Firmen, gelten diese, der Rest dieses Schritts entfällt. Sonst schlag Welle 1 aus
-   der Firmenliste vor, nicht alle. Kleine Wellen halten die Antworten überschaubar und geben die Anschrift nicht
-   unnötig herum. Hat die Person Werbepost bekommen, geht der dort genannte Adressgeber vor. Kennt sie ihn nicht,
-   trotzdem mit Welle 1 anfangen und sagen, wo er steht. Zum Schluss die kostenlosen Schritte aus „Was die Person
-   selbst tun kann“ in `editionen/de/firmen.md` nennen.
+1. **Auswählen.** Das Wohnland bestimmt die Edition. Ist es weder genannt noch aus der Anschrift klar, frag nur
+   danach, bevor du Firmen vorschlägst. Deutsch zu schreiben ist kein Beleg für Deutschland. Wohnt sie woanders, Welle
+   1 nicht vorschlagen: Diese Firmen handeln vor allem mit deutschen Anschriften und würden ihre erst durch den Brief
+   erfahren. Dann sagen, dass es für ihr Land noch keine Firmenliste gibt, und nach dem Adressgeber auf ihrer
+   Werbepost fragen oder internationale Kontaktdatenbanken anbieten. Damit endet dieser Schritt für sie. Nennt die
+   Person Firmen, gelten diese, der Rest dieses Schritts entfällt. Wohnt sie in Deutschland und nennt keine, schlag
+   Welle 1 aus der Firmenliste vor, nicht alle. Kleine Wellen halten die Antworten überschaubar und geben die
+   Anschrift nicht unnötig herum. Hat die Person Werbepost bekommen, geht der dort genannte Adressgeber vor. Kennt sie
+   ihn nicht, trotzdem mit Welle 1 anfangen und sagen, wo er steht. Zum Schluss die kostenlosen Schritte aus „Was die
+   Person selbst tun kann“ in `editionen/de/firmen.md` nennen.
 2. **Klären.** Erst jetzt steht fest, was die Firmen brauchen. Frag gesammelt nur, was dafür fehlt: Name und je
    nach Liste die aktuelle Anschrift oder eine E-Mail-Adresse. Ist Gmail verbunden, auch welches Konto antworten soll,
    bei mehreren nicht raten. Frühere Anschriften nur, wenn die Person sie von sich aus angeben will.
@@ -267,12 +269,13 @@ Quelle ist neu, hat die Sperre versagt? Wer sauber gesperrt hat, muss nicht stä
 
 **Neue Anträge.** Schritte 3 und 8 bis 12 entfallen, ebenso die Frage in Schritt 7: Die Person verschickt selbst, das
 ist ihr Ja. Kannst du keine Webseiten öffnen, bleibt es bei „nicht geprüft“, und die Person vergleicht die Adresse vor
-dem Senden. Fehlen Name oder Anschrift, erst nur danach fragen und keinen Brief mit Platzhaltern
-liefern. Ist alles Nötige da, ohne Rückfrage liefern, und zwar so, dass sie nur kopieren muss:
+dem Senden. Fehlen Angaben, die für diesen Antrag nötig sind, erst nur danach fragen und keinen Brief mit Platzhaltern
+liefern. Kontaktdatenbanken und Verzeichnisse brauchen keine Anschrift. Ist alles Nötige da, ohne Rückfrage liefern,
+und zwar so, dass sie nur kopieren muss:
 
-1. Der Hinweis, wie viele Mails es sind, und was für alle gilt, auch der Satz zur Sperre aus Schritt 7. Hast du
-   keine Adresse geprüft, steht hier „Adressen heute nicht geprüft“. Fehlt die Prüfung nur bei einzelnen, steht es in
-   deren Block. Ein Prüfdatum aus der Firmenliste ersetzt die Prüfung nicht.
+1. Der Hinweis, wie viele Mails es sind, und was für alle gilt, bei Adresshändlern mit verlangter Sperre auch der Satz
+   dazu aus Schritt 7. Hast du keine Adresse geprüft, steht hier „Adressen heute nicht geprüft“. Fehlt die Prüfung nur
+   bei einzelnen, steht es in deren Block. Ein Prüfdatum aus der Firmenliste ersetzt die Prüfung nicht.
 2. Je Firma nur ein kurzer Block zum Kopieren, keine Tabelle dazu, der Betreff immer ganz ausgeschrieben, Besonderes
    darunter:
 

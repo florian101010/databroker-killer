@@ -210,6 +210,30 @@ Läufe mit frischem Haiku: `versand-abweichung`, `keine-sperre` (neu), `vertraue
 Probe aus Graz bekam trotzdem die deutschen Händler vorgeschlagen. Seitdem gilt die erste Welle nur für Personen in
 Deutschland, dafür gibt es den Testfall `wohnland`, der erfüllt ist.
 
+## Codex-Review, Runde 3 von 3 (31.12.2026)
+
+Codex (Astra 6.3, Stufe High) prüfte Stand `2e7fda8`: nichts Schwerwiegendes, 13 kleinere Hinweise, mergebereit. Eine
+weitere volle Runde hält Codex nicht für nötig.
+
+| Nr. | Hinweis | Urteil | Lösung |
+|---|---|---|---|
+| 1 | Nach einem reinen Werbestopp forderte der Folgebrief auch die Löschung | Bestätigt | Brief 5 nennt nur, was verlangt war, neuer Testfall `werbestopp-teilweise` |
+| 2 | Ohne Gmail wurde auch dann nach der Anschrift gefragt, wenn sie niemand braucht | Bestätigt | Nur für den Antrag nötige Angaben |
+| 3 | Gmail auf iPhone und iPad zeigt die Signatur nicht | Bestätigt | Android und iOS getrennt beschrieben. Googles Hilfe nennt laut Suche nur den Weg für Android |
+| 4 | „Frist von einem Monat“ ist nach einer Verlängerung falsch | Bestätigt | „Antwortfrist nach Art. 12 Abs. 3 DSGVO“, auch im englischen Brief |
+| 5 | Erneute Zustellung setzte 14 Tage statt der neuen Frist | Bestätigt | Zählt als neuer Erstantrag mit vollständigem Text |
+| 6 | Wohnlandregel ließ den Vorschlag deutscher Händler offen | Bestätigt | Schritt endet für andere Länder, Testfall `wohnland` verschärft |
+| 7 | „Stand steht nur im Postfach“ war zu absolut | Bestätigt | READMEs nennen Chat und Gedächtnis von Claude |
+| 8 | CRIF verlangt auf der Ausweiskopie auch das Geburtsdatum | Bestätigt | Hinweis in `firmen.md`. Die Vorgangsnummer im Betreff hat nur Codex auf der Seite gelesen |
+| 9 | Reagiert Claude nicht, muss der Skill nicht ausgeschaltet sein | Bestätigt | Einschalten prüfen und den Skill nennen |
+| 10 | Auf dem iPhone lässt sich die Werbe-ID nicht löschen | Bestätigt | iPhone und Android getrennt |
+| 11 | Score: Absage muss vom Empfänger oder einem verbundenen Unternehmen kommen | Übernommen | Ergänzt. Diese Randnummer hat nur Codex gelesen |
+| 12 | Prüfskript übersah leere Beschreibung und ungültige Escapes | Bestätigt | Ergänzt, mit zwei neuen Gegenproben |
+| 13 | Englische Grafik zeigt übersetzte Labels ohne Hinweis | Bestätigt | Hinweis im Text, Alternativtext verbessert |
+
+Läufe mit frischem Haiku: `wohnland`, `werbestopp-teilweise` (neu) und eine Auskunft bei Apollo ohne Rückfrage nach der
+Anschrift erfüllt.
+
 ## Was offen bleibt
 
 - Labels und Filter sind an keinem echten Postfach getestet. Es ging auch noch kein Brief raus.

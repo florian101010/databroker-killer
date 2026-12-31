@@ -92,7 +92,7 @@ braucht keinen.
 ```
 Dear Privacy Team,
 
-on [date] I sent you the request below. The one-month period under Article 12(3) GDPR ended on [date], and I have not
+on [date] I sent you the request below. The period for your reply under Article 12(3) GDPR ended on [date], and I have not
 received a substantive answer.
 
 Please reply within 14 days of receiving this message.
@@ -109,8 +109,8 @@ Reference: DABRO-EU-XXXXXX
 
 Wie Brief 5 in `editionen/de/briefe.md`, mit Anrede, Gruß, Kennung und dem Aktenzeichen der Firma.
 
-- **Nur ein Teil bestätigt:** “You confirmed erasure only for [item]. My request covers all personal data about me,
-  including [missing item]. Please confirm erasure and suppression for that as well.”
+- **Nur ein Teil bestätigt:** “You confirmed this only for [item]. My request also covers [missing item]. Please confirm
+  [what the first letter asked for] for that as well.”
 - **Nur nach der E-Mail gesucht:** “Please search by my name as well as my email address and tell me the result.”
 - **Nur Opt-out, keine Löschung:** “Thank you for the opt-out. Please also confirm that you have erased the remaining
   data, or give me your reasons for keeping it (Article 12(4) GDPR).”

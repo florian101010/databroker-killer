@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme/kopf.svg#still">
-  <img src="docs/assets/readme/kopf.svg" width="100%" alt="Databroker-Killer. A paper plane takes off from a yellow mailbox and hits a data broker's tower. The windows with the stored people go dark.">
+  <img src="docs/assets/readme/kopf.svg" width="100%" alt="Databroker-Killer. A paper plane takes off from a yellow mailbox and hits a data broker's tower. The windows representing personal records go dark.">
 </picture>
 
 <h1 align="center">Databroker-Killer</h1>
@@ -61,7 +61,7 @@ or already have. No other service gets to see your mailbox.
 | **What happens in my mailbox?** | Claude searches for matching mails, creates drafts and sets the labels under `Databroker`. Only what you approve is sent. Your mails are not deleted, moved or forwarded. |
 | **Do I have to install anything or enter a password?** | No. No program, no server, no mail password. You only upload the skill to Claude. |
 | **Do the authors of this project learn anything?** | No. The skill does not report back and contains no analytics. |
-| **What does Anthropic store?** | What Claude reads from your mails is part of the chat. If you delete the chat, it is deleted too, according to Anthropic ([Anthropic on Gmail](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)). Your privacy settings in Claude apply. |
+| **What does Anthropic store?** | What Claude reads from your mails is part of the chat. If you delete the chat, it is deleted too, according to Anthropic ([Anthropic on Gmail](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)). Your privacy settings in Claude apply. If [memory](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context) is on there, Claude may summarise parts of the chat. For sensitive requests, turn it off first. |
 | **Can I check for myself?** | Yes, every line is open in [`databroker-killer/`](databroker-killer). Only some test cases contain a small script that copies their sample file. It does not belong in the ZIP. |
 
 You can disconnect the Gmail connector in Claude at any time. Without it, the skill gives you the letters as text and you
@@ -78,8 +78,8 @@ You need Claude with code execution turned on (“Settings” > “Capabilities�
 3. **Connect Gmail.** As a connector in Claude. Without Gmail you get the letters as text. The skill asks before every
    send. If you want Claude to enforce that as well, set sending to “Always ask” under “Permissions” of the connector and
    do not use Auto mode. Not every account has this setting.
-4. **Start** with the sentence above. If Claude does not react to it, the skill is still switched off: turn it on in the
-   same list.
+4. **Start** with the sentence above. If Claude does not react to it, check in the same list that the skill is switched
+   on, and name it: “Use Databroker-Killer.”
 
 **Later, if you like:** a Gmail filter that marks replies right away. You can only set it up on a computer, once per
 mailbox ([guide, German](databroker-killer/references/gmail-labels.md#filter-einrichten-einmal-je-gmail-konto-am-computer)).
@@ -93,7 +93,8 @@ Without it, Claude finds the replies as soon as you ask for an update.
 </picture>
 
 Every request carries a reference such as `DABRO-DE-7K2MPA`. It connects replies to requests, even when the firm writes from
-a different system. In Gmail the label shows the status. The labels have German names:
+a different system. In Gmail the label shows the status. The picture above translates the
+labels. In your mailbox they have German names:
 
 | Label in Gmail | Meaning |
 |---|---|
@@ -137,7 +138,8 @@ The skill and its documentation are written in German.
 | [`SECURITY.md`](SECURITY.md) | Privacy and security: how to report something in confidence |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changes with each version |
 
-Addresses, names and the status of requests do not belong in this repo. The status lives only in your mailbox.
+Addresses, names and the status of requests do not belong in this repo. The skill keeps no status file of its own. It reads
+the status from your mailbox and shows it in the chat.
 
 ## Compared with other projects
 
