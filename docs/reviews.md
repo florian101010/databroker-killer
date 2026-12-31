@@ -35,3 +35,17 @@ Dazu kam der Abgleich mit den echten Beschreibungen der Gmail-Werkzeuge.
 
 **Fehlte noch etwas?** Ja: ein Satz für den Nachsendeauftrag, der Weg für ein Postfach als Datei und der Hinweis auf die
 kostenlosen Schritte (Robinsonliste, Meldeamt) am Ende der ersten Welle.
+
+## Runde 3: Sicherheit und Datenschutz (31.12.2026)
+
+Gefragt wurde: Was könnte eine böswillige Mail, eine falsche Firma oder ein Lauf ohne Aufsicht anrichten?
+
+| Befund | Änderung |
+|---|---|
+| Der Gmail-Filter nahm jede Mail mit `DABRO-DE` vom Spamschutz aus. Wer die Kennung kennt, hätte so Betrugsmails durchgebracht. | „Nie als Spam“ entfernt, dafür eigene Suche im Spam |
+| Die Kennung galt als Echtheitsbeweis, steht aber in jeder Weiterleitung des Briefs. | Bei ungewöhnlichen Forderungen reicht sie nicht |
+| Geplante Prüfungen hätten Entwürfe an neue Empfänger anlegen können. | Nur an schon angeschriebene Firmen |
+| Persönliche Angaben hätten im Gedächtnis von Claude landen können. | Ausdrücklich ausgeschlossen |
+
+**Fehlte noch etwas?** Ja: Schutz für Menschen mit Auskunftssperre oder nach Stalking. Ihre aktuelle Anschrift kommt in
+keinen Brief. Außerdem Regeln für Anhänge, fremde Daten in einer Auskunft und das Schwärzen bei Beschwerden.

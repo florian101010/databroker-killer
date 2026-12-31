@@ -7,6 +7,5 @@
     <content></content>
     <apps:property name='hasTheWord' value='"DABRO-DE" OR "DABRO-EU" OR "DABRO-US"'/>
     <apps:property name='label' value='Databroker'/>
-    <apps:property name='shouldNeverSpam' value='true'/>
   </entry>
 </feed>

@@ -174,7 +174,8 @@ Mit freundlichen Grüßen
 [Vor- und Nachname, Anschrift, E-Mail]
 ```
 
-Nur Daten einsetzen, die im Postfach belegt sind.
+Nur Daten einsetzen, die im Postfach belegt sind. In den Anlagen schwärzt die Person, was die Behörde nicht braucht, zum
+Beispiel Kontostände oder Scorewerte.
 
 ## 7 Eintrag in einem Verzeichnis oder einer Personensuche
 

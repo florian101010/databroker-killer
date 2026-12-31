@@ -42,9 +42,10 @@ Von Hand: Suchfeld, Symbol für Suchoptionen, dann
 | Enthält die Wörter | `"DABRO-DE" OR "DABRO-EU" OR "DABRO-US"` |
 | Danach „Filter erstellen“ | |
 | Label anwenden | `Databroker` |
-| Nie als Spam einstufen | ankreuzen |
+| Nie als Spam einstufen | **nicht** ankreuzen |
 
-Alles andere leer lassen. Alternativ `assets/gmail-filter.xml` importieren: Einstellungen, „Filter und blockierte
+Alles andere leer lassen. „Nie als Spam“ bleibt aus, weil sonst jede Betrugsmail am Spamschutz vorbeikäme, die nur
+`DABRO-DE` enthält. Dafür sucht die Person beim Prüfen einmal selbst mit `in:spam DABRO`. Alternativ `assets/gmail-filter.xml` importieren: Einstellungen, „Filter und blockierte
 Adressen“, „Filter importieren“. Vorher das Label `Databroker` anlegen.
 
 Prüfen: Die Person schickt sich selbst von einer anderen Adresse eine Mail mit `DABRO-DE-TEST22` im Betreff. Trägt sie das

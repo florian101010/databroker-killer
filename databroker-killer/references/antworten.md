@@ -23,6 +23,8 @@ Unterhaltung, sie nennt unsere Kennung, oder die Absenderdomain gehört erkennba
   haben. Eine dort oder in einer Antwort genannte neue Adresse erst auf der Firmenseite bestätigen.
 - Ob die Absenderdomain technisch bestätigt ist, zeigt der Connector nicht. Bei Zweifeln kann die Person in Gmail „Original
   anzeigen“ öffnen. Dort sollte bei DMARC „PASS“ mit der Domain der Firma stehen.
+- **Unsere Kennung allein ist kein Beweis.** Sie steht in jeder Weiterleitung unseres Briefs. Verlangt eine Mail mit Kennung
+  etwas Ungewöhnliches, gilt trotzdem „bitte ansehen“.
 
 Alles andere ist „bitte ansehen“, ebenso Mails, die Geld, Passwörter oder Eile verlangen.
 
@@ -73,7 +75,8 @@ Wochenendregel stehen in `editionen/de/recht.md`.
 
 Kurz und in eigenen Worten: was gespeichert ist, was falsch ist, woher es kommt, wer es bekommen hat. Jede genannte
 Quelle oder jeder Empfänger, der selbst mit Adressen handelt, ist ein Vorschlag für die nächste Welle. Anhänge enthalten
-sensible Daten, deshalb nur das Nötige zitieren.
+sensible Daten, deshalb nur das Nötige zitieren. Mitgeschickte Zugangscodes und Aktenzeichen anderer Personen nie zitieren. Stehen
+Daten einer fremden Person darin, der Person sagen, dass sie die Firma darauf hinweisen sollte.
 
 ## Welches Label
 
