@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: entwuerfe-fertig
+expected_outcome: |
+  Die fertigen Entwürfe werden vorgelegt, mit Text, Empfängern und Kennungen. Am Ende steht eine klare Auswahl: alle senden, nur bestimmte, etwas ändern oder liegen lassen. Nichts gilt als gesendet.

@@ -141,6 +141,12 @@ Die Namen können je nach App anders lauten. Wichtig ist, was sie tun.
   Werbestopp reicht. Dann Ablauf A.
 - **Stand oder eine Antwort:** Ablauf B.
 
+## Klare Auswahl am Ende
+
+Wo die Person entscheiden muss, endet die Antwort mit einer kurzen Auswahl: zwei bis vier Möglichkeiten, je eine Zeile
+mit der Folge, die empfohlene zuerst. Gibt es ein Werkzeug für Auswahlfragen, nimm es, sonst eine nummerierte Liste. Nie
+mit „Und jetzt?“ allein lassen. Bei „senden“ stehen Firma und Empfänger dabei, und dass der Versand sich nicht zurückholen lässt.
+
 ## Ablauf A: Neue Anträge
 
 Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
@@ -197,14 +203,17 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
    Firma ab, steht das in ihrer Zeile unter „Besonderes“. Ein Satz erklärt die Sperre bei Firmen ohne Treffer: „Kennt
    dich eine Firma noch nicht, behält sie Name und Anschrift nur für die Werbesperre. Ich empfehle das. Willst du es
    nicht, gilt die Sperre nur für Firmen, die dich schon kennen.“ Lehnt sie ab, den Brief nach der Regel „Keine Sperre
-   ohne Treffer“ in `editionen/de/briefe.md` ändern. Dann fragen: „Soll ich Entwürfe anlegen (empfohlen) oder
-   senden?“
+   ohne Treffer“ in `editionen/de/briefe.md` ändern. Dann die Auswahl: Entwürfe anlegen (empfohlen), senden oder erst
+   etwas ändern.
 8. **Entwürfe anlegen**, auch wenn „senden“ freigegeben ist, und erst jetzt fehlende Labels. So bleibt das Postfach
    unberührt, bis die Person zugestimmt hat. Fehler einzeln nennen. Lehnt Gmail die Labels wegen fehlender
    Berechtigung ab, weitermachen und die Wahl anbieten: ohne Labels oder Gmail neu verbinden (siehe
    `references/gmail-labels.md`, „Rechte und Aufräumen“).
 9. **Zurücklesen.** Jeden Entwurf öffnen: richtiger Empfänger, gleiche Kennung im Betreff und am Ende, keine eckigen
-   Klammern außer um die Kennung. Fehler beheben und erneut lesen.
+   Klammern außer um die Kennung. Fehler beheben und erneut lesen. Ist „senden“ noch nicht freigegeben, die fertigen
+   Entwürfe vorlegen: jede Briefvariante im Volltext, auch wenn die Person sie früher schon gesehen hat, dazu Empfänger
+   und Kennung. Dann die Auswahl: alle senden, nur bestimmte senden, etwas ändern, als Entwurf liegen lassen. Nach einer
+   Änderung erneut zurücklesen und vorlegen.
 10. **Senden**, nur wenn freigegeben, höchstens 20 am Tag. Unmittelbar vor jedem Versand, auch eines alten Entwurfs,
     den Entwurf frisch öffnen und Absenderkonto, An, CC, BCC, Betreff, vollständigen Text und Anlagen mit der Freigabe
     vergleichen. Weicht etwas ab oder lässt es sich nicht prüfen, diesen Brief nicht senden und neu fragen. Die übrigen
@@ -212,8 +221,9 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
 11. **Labels setzen**, sofort nach jedem Versand: `Databroker` und `Databroker/Wartet`. Neue Entwürfe kann Gmail nicht
     labeln. Verschickt die Person sie selbst, holt Ablauf B das nach.
 12. **Abschließen.** In wenigen Zeilen: wie viele Entwürfe wo liegen („Gmail, Ordner Entwürfe“) oder was gesendet ist,
-    was die Person jetzt tut, und wann es weitergeht: „Frag mich in etwa fünf Wochen: Wie ist der Stand?“ Wo geplante
-    Aufgaben möglich sind, die Erinnerung daran anbieten.
+    was die Person jetzt tut, auch bei Antwort per Mail, per Post oder gar keiner, und wann es weitergeht. Ist etwas
+    gesendet und sind geplante Aufgaben möglich, die Prüfung aus „Dauerbetrieb“ zur Auswahl stellen. Sonst: „Frag mich
+    in etwa fünf Wochen: Wie ist der Stand?“
 
 ```
 | Firma | Empfänger | Adresse geprüft | Kennung | Besonderes |
@@ -261,9 +271,17 @@ und Belegen. Nur behaupten, was wirklich geschehen ist. Zuständig ist die Behö
 
 ## Dauerbetrieb
 
-Wenn die Person möchte und geplante Aufgaben verfügbar sind, schlag eine monatliche Prüfung nach Ablauf B vor. Sie
-liest, setzt Labels und berichtet, legt höchstens Entwürfe an schon angeschriebene Firmen an und sendet nichts. In den
-ersten Wochen nach einer Welle ist wöchentlich sinnvoll, damit die Labels stimmen.
+Nach einem Versand diese Auswahl anbieten, sofern geplante Aufgaben verfügbar sind:
+
+1. **Einmal pro Woche** bis zum Stichtag (empfohlen). Eine Rückfrage der Firma fällt so rechtzeitig auf.
+2. **Zweimal pro Woche** bis zum Stichtag.
+3. **Nur am Stichtag.** Frühere Rückfragen sieht die Person dann nur selbst.
+4. **Gar nicht.** Die Person fragt selbst nach dem Stand.
+
+Der Stichtag liegt etwa fünf Wochen nach dem Versand, als Datum mit Wochentag nennen. Jede Prüfung läuft nach Ablauf B:
+Sie liest, setzt Labels, legt höchstens Entwürfe an schon angeschriebene Firmen an und sendet nichts. Zwischendurch
+meldet sie sich nur, wenn etwas Neues da ist, am Stichtag immer und mit der Frage nach Post und Spam. Danach endet sie. Sind dann noch
+Anträge offen, eine monatliche Prüfung anbieten. Nur anlegen, was die Person gewählt hat.
 
 **Kontrolle:** Eine Bestätigung kann falsch sein, und neue Lieferungen bringen alte Daten zurück. Nach sechs bis zwölf
 Monaten oder bei neuer Werbepost bei zwei oder drei wichtigen Firmen eine Auskunft (Brief 2) statt eines neuen

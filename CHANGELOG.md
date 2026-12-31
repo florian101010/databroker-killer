@@ -7,6 +7,8 @@ Aufbau nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Nummern na
 - Grafiken im README: farbige Überschriften auf dem iPhone scharf, Abstand zum folgenden Text
 - Fehlt Gmail die Berechtigung für Labels, läuft der Antrag trotzdem weiter. Du wählst: ohne Labels oder Gmail neu verbinden
 - Labels entstehen erst nach der Freigabe, zusammen mit den Entwürfen
+- Klare Auswahl nach jedem Schritt: Fertige Entwürfe werden zum Senden, Ändern oder Liegenlassen vorgelegt
+- Nach dem Versand wählst du, wie oft Claude nach Antworten sieht: einmal oder zweimal pro Woche, nur am Stichtag oder gar nicht
 - Name, Anschrift und Gmail-Konto aus den eigenen Projektanweisungen werden nicht erneut abgefragt
 
 ## [0.1.0] - 2026-12-31

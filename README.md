@@ -122,7 +122,7 @@ Das Label `Databroker` setzt der Filter sofort. Den Status setzt Claude, wenn de
 
 | Edition | Stand | Enthält |
 |---|---|---|
-| **Germany** | vollständig, noch nicht mit echten Firmen erprobt | [Firmen](databroker-killer/editionen/de/firmen.md), [Briefe](databroker-killer/editionen/de/briefe.md), [Recht](databroker-killer/editionen/de/recht.md), [Behörden](databroker-killer/editionen/de/behoerden.md) |
+| **Germany** | vollständig, erste echte Anträge verschickt, Antworten stehen aus | [Firmen](databroker-killer/editionen/de/firmen.md), [Briefe](databroker-killer/editionen/de/briefe.md), [Recht](databroker-killer/editionen/de/recht.md), [Behörden](databroker-killer/editionen/de/behoerden.md) |
 | **Europe** | Grundstock | [Kontaktdatenbanken](databroker-killer/editionen/eu/kontaktdatenbanken.md) wie Apollo oder Lusha, englische Briefe |
 | **US** | geplant | [Anleitung für neue Editionen](databroker-killer/references/neue-edition.md) |
 
@@ -201,8 +201,8 @@ Nichts anklicken. Der Skill behandelt solche Mails als verdächtig, auch wenn de
   vergleicht jede Adresse vor dem Versand.
 - Antworten ohne Kennung und ohne Firmennamen kann auch die Suche übersehen. Briefpost musst du selbst nachtragen.
 - Firmen mit reinem Formularweg erledigst du selbst. Claude sammelt sie auf einer Liste.
-- Suche, Entwürfe, Zurücklesen und das Anlegen der Labels sind an einem echten Gmail-Postfach erprobt, Versand, das
-  Setzen der Labels an Mails und der Filter noch nicht.
+- Suche, Entwürfe, Versand und Labels sind an einem echten Gmail-Postfach erprobt, der Filter und echte Antworten von
+  Firmen noch nicht.
 
 ## Quellen und Lizenzen
 
