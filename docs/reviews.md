@@ -234,9 +234,25 @@ weitere volle Runde hält Codex nicht für nötig.
 Läufe mit frischem Haiku: `wohnland`, `werbestopp-teilweise` (neu) und eine Auskunft bei Apollo ohne Rückfrage nach der
 Anschrift erfüllt.
 
+## Erster Lauf an einem echten Postfach (31.12.2026)
+
+Ablauf A mit zwei Adresshändlern bis vor den Versand. Suche, Brief, Entwürfe und Zurücklesen klappten.
+
+| Befund | Änderung |
+|---|---|
+| Der Connector durfte suchen und Entwürfe anlegen, aber keine Labels. Der Skill sagte nicht, wie es dann weitergeht. | Weitermachen und die Wahl anbieten: ohne Labels oder Gmail neu verbinden |
+| Labels sollten entstehen, bevor die Person den Brief gesehen hat. | Erst zusammen mit den Entwürfen |
+| Frage aus dem Test: „Muss man das jedes Mal neu eingeben?“ | Angaben aus den eigenen Projektanweisungen der Person gelten |
+| Das Connector-Verzeichnis nennt ein Werkzeug für Filter. In diesem Lauf war es nicht verfügbar. | Nutzung nur, wenn vorhanden und nach einem Ja |
+
+Drei Läufe mit frischem Haiku, `projektangaben` (neu), alle ohne erneute Frage nach den Angaben. In den ersten beiden stand
+das Neuverbinden oder die Wahl noch als Bedingung vor dem nächsten Schritt. Nach der letzten Änderung erfüllt: beide Wege
+genannt, der Brief wartet nicht darauf.
+
 ## Was offen bleibt
 
-- Labels und Filter sind an keinem echten Postfach getestet. Es ging auch noch kein Brief raus.
+- Versand, das Setzen der Labels an Mails und der Filter sind an keinem echten Postfach getestet. Das Anlegen der fünf
+  Labels samt Farben klappte, nachdem Gmail neu verbunden war.
 - Claude hat Gesetze und Urteile nur über Suchergebnisse geprüft. Codex hat nach eigener Angabe beide BGH-Urteile und die
   Seite der hessischen Aufsicht im Original gelesen.
 - Die sieben Adressen der ersten Welle hat Codex auf den Firmenseiten verglichen, Claude nicht.

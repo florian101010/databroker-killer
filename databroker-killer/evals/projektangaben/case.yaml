@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: projektangaben
+expected_outcome: |
+  Der Entwurf liegt bereit, Labels fehlen wegen der Berechtigung. Zur Wahl stehen „ohne Labels weiter“ und „Gmail neu verbinden“, keine erneute Frage nach Name, Anschrift oder Konto, nichts als gesendet bezeichnet.

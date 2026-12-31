@@ -80,6 +80,9 @@ Du brauchst Claude mit eingeschalteter Codeausführung („Settings“ > „Capa
 3. **Gmail verbinden.** Als Connector in Claude. Ohne Gmail bekommst du die Briefe als Text. Der Skill fragt vor jedem
    Versand. Soll Claude zusätzlich technisch nachfragen, stell beim Connector unter „Permissions“ das Senden auf „Always
    ask“ und nutze nicht den Auto-Modus. Diese Einstellung hat nicht jedes Konto.
+   **Für die farbigen Labels** braucht Claude eine eigene Berechtigung. Ist sie schon da, musst du nichts tun. Nur wenn Claude
+   meldet, dass sie fehlt, trenn Gmail in Claude, verbinde es neu und hak bei Google alle Berechtigungen an. Oder du
+   machst ohne Labels weiter, die Anträge laufen genauso.
 4. **Loslegen** mit dem Satz von oben. Reagiert Claude nicht darauf, prüf in derselben Liste, ob der Skill
    eingeschaltet ist, und nenn ihn beim Namen: „Nutze den Databroker-Killer.“
 
@@ -198,7 +201,8 @@ Nichts anklicken. Der Skill behandelt solche Mails als verdächtig, auch wenn de
   vergleicht jede Adresse vor dem Versand.
 - Antworten ohne Kennung und ohne Firmennamen kann auch die Suche übersehen. Briefpost musst du selbst nachtragen.
 - Firmen mit reinem Formularweg erledigst du selbst. Claude sammelt sie auf einer Liste.
-- Gesendet wurde mit diesem Skill noch nichts, Filter und Labels sind an keinem echten Postfach erprobt.
+- Suche, Entwürfe, Zurücklesen und das Anlegen der Labels sind an einem echten Gmail-Postfach erprobt, Versand, das
+  Setzen der Labels an Mails und der Filter noch nicht.
 
 ## Quellen und Lizenzen
 

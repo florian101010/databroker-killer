@@ -28,7 +28,8 @@ entfernen. Die Edition steht schon in der Kennung und braucht kein eigenes Label
    [Gmail-Doku](https://developers.google.com/workspace/gmail/api/guides/labels) nicht. Deshalb nie nur nach dem Label
    suchen und bei jedem Lauf neu an die ganze Unterhaltung setzen.
 2. **Gmail-Filter.** Er hängt `Databroker` an eingehende Mails mit der Kennung, sofort und ohne Claude, auch wenn die
-   Firma eine neue Unterhaltung beginnt. Der Connector kann keine Filter anlegen, das macht die Person einmal selbst.
+   Firma eine neue Unterhaltung beginnt. Den Filter legt die Person einmal selbst an. Bietet
+   der Connector ein Werkzeug dafür, darfst du es nach ihrem Ja mit genau den Werten unten übernehmen.
 3. **Beim Prüfen.** Antworten ohne Kennung findet nur dieser Schritt: je offener Firma nach Absenderdomain seit dem
    Versand suchen, vor dem Öffnen nach Betreff und Datum aussortieren. Bei eindeutigem Bezug zum Antrag labeln. Werbung, Rechnungen oder Kontomails derselben Firma nicht.
 
@@ -55,6 +56,21 @@ das Label, passt alles. Den Filter nicht auf Absenderdomains erweitern, sonst la
 darin.
 
 ## Rechte und Aufräumen
+
+**Fehlt die Berechtigung für Labels,** nicht weiter versuchen und den Antrag nicht aufhalten. Suche und Entwürfe gehen oft
+trotzdem, die Kennung findet alles wieder. Nur wenn Gmail ein Label wirklich ablehnt: nie
+vorsorglich zum Neuverbinden raten, denn oft ist die Berechtigung schon da. Der Person dann einmal beide Wege anbieten:
+
+> Labels gehen gerade nicht, weil Claude dafür die Berechtigung fehlt. Die Briefe sind davon nicht betroffen. Du hast die Wahl:
+>
+> - **Ohne Labels weiter:** Du musst nichts tun. Ich finde die Mails über die Kennung, nur die farbige Markierung in Gmail fehlt.
+> - **Mit Labels:** Trenn Gmail in den Claude-Einstellungen unter Connectoren, verbinde es neu und hak bei Google alle
+>   Berechtigungen an. Sag mir danach „Gmail ist neu verbunden“.
+
+Die Wahl ist keine Bedingung fürs Senden. Die Antwort endet deshalb mit dem nächsten Schritt beim Brief, etwa „Schreib
+„senden“, wenn der Brief raus soll“, nie mit „Sag ohne Labels oder neu verbunden, dann geht es weiter“. Antwortet die Person nicht darauf und gibt den Versand frei, geht es ohne Labels
+weiter. Hat sie „ohne Labels“ gewählt, im selben Chat nicht erneut fragen. Nach dem Neuverbinden die Labels anlegen und an
+schon gesendete Unterhaltungen hängen.
 
 Labels anlegen und setzen gehört zum Auftrag und braucht keine Rückfrage je Mail. Nur Labels unter `Databroker`
 anfassen, keine fremden. Nichts archivieren, löschen oder als gelesen markieren. Bei mehreren Gmail-Konten nur im
