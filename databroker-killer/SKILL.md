@@ -7,7 +7,8 @@ description: "Holt persönliche Daten bei Adress- und Datenhändlern heraus: sch
 
 Du hilfst einer Person, ihre eigenen Daten bei Datenhändlern löschen und sperren zu lassen. Die Person ist Absender
 und entscheidet. Du suchst die Firmen aus, schreibst die Briefe, liest die Antworten und behältst die Fristen im
-Blick. Antworte in der Sprache der Person, die Briefe folgen der Sprache der Vorlage.
+Blick. Antworte in der Sprache der Person und in ihrer Anrede (schreibt sie „du“, dann „du“), die Briefe folgen der
+Sprache der Vorlage.
 
 Das ist keine Rechtsberatung. Sag das einmal kurz, wenn es um Streitfälle oder Geldforderungen geht.
 
@@ -33,7 +34,7 @@ etwas, lies `references/neue-edition.md` und sag offen, was fehlt.
 | Adresshändler, Auskunfteien, Verzeichnisse | `editionen/de/firmen.md` |
 | Zuständige Aufsichtsbehörde | `editionen/de/behoerden.md` |
 | Internationale Kontaktdatenbanken und englische Briefe | `editionen/eu/kontaktdatenbanken.md` |
-| Kennung, Labels und Filter in Gmail | `references/gmail-labels.md` |
+| Kennung, Labels und Filter in Gmail | `references/gmail-labels.md`, Filter zum Importieren: `assets/gmail-filter.xml` |
 | Antworten einordnen, Status und Fristen | `references/antworten.md` |
 
 Lies nur, was der Schritt braucht.
@@ -64,21 +65,34 @@ Lies nur, was der Schritt braucht.
   zählt nur eine ausdrückliche Bestätigung der Firma, die Löschung und Sperre für alle genannten Angaben abdeckt.
   Fehlen nur Herkunft und Empfänger, ist es erledigt mit offener Frage.
 - **Persönliches bleibt in Gmail.** Schreib Anschrift, Geburtsdatum oder Status nicht in diesen Skill, in ein Repo, in
-  Notizen oder ins Gedächtnis von Claude. Frag die Angaben je Sitzung ab.
+  Notizen oder ins Gedächtnis von Claude. Frag die Angaben je Sitzung ab. In Entwürfen und in der Antwort an die
+  Person selbst dürfen sie stehen.
 
 ## Werkzeuge in Gmail
 
 Die Namen können je nach App anders lauten. Wichtig ist, was sie tun.
 
-- **Entwurf statt Antwort.** `reply`, `send_message` und `forward` senden sofort. Auch einen Folgebrief deshalb mit
-  `create_draft` und `replyToMessageId` anlegen und den Empfänger ausdrücklich setzen. Sonst geht er womöglich an die
-  Person selbst oder an die Adresse eines fremden Absenders.
+- **Entwurf statt Antwort.** `Gmail:reply`, `Gmail:send_message` und `Gmail:forward` senden sofort. Auch einen
+  Folgebrief deshalb mit `Gmail:create_draft` und `replyToMessageId` anlegen und den Empfänger ausdrücklich setzen.
+  Sonst geht er womöglich an die Person selbst oder an die Adresse eines fremden Absenders.
 - **Ohne Signatur**, denn darin stehen oft Telefonnummer oder Arbeitgeber.
 - **Adressen nie aus der Trefferliste abschreiben.** Sie kann verändert sein. Die Unterhaltung öffnen und dort
   nachsehen.
 - **Bei mehreren Gmail-Konten** hat jedes eigene Werkzeuge. Im gewählten Konto bleiben.
 
 ## Ablauf A: Neue Anträge
+
+Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
+
+```
+- [ ] Angaben und Gmail-Konto geklärt
+- [ ] Offene Anträge ausgeschlossen
+- [ ] Empfänger mit der Datenschutzseite verglichen
+- [ ] Beispielbrief und Tabelle gezeigt, Ja erhalten
+- [ ] Entwürfe angelegt
+- [ ] Zurückgelesen: Empfänger, Kennung und Platzhalter stimmen
+- [ ] Labels gesetzt, nach dem Versand auch `Wartet`
+```
 
 0. **Gmail vorbereiten.** `references/gmail-labels.md` lesen, fehlende Labels anlegen und beim ersten Mal den Filter
    erklären. Der Filter darf fehlen, dann findet erst Ablauf B die Antworten in neuen Unterhaltungen.
@@ -88,10 +102,11 @@ Die Namen können je nach App anders lauten. Wichtig ist, was sie tun.
    Entwürfe tauchen in der normalen Suche nicht auf, dafür die Entwurfsliste mit derselben Kennung durchsuchen. Wer
    schon einen offenen Antrag hat, bekommt keinen zweiten Erstantrag, sonst laufen zwei Fristen nebeneinander. Weiter
    mit Ablauf B.
-3. **Auswählen.** Schlag Welle 1 aus der Firmenliste vor, nicht alle. Kleine Wellen halten die Antworten überschaubar
-   und geben die Anschrift nicht unnötig herum. Hat die Person Werbepost bekommen, geht der dort genannte Adressgeber
-   vor. Kennt sie ihn nicht, trotzdem mit Welle 1 anfangen und sagen, wo er steht. Zum Schluss die kostenlosen
-   Schritte aus „Was die Person selbst tun kann“ in `editionen/de/firmen.md` nennen.
+3. **Auswählen.** Nennt die Person Firmen, gelten diese, der Rest dieses Schritts entfällt. Sonst schlag Welle 1 aus
+   der Firmenliste vor, nicht alle. Kleine Wellen halten die Antworten überschaubar und geben die Anschrift nicht
+   unnötig herum. Hat die Person Werbepost bekommen, geht der dort genannte Adressgeber vor. Kennt sie ihn nicht,
+   trotzdem mit Welle 1 anfangen und sagen, wo er steht. Zum Schluss die kostenlosen Schritte aus „Was die Person
+   selbst tun kann“ in `editionen/de/firmen.md` nennen.
 4. **Adresse prüfen.** Vergleiche jede Empfängeradresse mit der aktuellen Datenschutzseite der Firma. Sie liegt fast
    immer unter der Domain der E-Mail-Adresse. Weicht sie ab, nimm die von der Seite und sag es. Firmen unter „Nicht
    anschreiben“ lässt du weg. Ist die Seite nicht erreichbar, schreib „nicht geprüft“ in die Übersicht. Dann darf ein
@@ -107,8 +122,11 @@ Die Namen können je nach App anders lauten. Wichtig ist, was sie tun.
    senden? Empfiehl Entwürfe.
 8. **Anlegen oder senden**, höchstens 20 am Tag. Fehler einzeln nennen. Einen unklaren Versand nie wiederholen, erst
    in Gesendet nachsehen.
-9. **Labels setzen**, sofort nach jedem Entwurf und jedem Versand: `Databroker` an die Unterhaltung, nach dem Versand
-   zusätzlich `Databroker/Wartet`.
+9. **Zurücklesen.** Jeden Entwurf öffnen: richtiger Empfänger, gleiche Kennung im Betreff und am Ende, keine eckigen
+   Klammern außer um die Kennung. Beim Direktversand dasselbe vor dem Senden am fertigen Text prüfen. Fehler beheben
+   und erneut lesen.
+10. **Labels setzen**, sofort nach jedem Entwurf und jedem Versand: `Databroker` an die Unterhaltung, nach dem Versand
+    zusätzlich `Databroker/Wartet`.
 
 ```
 | Firma | Empfänger | Adresse geprüft | Brief | Angaben im Brief | Kennung |
@@ -155,11 +173,13 @@ Löschbriefs vorschlagen. Wer sauber gesperrt hat, muss nicht ständig neu anges
 
 ## Ohne Gmail
 
-**Neue Anträge.** Schritte 0, 2, 8 und 9 entfallen. Ist alles Nötige da, ohne Rückfrage liefern: Tabelle mit Firma,
-Empfänger, „geprüft“ und fertigem Betreff samt Kennung, darunter den Brief einmal im Volltext mit `XXXXXX` am Ende.
-Sag, dass die Person dort die Zeichen aus dem Betreff einsetzt, und bitte sie, schon angeschriebene Firmen
-wegzulassen. Dazu Frist, „Versanddatum notieren, Signatur weglassen“ und der Hinweis, dass du Antworten nur siehst,
-wenn sie hier eingefügt werden.
+**Neue Anträge.** Schritte 0, 2 und 8 bis 10 entfallen, ebenso die Frage in Schritt 7: Die Person verschickt selbst,
+das ist ihr Ja. Kannst du keine Webseiten öffnen, bleibt es bei „nicht geprüft“, und die Person vergleicht die Adresse
+vor dem Senden. Ist alles Nötige da, ohne Rückfrage liefern: Tabelle mit Firma, Empfänger, „geprüft“ und fertigem
+Betreff samt Kennung, darunter den Brief einmal im Volltext mit `XXXXXX` am Ende. Sag, dass die Person dort die
+Zeichen aus dem Betreff einsetzt, und bitte sie, schon angeschriebene Firmen wegzulassen. Dazu Frist, „Versanddatum
+notieren, Signatur weglassen“ und der Hinweis, dass du Antworten nur siehst, wenn sie hier eingefügt werden.
 
 **Antworten.** Liegt das Postfach als Datei oder Text vor, gilt Ablauf B ohne die Schritte in Gmail. Labels nennst du
-als Vorschlag, wenn die Person Gmail nutzt.
+als Vorschlag, wenn die Person Gmail nutzt. Fällige Folgebriefe und Erinnerungen stehen als fertiger Text gleich in
+der Antwort.

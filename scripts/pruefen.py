@@ -28,6 +28,10 @@ def pruefen(wurzel: Path) -> list[str]:
                 fehler.append(f"{name}: Verweis ins Leere: {ziel}")
         if text.count("```") % 2:
             fehler.append(f"{name}: Codeblock nicht geschlossen")
+        if len(text.splitlines()) > 100 and pfad.name != "SKILL.md" and not re.search(r"^(Inhalt|Abschnitte)", text, re.M):
+            fehler.append(f"{name}: über 100 Zeilen, aber kein Inhaltsverzeichnis am Anfang")
+        if pfad.name != "SKILL.md" and str(name) not in haupt:
+            fehler.append(f"{name}: in SKILL.md nicht verlinkt")
         spalten = None
         for nr, zeile in enumerate(text.splitlines(), 1):
             if zeile.startswith("|"):

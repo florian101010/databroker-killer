@@ -24,7 +24,7 @@ entfernen. Die Edition steht schon in der Kennung und braucht kein eigenes Label
 ## Drei Wege, damit nichts fehlt
 
 1. **Beim Schreiben.** Direkt nach dem Anlegen eines Entwurfs oder nach dem Senden `Databroker` an die ganze
-   Unterhaltung hängen (`label_thread`), nach dem Senden auch `Databroker/Wartet`. Laut Connector gilt das auch für
+   Unterhaltung hängen (`Gmail:label_thread`), nach dem Senden auch `Databroker/Wartet`. Laut Connector gilt das auch für
    spätere Mails derselben Unterhaltung. Klappt es bei einem Entwurf nicht, beim nächsten Lauf nachholen.
 2. **Gmail-Filter.** Er hängt `Databroker` an eingehende Mails mit der Kennung, sofort und ohne Claude, auch wenn die
    Firma eine neue Unterhaltung beginnt. Der Connector kann keine Filter anlegen, das macht die Person einmal selbst.

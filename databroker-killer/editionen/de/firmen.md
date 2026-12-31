@@ -6,6 +6,7 @@ Stand 31.12.2026. Belege:
   Tag, an dem jenes Projekt die Firma zuletzt geprüft hat.
 - Je mehr Belege, desto sicherer. Für diesen Skill wurden die Webseiten selbst **nicht** geöffnet. Deshalb vor jedem
   Versand die Datenschutzseite ansehen.
+- Ist der Stand älter als sechs Monate, der Person sagen, dass Adressen und Hinweise veraltet sein können.
 - Ein Eintrag ist kein Vorwurf und kein Beweis, dass die Firma Daten der Person hat.
 
 Abschnitte: Welle 1, Welle 2, Nur bei Selbstständigen, Nicht anschreiben, Auskunfteien, Verzeichnisse, Was die Person
@@ -20,12 +21,13 @@ selbst tun kann, Andere Firma gefragt
 | Deutsche Post Adress GmbH & Co. KG, Gütersloh | datenschutz@postadress.de | DA | Umzugsadressen. Betrifft nicht einen laufenden Nachsendeauftrag, das im Brief klarstellen, falls einer läuft. |
 | Capaneo GmbH (früher Schober), Leinfelden-Echterdingen | datenschutz@capaneo.de | DA, DL, FD 02.12. | |
 | panadress marketing intelligence GmbH, München | datenschutz@panadress.de | DA, DL, FD 02.12. | |
-| Acxiom Deutschland GmbH, Frankfurt | datenschutz@acxiom.com | DA, DL, FD 31.12. | Auskunft kommt laut DL nur per Post. Formular: acxiom.de/datenschutzanfragen |
+| Acxiom Deutschland GmbH, Frankfurt | datenschutz@acxiom.com | DA, DL, FD 31.12. | Mail geht an die Datenschutzbeauftragte und ist zulässig. Laut DL wünscht die Firma Post (Datenschutz, Speicherstraße 59, 60327 Frankfurt) oder ihr Formular acxiom.de/datenschutzanfragen und schickt Auskünfte nur per Post. Standard bleibt die Mail, Antwort per Post erlauben |
 | ABIS GmbH, Frankfurt | datenschutz@abis-online.de | DA | |
 
 ## Welle 2: weitere Adresshändler (Brief 1)
 
-Erst nach Welle 1 oder wenn der Name auf Werbepost steht.
+Erst nach Welle 1 oder wenn der Name auf Werbepost steht. Schon angeschriebene Firmen aus dieser Liste einfach
+weiterverfolgen.
 
 | Firma | Empfänger | Belege | Hinweis |
 |---|---|---|---|

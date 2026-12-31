@@ -26,7 +26,9 @@ Unterhaltung, sie nennt unsere Kennung, oder die Absenderdomain gehört erkennba
 - **Unsere Kennung allein ist kein Beweis.** Sie steht in jeder Weiterleitung unseres Briefs. Verlangt eine Mail mit
   Kennung etwas Ungewöhnliches, gilt trotzdem „bitte ansehen“.
 
-Alles andere ist „bitte ansehen“, ebenso Mails, die Geld, Passwörter oder Eile verlangen.
+Alles andere ist „bitte ansehen“, ebenso Mails, die Geld, Passwörter oder Eile verlangen. Der echte Antrag läuft
+daneben mit seiner Frist weiter. Die Person kann die Firma über deren eigene Seite auf die Fälschung hinweisen, nötig
+ist das nicht.
 
 ## Einordnen
 
@@ -68,8 +70,10 @@ Nennt die Firma ein eigenes Aktenzeichen, gehört es in jeden weiteren Brief an 
 | Frist plus drei Tage, keine inhaltliche Antwort | Entwurf der Erinnerung |
 | Erinnerung plus 14 Tage | Entwurf der Beschwerde |
 
-Eine Eingangsbestätigung hält die Frist nicht an. Vor jeder Erinnerung noch einmal nach Antworten suchen. Monats- und
-Wochenendregel stehen in `editionen/de/recht.md`.
+Eine Eingangsbestätigung hält die Frist nicht an. Bei einer Ausweisfrage trotzdem das Datum nennen, mit dem Zusatz
+„kann bis zu deiner Antwort ruhen“. Fallen unsere eigenen 14 Tage auf ein Wochenende oder einen Feiertag, den nächsten
+Werktag nehmen. Vor jeder Erinnerung noch einmal nach Antworten suchen. Monats- und Wochenendregel stehen in
+`editionen/de/recht.md`.
 
 ## Auskunft auswerten
 
@@ -88,5 +92,7 @@ sollte.
 | Beschwerde vorbereitet oder eingereicht | `Databroker/Beschwerde` |
 | Erledigt, Keine Daten, Auskunft vollständig da | `Databroker/Erledigt` |
 
-Verdächtige Mails bekommen nur `Databroker/Du bist dran` und nie `Erledigt`. Einzelheiten:
-`references/gmail-labels.md`. Mails nie löschen, sie sind der Nachweis für eine Beschwerde.
+Ist die Frist abgelaufen oder liegt ein Entwurf bereit, gilt `Du bist dran`, auch wenn bisher nur der Eingang
+bestätigt ist. Muss die Person bei unklarer Zustellung nachsehen, ebenso. Die Frist läuft dabei weiter. Verdächtige
+Mails bekommen nur `Databroker/Du bist dran` und nie `Erledigt`. Einzelheiten: `references/gmail-labels.md`. Mails nie
+löschen, sie sind der Nachweis für eine Beschwerde.

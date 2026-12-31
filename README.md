@@ -1,71 +1,164 @@
-# databroker-killer
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme/kopf.svg#still">
+  <img src="docs/assets/readme/kopf.svg" width="100%" alt="Databroker-Killer. Ein Papierflieger startet an einem gelben Briefkasten und trifft den Turm eines Datenhändlers. Die Fenster mit den gespeicherten Personen gehen aus.">
+</picture>
 
-Ein Skill für Claude, der persönliche Daten bei Adress- und Datenhändlern löschen und sperren lässt. Er schreibt die
-Anträge als Gmail-Entwürfe, liest die Antworten, behält die Fristen im Blick und bereitet Beschwerden vor. Gesendet wird
-nur nach ausdrücklicher Freigabe.
+<h1 align="center">Databroker-Killer</h1>
 
-| Edition | Stand |
+<p align="center">
+  <strong>Hol deine Daten bei Adress- und Datenhändlern heraus.</strong><br>
+  Ein Skill für Claude. Er schreibt die Löschanträge in dein Gmail, liest die Antworten,<br>
+  zählt die Fristen mit und lässt Ausflüchte nicht durchgehen.
+</p>
+
+<p align="center">
+  <a href="#einrichten"><strong>Einrichten</strong></a> · <a href="#editionen">Editionen</a> · <a href="#so-läuft-es-ab">Ablauf</a> · <a href="#verglichen-mit-anderen-projekten">Vergleich</a> · <a href="docs/reviews.md">Prüfberichte</a>
+</p>
+
+## Ein Satz genügt
+
+> Lass meine Daten bei den großen Adresshändlern löschen.
+
+Claude schlägt eine kleine erste Welle vor, zeigt dir den Brief und die vollständige Empfängerliste und fragt dann nach
+deinem Ja. Vorher verlässt nichts dein Postfach.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme/freigabe.svg#still">
+  <img src="docs/assets/readme/freigabe.svg" width="100%" alt="Kein Versand ohne dein Ja. Entwürfe warten, bis du sie freigibst.">
+</picture>
+
+| Das sagst du | Das passiert |
 |---|---|
-| Germany | vollständig, noch nicht mit echten Firmen erprobt |
-| Europe | Grundstock |
-| US | geplant |
-
-Alle Editionen stecken in einem Skill mit gemeinsamem Ablauf. So gibt es jede Regel nur einmal, und Claude liest nur die
-passende Edition.
-
-Kein Programm, kein Server, kein gespeichertes Passwort. Der Skill besteht nur aus Text.
-
-## Aufbau
-
-| Pfad | Inhalt |
-|---|---|
-| `databroker-killer/SKILL.md` | Ablauf und Grundregeln, für alle Länder gleich |
-| `databroker-killer/editionen/de/` | Germany Edition: Recht, Briefe, Firmen, Behörden |
-| `databroker-killer/editionen/eu/` | Europe Edition, Grundstock: Kontaktdatenbanken wie Apollo oder Lusha, englische Briefe |
-| `databroker-killer/references/gmail-labels.md` | Kennung, Labels und Filter in Gmail |
-| `databroker-killer/references/antworten.md` | Antworten einordnen, Fristen |
-| `databroker-killer/references/neue-edition.md` | Anleitung für weitere Länder und Editionen |
-| `databroker-killer/assets/gmail-filter.xml` | Filter zum Importieren in Gmail |
-| `databroker-killer/evals/` | Testfälle mit erfundenem Postfach, sie kommen nicht ins Paket |
+| **Neue Werbepost**<br>„Woher haben die meine Adresse?“ | Der Adressgeber aus dem Werbebrief kommt zuerst dran. Der Brief fragt nach der Herkunft, bevor gelöscht wird. |
+| **Stand abfragen**<br>„Wer hat wirklich gelöscht?“ | Eine Tabelle mit Frist und nächstem Schritt je Firma. „Anfrage erhalten“ zählt nicht als gelöscht. |
+| **SCHUFA und CRIF**<br>„Was steht über mich drin?“ | Eine kostenlose Datenkopie statt eines Löschbriefs, denn löschen geht dort meist nicht. |
+| **Keine Antwort**<br>„Die melden sich nicht.“ | Eine Erinnerung nach Fristende, danach eine fertige Beschwerde für die zuständige Behörde. |
 
 ## Einrichten
 
-1. Den Ordner `databroker-killer/` als ZIP packen. Der Ordner selbst muss oben im ZIP liegen.
-2. In Claude unter „Customize“ > „Skills“ hochladen und einschalten.
-3. Gmail als Connector verbinden.
-4. Einmal den Gmail-Filter anlegen, Anleitung in `references/gmail-labels.md`.
-5. Schreiben: „Lass meine Daten bei den großen Adresshändlern löschen.“
+Du brauchst Claude mit eingeschalteten Skills und den Gmail-Connector.
 
-Persönliche Daten gehören nicht in dieses Repo. Anschrift und Status bleiben im Postfach.
+1. **Packen.** Den Ordner [`databroker-killer/`](databroker-killer) als ZIP packen. Der Ordner selbst muss oben im ZIP liegen.
+2. **Hochladen.** In Claude unter „Customize“ > „Skills“ hochladen und einschalten.
+3. **Gmail verbinden.** Als Connector in Claude. Ohne Gmail bekommst du die Briefe als Text.
+4. **Filter anlegen.** Einmal je Postfach, [Anleitung](databroker-killer/references/gmail-labels.md#filter-einrichten-einmal-je-gmail-konto-am-computer).
+5. **Loslegen** mit dem Satz von oben.
 
-## Verglichen mit anderen Projekten (Stand 31.12.2026)
+Es gibt kein Programm, keinen Server und kein gespeichertes Passwort. Der Skill besteht nur aus Text.
 
-Gelesen wurden Quelltext und Anleitungen. Nichts davon wurde installiert oder ausgeführt.
+## So läuft es ab
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme/postfach.svg#still">
+  <img src="docs/assets/readme/postfach.svg" width="100%" alt="Jede Antwort wird sortiert. Mails bekommen in Gmail die Labels Wartet, Du bist dran oder Erledigt.">
+</picture>
+
+Jeder Antrag trägt eine Kennung wie `DABRO-DE-7K2MPA`. Darüber finden Antworten zurück, auch wenn die Firma aus einem
+anderen System schreibt. In Gmail siehst du den Stand am Label:
+
+| Label | Bedeutung |
+|---|---|
+| `Databroker/Wartet` | Gesendet, die Firma ist dran. |
+| `Databroker/Du bist dran` | Du musst etwas entscheiden oder tun. |
+| `Databroker/Beschwerde` | Beschwerde vorbereitet oder eingereicht. |
+| `Databroker/Erledigt` | Ausdrücklich bestätigt oder keine Daten vorhanden. |
+
+Das Label `Databroker` setzt der Filter sofort. Den Status setzt Claude, wenn der Skill läuft.
+
+## Editionen
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme/editionen.svg#still">
+  <img src="docs/assets/readme/editionen.svg" width="100%" alt="Ein Ablauf, drei Editionen. Germany, Europe und US.">
+</picture>
+
+| Edition | Stand | Enthält |
+|---|---|---|
+| **Germany** | vollständig, noch nicht mit echten Firmen erprobt | [Firmen](databroker-killer/editionen/de/firmen.md), [Briefe](databroker-killer/editionen/de/briefe.md), [Recht](databroker-killer/editionen/de/recht.md), [Behörden](databroker-killer/editionen/de/behoerden.md) |
+| **Europe** | Grundstock | [Kontaktdatenbanken](databroker-killer/editionen/eu/kontaktdatenbanken.md) wie Apollo oder Lusha, englische Briefe |
+| **US** | geplant | [Anleitung für neue Editionen](databroker-killer/references/neue-edition.md) |
+
+Alle Editionen stecken in einem Skill. So gibt es jede Regel nur einmal, und Claude liest nur, was es gerade braucht.
+
+## Aufbau des Repos
+
+| Pfad | Inhalt |
+|---|---|
+| [`databroker-killer/`](databroker-killer) | Der Skill. Nur dieser Ordner kommt ins ZIP. |
+| [`databroker-killer/SKILL.md`](databroker-killer/SKILL.md) | Ablauf und Grundregeln, für alle Länder gleich |
+| [`databroker-killer/references/`](databroker-killer/references) | Labels, Antworten einordnen, neue Edition |
+| [`databroker-killer/evals/`](databroker-killer/evals) | Testfälle mit erfundenem Postfach |
+| [`docs/reviews.md`](docs/reviews.md) | Was geprüft wurde, was sich änderte, was offen ist |
+| [`scripts/pruefen.py`](scripts/pruefen.py) | Prüft Verweise, Tabellen, Empfänger und Filter |
+| [`scripts/grafiken.py`](scripts/grafiken.py) | Erzeugt die Grafiken dieser Seite |
+| [`AGENTS.md`](AGENTS.md) | Regeln für Claude, Codex und alle anderen, die hier mitarbeiten |
+
+Anschrift, Namen und Antragsstand gehören nicht in dieses Repo. Sie bleiben im Postfach.
+
+## Verglichen mit anderen Projekten
+
+Stand 31.12.2026. Gelesen wurden Quelltext und Anleitungen, installiert oder ausgeführt wurde nichts.
+
+<details>
+<summary><strong>Fünf Projekte, was übernommen wurde und was bewusst anders ist</strong></summary>
 
 | Projekt | Arbeitsweise | Übernommen | Bewusst anders |
 |---|---|---|---|
 | [Drop It für Home Assistant](https://github.com/nadeo360/friedafetch-dropit) (MIT) | Integration mit eigenem Mailzugang, 802 Firmen im Standardlauf, mahnt selbst | Kennung im Betreff, Eingangsbestätigung zählt nicht als Antwort, Tageslimit | Kleine Wellen, Mahnung nur als Entwurf |
 | [Unbroker](https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/security/unbroker) | Agenten-Skill, bedient vor allem US-Formulare im Browser | Erst Zustimmung, fester Empfänger, erledigt nur mit Beleg, eine Sammelliste für Handarbeit, Sperre statt nur Löschung | Kein Browser, kein US-Schwerpunkt |
 | [Delistd](https://github.com/drumandbytes/delistd) (MIT) | Eigenes Programm mit IMAP und großer geprüfter Firmenliste, Schwerpunkt EU | Prüfdatum und Quelle je Adresse, Echtheit von Antworten, Auskunfteien getrennt | Kein Programm, kein Mailpasswort |
-| [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) (MIT) | Programm, verschickt und verfolgt Anträge massenhaft | Geprüfter deutscher Brief als Grundlage, Antworten auf Ausflüchte | Keine Massensendung |
+| [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) (MIT) | Programm, verschickt und verfolgt Anträge massenhaft | Geprüfter deutscher Brief als Grundlage, Antworten auf Ausflüchte, Prüfdaten der Firmen | Keine Massensendung |
 | [data-broker-opt-out-skill](https://github.com/ghostayame/data-broker-opt-out-skill) (MIT) | Claude-Skill mit Chrome und Mail, USA | Eine Freigabe für Text und vollständige Empfängerliste, vorher Gesendet prüfen | DSGVO statt US-Recht |
 
-Consumer Reports hat 2024 bezahlte Löschdienste vier Monate lang getestet: Zusammen entfernten sie 35 % der Einträge,
-Handarbeit 70 % innerhalb einer Woche
+</details>
+
+**Lohnt sich Handarbeit?** Consumer Reports hat 2024 bezahlte Löschdienste vier Monate lang getestet. Zusammen entfernten
+sie 35 % der Einträge, Handarbeit 70 % innerhalb einer Woche
 ([Bericht](https://advocacy.consumerreports.org/press_release/consumer-reports-evaluation-of-people-search-site-removal-services-finds-that-they-are-largely-ineffective/)).
 Getestet wurden US-Personensuchmaschinen, auf deutsche Adresshändler lässt sich das nicht direkt übertragen.
 
-## Quellen und Lizenzen
+## Wenn etwas hakt
 
-- Firmen und Behörden: [datenanfragen/data](https://github.com/datenanfragen/data) (CC0).
-- Gegenprüfung der Adressen und Hinweise: [Delistd](https://github.com/drumandbytes/delistd) (MIT).
-- Der deutsche Löschbrief ist eine eigene, gekürzte Fassung mit Ideen und einzelnen Formulierungen aus
-  [german-letter-review.md](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/german-letter-review.md) (MIT).
+<details>
+<summary><strong>Eine Antwort taucht nicht auf</strong></summary>
 
-Vor einer Veröffentlichung dieses Repos die MIT-Hinweise der drei Projekte vollständig beilegen.
+Such in Gmail selbst nach `in:spam DABRO`. Den Spamordner sieht der Connector nicht. Antworten ohne Kennung findet Claude
+über die Domain der Firma, sobald du nach dem Stand fragst.
+
+</details>
+
+<details>
+<summary><strong>Eine Firma verlangt deinen Ausweis</strong></summary>
+
+Schick ihn nicht gleich. Claude schreibt eine Antwort, die nach dem konkreten Grund fragt. Bei begründeten Zweifeln darf die
+Firma mehr Angaben verlangen, dann entscheidest du.
+
+</details>
+
+<details>
+<summary><strong>Eine Mail droht mit Eile oder verlangt Geld</strong></summary>
+
+Nichts anklicken. Der Skill behandelt solche Mails als verdächtig, auch wenn deine Kennung darin steht.
+
+</details>
 
 ## Grenzen
 
-- Keine Rechtsberatung.
-- Die Webseiten der Firmen wurden beim Erstellen nicht geöffnet. Der Skill prüft jede Adresse vor dem Versand.
-- Firmen mit reinem Formularweg macht die Person selbst.
+- Das ist keine Rechtsberatung.
+- Die Webseiten der Firmen wurden beim Erstellen nicht geöffnet. Der Skill vergleicht jede Adresse vor dem Versand.
+- Firmen mit reinem Formularweg erledigst du selbst. Claude sammelt sie auf einer Liste.
+- Gesendet wurde mit diesem Skill noch nichts, Filter und Labels sind an keinem echten Postfach erprobt.
+
+## Quellen und Lizenzen
+
+Firmen und Behörden stammen aus [datenanfragen/data](https://github.com/datenanfragen/data) (CC0), gegengeprüft mit
+[Delistd](https://github.com/drumandbytes/delistd) und [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers).
+Der deutsche Löschbrief ist eine eigene, gekürzte Fassung mit Ideen und einzelnen Formulierungen aus
+[german-letter-review.md](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/german-letter-review.md). Die
+Lizenztexte stehen in [THIRD-PARTY.md](THIRD-PARTY.md). Eine eigene Lizenz hat das Repo noch nicht.
+
+<p align="center">
+  <a href="#editionen"><img src="https://img.shields.io/badge/Germany_Edition-cba6f7?style=flat-square" alt="Germany Edition"></a>
+  <a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview"><img src="https://img.shields.io/badge/Claude_Skill-89dceb?style=flat-square" alt="Claude Skill"></a>
+  <a href="https://catppuccin.com/"><img src="https://img.shields.io/badge/Catppuccin_Mocha-f5c2e7?style=flat-square" alt="Catppuccin Mocha"></a>
+</p>

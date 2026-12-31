@@ -66,8 +66,35 @@ gefunden.
 **Bewusst nicht gebaut:** Formulare automatisch ausfüllen (widerspricht „kein Versand ohne Ja“ und bricht oft) und eine
 eigene Statusdatei (der Stand steht im Postfach und bleibt so privat).
 
+## Abgleich mit der Anthropic-Doku und Tests mit kleineren Modellen (31.12.2026)
+
+Gelesen wurden die aktuellen Seiten [Best Practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices),
+[Übersicht](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview),
+[Skills in Claude Code](https://code.claude.com/docs/en/skills) und
+[Eigene Skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills).
+
+| Empfehlung | Änderung |
+|---|---|
+| Lange Abläufe brauchen eine Checkliste zum Mitführen | In Ablauf A ergänzt |
+| Ergebnis prüfen und bei Fehlern wiederholen | Neuer Schritt „Zurücklesen“ |
+| Werkzeuge mit vollem Namen nennen | `Gmail:create_draft` statt `create_draft` |
+| Dateien über 100 Zeilen mit Inhaltsangabe, alle direkt aus `SKILL.md` verlinkt | Ergänzt, `scripts/pruefen.py` prüft beides |
+
+Danach liefen alle vier Testfälle mit einem frischen Claude:
+
+| Testfall | Modell | Ergebnis |
+|---|---|---|
+| `heikle-antworten` | Haiku | Fachlich richtig |
+| `erste-welle` | Haiku | Fachlich richtig, fragte aber ohne Gmail unnötig nach dem Ja und siezte |
+| `stand-und-fristen` | Sonnet | Alle Kriterien erfüllt |
+| `auskunftei` | Sonnet | Alle Kriterien erfüllt |
+| `heikle-antworten` ohne Skill | Haiku | Erkannte die Lage, lieferte aber keine fertigen Briefe und keine Labels und riet zur Beschwerde ohne vorherige Erinnerung |
+
+`erste-welle` und `heikle-antworten` liefen in Runde 2 schon mit Opus. Die Unklarheiten, die die Tester meldeten, sind behoben:
+kein Rückfragen ohne Gmail, Anrede wie die Person, der Weg bei Acxiom, das Label bei abgelaufener Frist und Fristende am
+Wochenende. Nach diesen letzten Änderungen liefen die Fälle nicht noch einmal.
+
 ## Was offen bleibt
 
 - Labels und Filter sind an keinem echten Postfach getestet. Es ging auch noch kein Brief raus.
-- Nach den Runden 3 und 4 liefen die Testfälle nicht erneut. `auskunftei` und `stand-und-fristen` liefen noch nie unabhängig.
 - Gesetze und Urteile sind über Suchergebnisse geprüft, nicht im amtlichen Volltext.

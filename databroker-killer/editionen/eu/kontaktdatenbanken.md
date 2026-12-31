@@ -1,5 +1,8 @@
 # Internationale Kontaktdatenbanken
 
+Inhalt: Vorgehen und Firmenliste, Brief: Auskunft, Brief: Löschung und Sperre, Brief: Erinnerung, Kurze Antworten auf
+Ausflüchte
+
 Diese Firmen sammeln vor allem berufliche Kontakte: Name, E-Mail, Telefon, Arbeitgeber. Für Menschen in Deutschland
 sind sie der wichtigste Teil des US-Datenhandels. Klassische US-Personensuchmaschinen führen meist nur Menschen mit
 US-Anschrift. Dorthin nur schreiben, wenn die Person sich dort selbst gefunden hat.
