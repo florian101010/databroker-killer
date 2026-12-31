@@ -38,7 +38,8 @@ Meine E-Mail-Adresse dient nur der Antwort. Bitte verknüpfen Sie sie nicht mit 
 
 Bitte löschen oder ändern Sie keine Daten von Personen mit demselben Namen.
 
-Bitte antworten Sie mir innerhalb eines Monats nach Eingang (Art. 12 Abs. 3 DSGVO) per E-Mail. Falls Sie den Antrag
+Bitte antworten Sie mir innerhalb eines Monats nach Eingang (Art. 12 Abs. 3 DSGVO) per E-Mail oder per Post an meine
+oben genannte Anschrift. Falls Sie den Antrag
 ganz oder teilweise ablehnen, nennen Sie mir bitte die Gründe (Art. 12 Abs. 4 DSGVO). Falls Sie keine Daten über mich
 gespeichert haben, genügt eine kurze Bestätigung. [Nehmen Sie mich auch dann in die Sperrliste auf.]
 
@@ -50,8 +51,7 @@ Kennung: DABRO-DE-XXXXXX
 
 - Verlangt die Firmenliste die E-Mail zur Suche (Gewinnspiele), den Satz zur E-Mail-Adresse durch `E-Mail: […]`
   ersetzen.
-- Schickt die Firma Auskünfte laut Firmenliste nur per Post (Acxiom), „per E-Mail“ ersetzen: „per E-Mail oder per Post an
-  die genannte Anschrift“. Nicht im Schutzfall.
+- Die Antwort per Post bleibt im Brief, weil manche Firmen Auskünfte nur so verschicken. Im Schutzfall streichen.
 - Der letzte Satz in Klammern ist eine Entscheidung der Person: Er schützt vor späteren Lieferungen, die Firma behält
   dafür aber Name und Anschrift. Empfehlung bei Adresshändlern: drinlassen.
 - Bei Deutsche Post Adress vorher fragen, ob ein Nachsendeauftrag oder eine Umzugsmitteilung läuft, die weiterlaufen

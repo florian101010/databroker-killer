@@ -21,6 +21,7 @@ FAELLE = [
     ("Brief gibt es nicht", "SKILL.md", "Brief 7", "Brief 17"),
     ("Verweis ins Leere", "SKILL.md", "`references/antworten.md`", "`references/antwort.md`"),
     ("Spalte zu viel", DE + "recht.md", "| Berichtigung | 16 |", "| Berichtigung | 16 | |"),
+    ("Lizenz weicht ab", "LICENSE", "MIT License", "Andere Lizenz"),
 ]
 
 
@@ -30,6 +31,7 @@ def main():
         with tempfile.TemporaryDirectory() as ordner:
             skill = Path(ordner) / "databroker-killer"
             shutil.copytree(WURZEL / "databroker-killer", skill)
+            shutil.copy(WURZEL / "LICENSE", ordner)
             text = (skill / datei).read_text(encoding="utf-8")
             if alt not in text:
                 fehlschlag.append(f"{name}: Ausgangstext fehlt in {datei}")

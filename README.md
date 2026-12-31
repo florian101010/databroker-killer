@@ -167,7 +167,8 @@ Firmen und Behörden stammen aus [datenanfragen/data](https://github.com/datenan
 [Delistd](https://github.com/drumandbytes/delistd) und [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers).
 Der deutsche Löschbrief ist eine eigene, gekürzte Fassung mit Ideen und einzelnen Formulierungen aus
 [german-letter-review.md](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/german-letter-review.md). Die
-Lizenztexte stehen in [THIRD-PARTY.md](databroker-killer/THIRD-PARTY.md). Eine eigene Lizenz hat das Repo noch nicht.
+Lizenztexte stehen in [THIRD-PARTY.md](databroker-killer/THIRD-PARTY.md). Alles Eigene in diesem Repo steht unter
+der [MIT-Lizenz](LICENSE).
 
 <p align="center">
   <a href="#editionen"><img src="https://img.shields.io/badge/Germany_Edition-cba6f7?style=flat-square" alt="Germany Edition"></a>

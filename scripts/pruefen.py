@@ -91,6 +91,10 @@ def pruefen(wurzel: Path) -> list[str]:
                 if len(zellen) != spalten:
                     fehler.append(f"{name}:{nr}: Tabelle hat {len(zellen)} statt {spalten} Spalten")
 
+    lizenzen = [p.read_text(encoding="utf-8") if p.exists() else "" for p in (wurzel / "LICENSE", skill / "LICENSE")]
+    if not lizenzen[0] or lizenzen[0] != lizenzen[1]:
+        fehler.append("LICENSE: fehlt oder weicht im Skill-Ordner ab")
+
     fehler += pruefe_empfaenger(texte, skill)
 
     nummern = re.findall(r"^## (\d+) ", texte[skill / "editionen/de/briefe.md"], re.M)

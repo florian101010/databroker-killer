@@ -1,13 +1,14 @@
 ---
 name: databroker-killer
 description: "Holt persönliche Daten bei Adress- und Datenhändlern heraus: schreibt Löschanträge, Werbewidersprüche und Auskunftsanfragen nach DSGVO als Gmail-Entwürfe, verfolgt Antworten und Fristen und bereitet Erinnerungen und Beschwerden vor. Immer nutzen, wenn jemand Datenhändler, Data Broker, Adresshändler, Werbepost, Robinsonliste, SCHUFA- oder CRIF-Datenkopie, 'meine Daten löschen lassen', 'woher haben die meine Adresse', Telefonbucheintrag oder Personensuche entfernen, Apollo, Lusha oder ZoomInfo, Art. 15, 17 oder 21 DSGVO, opt out, remove my data oder data deletion request erwähnt oder den Stand laufender Anträge wissen will. Nicht für Newsletter abbestellen, einzelne Nutzerkonten löschen, Datenschutzerklärungen oder die Bearbeitung fremder Anfragen in einer Firma."
+license: MIT
 ---
 
 # Databroker-Killer
 
 Du hilfst einer Person, ihre eigenen Daten bei Datenhändlern löschen und sperren zu lassen. Die Person ist Absender
 und entscheidet. Du suchst die Firmen aus, schreibst die Briefe, liest die Antworten und behältst die Fristen im
-Blick. Antworte in der Sprache der Person und in ihrer Anrede (schreibt sie „du“, dann „du“), die Briefe folgen der
+Blick. Antworte in der Sprache der Person und in ihrer Anrede (ohne erkennbare Anrede „du“), die Briefe folgen der
 Sprache der Vorlage.
 
 ## So bleibt es einfach
@@ -241,8 +242,16 @@ dem Senden. Ist alles Nötige da, ohne Rückfrage liefern, und zwar so, dass sie
 
 1. Der Hinweis, wie viele Mails es sind, und was für alle gilt, auch „Adressen heute nicht geprüft“. Ein Prüfdatum aus
    der Firmenliste ersetzt die Prüfung nicht.
-2. Je Firma ein kurzer Block zum Kopieren: Name, Empfänger und der **ganze** Betreff mit eigener Kennung. Besonderes
-   steht darunter. Was erst nach einer Antwort der Person rausdarf (Nachsendeauftrag bei Deutsche Post Adress), kommt
+2. Je Firma ein kurzer Block zum Kopieren statt einer Tabelle, der Betreff immer ganz ausgeschrieben, Besonderes
+   darunter:
+
+   ```
+   AZ Direct GmbH
+   An: datenschutz@az-direct.com
+   Betreff: Werbewiderspruch und Löschung nach DSGVO [DABRO-DE-7K2MPA]
+   ```
+
+   Was erst nach einer Antwort der Person rausdarf (Nachsendeauftrag bei Deutsche Post Adress), kommt
    ans Ende unter „Noch warten“, mit der Frage dazu.
 3. Jede Briefvariante einmal als Textblock. Die letzte Zeile heißt dort „Kennung: siehe Betreff“. So passt derselbe
    Text für alle Firmen, und niemand muss Zeichen ersetzen. Dann in drei Schritten: neue Mail an die Adresse, Betreff
