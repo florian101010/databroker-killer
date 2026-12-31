@@ -54,6 +54,34 @@ def pruefe_empfaenger(texte, skill):
     return fehler
 
 
+def anker(ueberschrift):
+    """Sprungziel, wie GitHub es aus einer Überschrift bildet."""
+    return re.sub(r"[^\w\- ]", "", ueberschrift.strip().lower()).replace(" ", "-")
+
+
+def pruefe_readmes(wurzel):
+    """Beide Sprachfassungen haben denselben Aufbau, dieselben Ziele und keine toten Verweise."""
+    fehler, aufbau = [], []
+    for name in ("README.md", "README.en.md"):
+        if not (wurzel / name).exists():
+            return [f"{name} fehlt"]
+        text = (wurzel / name).read_text(encoding="utf-8")
+        ziele = re.findall(r'(?:href|src|srcset)="([^"]+)"', text) + re.findall(r"\]\(([^)\s]+)\)", text)
+        titel = {anker(t) for t in re.findall(r"^#+ (.+)$", text, re.M)}
+        for ziel in ziele:
+            datei, _, sprung = ziel.partition("#")
+            if ziel.startswith("#") and sprung not in titel:
+                fehler.append(f"{name}: Sprungziel fehlt: {ziel}")
+            elif datei and "://" not in ziel and not (wurzel / datei).exists():
+                fehler.append(f"{name}: Verweis ins Leere: {ziel}")
+        extern = {z for z in ziele if "://" in z and "shields.io" not in z}
+        tabellenzeilen = len(re.findall(r"^\|", text, re.M))
+        aufbau.append((len(re.findall(r"^## ", text, re.M)), tabellenzeilen, extern))
+    if aufbau[0] != aufbau[1]:
+        fehler.append("README.md und README.en.md: Abschnitte, Tabellenzeilen oder externe Verweise weichen ab")
+    return fehler
+
+
 def pruefe_filter(datei):
     eintraege = [e for e in ET.parse(datei).getroot() if e.tag.endswith("entry")]
     if len(eintraege) != 1:
@@ -115,6 +143,7 @@ def pruefen(wurzel: Path) -> list[str]:
         for nummer in sorted(set(re.findall(r"\bBrief (\d+)", text)) - set(nummern)):
             fehler.append(f"{pfad.relative_to(skill)}: Brief {nummer} gibt es nicht")
 
+    fehler += pruefe_readmes(wurzel)
     fehler += pruefe_filter(skill / "assets/gmail-filter.xml")
 
     for fall in sorted((skill / "evals").iterdir()):

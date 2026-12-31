@@ -15,3 +15,4 @@ Erste Fassung.
 - Klare Grenze im Postfach: nur suchen, lesen, eigene Entwürfe, eigene Labels und Versand nach Freigabe
 - Vergleich jedes Briefs mit der Freigabe unmittelbar vor dem Versand
 - Kurzbrief für alle, die nur die Werbung stoppen wollen
+- README und Grafiken auch auf Englisch, mit Flaggen-Knöpfen zum Wechseln

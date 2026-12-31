@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Erzeugt die animierten Grafiken der README nach docs/assets/readme/. Nur Standardbibliothek.
+"""Erzeugt die animierten Grafiken beider READMEs nach docs/assets/readme/ (Englisch unter en/). Nur Standardbibliothek.
 
 Der Grundzustand jeder Grafik ist ihr bestes Standbild. Ohne Bewegung (Systemeinstellung oder `datei.svg#still`) werden
 nur die Animationen abgeschaltet. Deshalb gehört nichts Wichtiges allein in eine Animation.
@@ -13,6 +13,37 @@ MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace"
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,'Liberation Sans',Helvetica,Arial,sans-serif"
 ROSA, AQUA, FLIEDER, GRUEN, GELB, ROT, HELL, MATT = (
     "#f5c2e7", "#8efff6", "#cba6f7", "#a6e3a1", "#f9e2af", "#f38ba8", "#f4f0ff", "#a9a6c9")
+
+# Englische Fassung der Texte. Der Kopf enthält nur den Namen und gilt für beide Sprachen.
+ENGLISCH = {
+    "An": "To", "Adresshändler": "Data broker", "Betreff": "Subject", "Löschung nach DSGVO": "Erasure under GDPR",
+    "Entwurf": "Draft", "Gesendet": "Sent", "Freigeben": "Approve",
+    "Kein Versand ohne dein Ja": "Nothing is sent without your yes",
+    "Claude schreibt den Löschantrag als Entwurf mit eigener Kennung. Erst nach dem Klick auf Freigeben wird er gesendet.":
+        "Claude drafts the erasure request with its own reference. It is only sent after you click Approve.",
+    "Kein Versand": "Nothing is sent", "ohne dein Ja.": "without your yes.",
+    "Claude schreibt den Antrag.": "Claude drafts the request.", "Du liest ihn und gibst frei.": "You read and approve it.",
+    "Wir prüfen Ihr Anliegen.": "We are looking into it.", "Senden Sie Ihren Ausweis.": "Please send your ID.",
+    "Gelöscht und gesperrt.": "Erased and blocked.", "Frist und Erinnerung vorbei.": "Deadline and reminder over.",
+    "Wartet": "Waiting", "Du bist dran": "Your turn", "Erledigt": "Done", "Beschwerde": "Complaint",
+    "Jede Antwort wird sortiert": "Every reply gets sorted",
+    "Vier Antworten im Postfach erhalten nacheinander die Label Wartet, Du bist dran, Erledigt und Beschwerde.":
+        "One after another, four replies in the inbox get the labels Waiting, Your turn, Done and Complaint.",
+    "Jede Antwort": "Every reply", "wird sortiert.": "gets sorted.",
+    "„Wir prüfen“ ist noch": "“Looking into it”", "keine Löschung.": "is not an erasure.",
+    "vollständig": "complete", "Grundstock": "basics", "geplant": "planned",
+    "Ein Ablauf, drei Editionen": "One workflow, three editions",
+    "Die Germany Edition ist vollständig, Europe ist ein Grundstock und US ist geplant.":
+        "The Germany edition is complete, Europe covers the basics and US is planned.",
+    "Ein Ablauf,": "One workflow,", "drei Editionen.": "three editions.",
+    "Recht, Briefe und Firmen": "Law, letters and firms", "liegen je Land getrennt.": "are kept per country.",
+}
+englisch = False
+
+
+def w(text: str) -> str:
+    return ENGLISCH[text] if englisch else text
+
 
 # Eigene Buchstaben: Umriss auf einem Raster von 10 x 14, zweiter Umriss ist die Innenfläche.
 BUCHSTABEN = {
@@ -90,9 +121,10 @@ def datei(name, b, h, breite, titel, beschreibung, stil, defs, inhalt):
 {inhalt}
 </svg>
 '''
-    ZIEL.mkdir(parents=True, exist_ok=True)
-    (ZIEL / name).write_text(text, encoding="utf-8")
-    print(f"{name}: {len(text) // 1024} KB")
+    ziel = ZIEL / "en" if englisch else ZIEL
+    ziel.mkdir(parents=True, exist_ok=True)
+    (ziel / name).write_text(text, encoding="utf-8")
+    print(f"{ziel.name}/{name}: {len(text) // 1024} KB")
 
 
 def verlauf(id_, farben, richtung='x1="0" y1="0" x2="0" y2="1"'):
@@ -189,6 +221,7 @@ def kopf():
 def feld(name, titel, beschreibung, zeilen, text, fenster, stil, samen):
     """Zwischengrafik: links Aussage über der Stadt, rechts ein Fenster."""
     rnd = random.Random(samen)
+    titel, beschreibung, zeilen, text = w(titel), w(beschreibung), [w(z) for z in zeilen], [w(z) for z in text]
     defs = (HIMMEL + verlauf("zeile", [(0, "#ffd9a0"), (.55, ROSA), (1, "#b4befe")], 'x1="0" y1="0" x2="1" y2="0"')
             + '<clipPath id="rand"><rect x="1" y="1" width="798" height="258" rx="18"/></clipPath>')
     inhalt = f'''<g clip-path="url(#rand)"><path fill="url(#himmel)" d="M0 0H800V260H0Z"/>{sterne(rnd, 45, 800, 130)}{funkeln(286, 38, 7, AQUA, "st")}
@@ -202,12 +235,12 @@ def feld(name, titel, beschreibung, zeilen, text, fenster, stil, samen):
 
 
 def freigabe():
-    fenster = f'''<g font-family="{SANS}" font-size="18"><text x="342" y="54" fill="{MATT}">An</text><text x="420" y="54" fill="{HELL}">Adresshändler</text>
-<text x="342" y="84" fill="{MATT}">Betreff</text><text x="420" y="84" fill="{HELL}">Löschung nach DSGVO</text></g><text x="420" y="110" font-family="{MONO}" font-size="17" fill="{AQUA}">DABRO-DE-7K2MPA</text>
+    fenster = f'''<g font-family="{SANS}" font-size="18"><text x="342" y="54" fill="{MATT}">{w("An")}</text><text x="420" y="54" fill="{HELL}">{w("Adresshändler")}</text>
+<text x="342" y="84" fill="{MATT}">{w("Betreff")}</text><text x="420" y="84" fill="{HELL}">{w("Löschung nach DSGVO")}</text></g><text x="420" y="110" font-family="{MONO}" font-size="17" fill="{AQUA}">DABRO-DE-7K2MPA</text>
 <path stroke="#38315f" d="M319 126H777"/><g stroke="#5a5190" stroke-width="7" stroke-linecap="round"><path class="l l1" pathLength="100" d="M346 146H740"/><path class="l l2" pathLength="100" d="M346 163H700"/><path class="l l3" pathLength="100" d="M346 180H560"/></g>
-<g font-family="{SANS}" font-weight="600" font-size="17"><g><path fill="{GELB}" d="M342 212l6-7 6 7-6 7z"/><text x="364" y="218" fill="{GELB}">Entwurf</text></g>
-<g class="gesendet" opacity="0"><rect x="338" y="198" width="180" height="30" fill="#141226"/><path fill="none" stroke="{GRUEN}" stroke-width="3" d="M341 212l6 6 11-12"/><text x="366" y="218" fill="{GRUEN}">Gesendet</text></g>
-<g class="taste"><rect x="620" y="194" width="138" height="34" rx="9" fill="{FLIEDER}"/><text x="689" y="217" text-anchor="middle" fill="#1b1430">Freigeben</text></g></g>
+<g font-family="{SANS}" font-weight="600" font-size="17"><g><path fill="{GELB}" d="M342 212l6-7 6 7-6 7z"/><text x="364" y="218" fill="{GELB}">{w("Entwurf")}</text></g>
+<g class="gesendet" opacity="0"><rect x="338" y="198" width="180" height="30" fill="#141226"/><path fill="none" stroke="{GRUEN}" stroke-width="3" d="M341 212l6 6 11-12"/><text x="366" y="218" fill="{GRUEN}">{w("Gesendet")}</text></g>
+<g class="taste"><rect x="620" y="194" width="138" height="34" rx="9" fill="{FLIEDER}"/><text x="689" y="217" text-anchor="middle" fill="#1b1430">{w("Freigeben")}</text></g></g>
 <path class="zeiger" transform="translate(728 212)" fill="#fff" stroke="#141226" stroke-width="1.500" d="M0 0V21L5.500 16L9.500 24.500L13 23L9 14.500H16Z"/>'''
     stil = '''.l{stroke-dasharray:100;animation:l1 9s ease-out infinite}.l2{animation-name:l2}.l3{animation-name:l3}
 @keyframes l1{0%,3%{stroke-dashoffset:101}13%,100%{stroke-dashoffset:0}}@keyframes l2{0%,13%{stroke-dashoffset:101}22%,100%{stroke-dashoffset:0}}@keyframes l3{0%,22%{stroke-dashoffset:101}29%,100%{stroke-dashoffset:0}}
@@ -223,6 +256,7 @@ def postfach():
               ("Gelöscht und gesperrt.", "Erledigt", GRUEN), ("Frist und Erinnerung vorbei.", "Beschwerde", FLIEDER)]
     fenster, stil = "", ""
     for i, (betreff, label, farbe) in enumerate(zeilen):
+        betreff, label = w(betreff), w(label)
         y, b, p = 24 + i * 53, 24 + len(label) * 9.3, 8 + i * 13
         fenster += (f'<g><path fill="none" stroke="{farbe}" stroke-width="1.800" d="M340 {y + 18}h22v16h-22zl11 9l11-9"/><text x="378" y="{y + 32}" font-family="{SANS}" font-size="18" fill="{HELL}">{betreff}</text>'
                     f'<g class="e{i}"><rect x="{762 - b:.0f}" y="{y + 11}" width="{b:.0f}" height="30" rx="15" fill="{farbe}" opacity=".18"/><text x="{762 - b / 2:.0f}" y="{y + 32}" text-anchor="middle" font-family="{SANS}" font-weight="600" font-size="16" fill="{farbe}">{label}</text></g></g>')
@@ -251,12 +285,29 @@ def editionen():
                         fenster += f'<path class="h h{k}" fill="{rnd.choice((farbe, "#ffd9a0", farbe))}" d="M{fx} {fy}h6v7h-6z"/>'
                     else:
                         fenster += f'<path fill="#3a2f63" d="M{fx} {fy}h6v7h-6z"/>'
-        fenster += f'<text x="{x + 54}" y="200" text-anchor="middle" font-family="{SANS}" font-weight="700" font-size="20" fill="{HELL}">{name}</text><text x="{x + 54}" y="223" text-anchor="middle" font-family="{SANS}" font-size="16" fill="{farbe}">{stand}</text>'
+        fenster += f'<text x="{x + 54}" y="200" text-anchor="middle" font-family="{SANS}" font-weight="700" font-size="20" fill="{HELL}">{name}</text><text x="{x + 54}" y="223" text-anchor="middle" font-family="{SANS}" font-size="16" fill="{farbe}">{w(stand)}</text>'
     fenster += '<path stroke="#6b5ca8" stroke-width="1.500" d="M334 172.500H764"/>'
     for k in range(9):
         stil += f".h{k}{{animation:h{k} 10s infinite}}@keyframes h{k}{{0%,{4 + k * 4}%{{opacity:.08}}{7 + k * 4}%,95%{{opacity:1}}100%{{opacity:.08}}}}"
     feld("editionen.svg", "Ein Ablauf, drei Editionen", "Die Germany Edition ist vollständig, Europe ist ein Grundstock und US ist geplant.",
          ("Ein Ablauf,", "drei Editionen."), ("Recht, Briefe und Firmen", "liegen je Land getrennt."), fenster, stil, 12)
+
+
+def sprachknopf(kuerzel, name, aktiv):
+    """Knopf mit Flagge für den Wechsel zwischen den READMEs."""
+    if kuerzel == "de":
+        flagge = '<path fill="#1a1a1a" d="M14 11h33v8H14z"/><path fill="#dd2c2c" d="M14 18.300h33v8H14z"/><path fill="#ffce3a" d="M14 25.600h33v7.400H14z"/>'
+    else:
+        flagge = ('<path fill="#24408e" d="M14 11h33v22H14z"/><path stroke="#fff" stroke-width="4.600" d="M14 11l33 22M47 11L14 33"/>'
+                  '<path stroke="#d5203a" stroke-width="1.800" d="M14 11l33 22M47 11L14 33"/><path stroke="#fff" stroke-width="7.400" d="M30.500 11v22M14 22h33"/>'
+                  '<path stroke="#d5203a" stroke-width="4.200" d="M30.500 11v22M14 22h33"/>')
+    rand, fuellung, schrift = (AQUA, "#2b2456", HELL) if aktiv else ("#6b5ca8", "#141226", MATT)
+    text = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 44" width="148" height="44" role="img" aria-label="{name}">
+<defs><clipPath id="f"><rect x="14" y="11" width="33" height="22" rx="4"/></clipPath></defs>
+<rect x="1" y="1" width="146" height="42" rx="12" fill="{fuellung}" stroke="{rand}" stroke-width="{2 if aktiv else 1.5}"/><g clip-path="url(#f)">{flagge}</g>
+<text x="60" y="28" font-family="{SANS}" font-weight="600" font-size="17" fill="{schrift}">{name}</text></svg>
+'''
+    (ZIEL / f"sprache-{kuerzel}{'-aktiv' if aktiv else ''}.svg").write_text(text, encoding="utf-8")
 
 
 def vorschau():
@@ -275,7 +326,11 @@ def vorschau():
 
 if __name__ == "__main__":
     kopf()
-    freigabe()
-    postfach()
-    editionen()
+    for englisch in (False, True):
+        freigabe()
+        postfach()
+        editionen()
+    for kuerzel, name in (("de", "Deutsch"), ("en", "English")):
+        sprachknopf(kuerzel, name, True)
+        sprachknopf(kuerzel, name, False)
     vorschau()

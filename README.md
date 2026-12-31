@@ -6,6 +6,11 @@
 <h1 align="center">Databroker-Killer</h1>
 
 <p align="center">
+  <img src="docs/assets/readme/sprache-de-aktiv.svg" height="36" alt="Deutsch, diese Seite">
+  <a href="README.en.md"><img src="docs/assets/readme/sprache-en.svg" height="36" alt="Read in English"></a>
+</p>
+
+<p align="center">
   <strong>Hol deine Daten bei Adress- und Datenhändlern heraus.</strong><br>
   Ein Skill für Claude. Er schreibt die Löschanträge in dein Gmail, liest die Antworten,<br>
   zählt die Fristen mit und lässt Ausflüchte nicht durchgehen.
@@ -120,7 +125,7 @@ Alle Editionen stecken in einem Skill. So gibt es jede Regel nur einmal, und Cla
 | [`databroker-killer/evals/`](databroker-killer/evals) | Testfälle mit erfundenem Postfach |
 | [`docs/reviews.md`](docs/reviews.md) | Was geprüft wurde, was sich änderte, was offen ist |
 | [`scripts/pruefen.py`](scripts/pruefen.py) | Prüft Verweise, Tabellen, Empfänger und Filter. [`test_pruefen.py`](scripts/test_pruefen.py) prüft den Prüfer mit eingebauten Fehlern. Beides läuft bei jedem Pull Request |
-| [`scripts/grafiken.py`](scripts/grafiken.py) | Erzeugt die Grafiken dieser Seite |
+| [`scripts/grafiken.py`](scripts/grafiken.py) | Erzeugt die Grafiken dieser Seite, auf Deutsch und Englisch |
 | [`AGENTS.md`](AGENTS.md) | Regeln für Claude, Codex und alle anderen, die hier mitarbeiten |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Mitmachen, zum Beispiel eine veraltete Adresse melden |
 | [`SECURITY.md`](SECURITY.md) | Datenschutz und Sicherheit: Hinweise vertraulich geben |

@@ -25,6 +25,9 @@ FAELLE = [
     ("falsche Lizenz im Kopf", "SKILL.md", "license: MIT", "license: GPL-3.0"),
     ("Spalte falsch benannt", DE + "firmen.md", "| Firma | Empfänger |", "| Firma | Empfaenger |"),
     ("Beispielempfänger verfälscht", "SKILL.md", "An: datenschutz@az-direct.com", "An: datenschutz@az-direkt.com"),
+    ("englische README ohne Abschnitt", "../README.en.md", "## Limits\n", ""),
+    ("README mit totem Sprungziel", "../README.md", 'href="#einrichten"', 'href="#einrichtung"'),
+    ("README verweist ins Leere", "../README.en.md", "](CONTRIBUTING.md)", "](CONTRIBUTE.md)"),
     ("Lizenz weicht ab", "LICENSE", "MIT License", "Andere Lizenz"),
 ]
 
@@ -35,11 +38,17 @@ def main():
         with tempfile.TemporaryDirectory() as ordner:
             skill = Path(ordner) / "databroker-killer"
             shutil.copytree(WURZEL / "databroker-killer", skill)
-            shutil.copy(WURZEL / "LICENSE", ordner)
+            for zusatz in WURZEL.iterdir():
+                if zusatz.is_file():
+                    shutil.copy(zusatz, ordner)
+            for zusatz in ("docs", "scripts"):
+                shutil.copytree(WURZEL / zusatz, Path(ordner) / zusatz)
             text = (skill / datei).read_text(encoding="utf-8")
             if alt not in text:
                 fehlschlag.append(f"{name}: Ausgangstext fehlt in {datei}")
                 continue
+            if pruefen(Path(ordner)):
+                fehlschlag.append(f"{name}: Kopie schon vor dem Einbau fehlerhaft")
             (skill / datei).write_text(text.replace(alt, neu, 1), encoding="utf-8")
             if not pruefen(Path(ordner)):
                 fehlschlag.append(f"{name}: nicht erkannt")

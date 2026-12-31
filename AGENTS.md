@@ -27,6 +27,7 @@ Regeln für alle, die an diesem Repo arbeiten (`CLAUDE.md` ist ein Symlink auf d
    aus der gleichnamigen SVG in Chromium mit reduzierter Bewegung als Screenshot in 1280 x 640 erzeugen.
 6. Ändert sich das Verhalten, den passenden Testfall in `databroker-killer/evals/` mit einem frischen Claude laufen lassen
    und das Ergebnis in `docs/reviews.md` festhalten.
-7. README und `CHANGELOG.md` im selben Zug nachziehen.
+7. `README.md`, `README.en.md` und `CHANGELOG.md` im selben Zug nachziehen. Beide READMEs sagen dasselbe, Texte in
+   Grafiken stehen auf Englisch in `ENGLISCH` in `scripts/grafiken.py`.
 8. Neue Fassung: Im Changelog „Unveröffentlicht“ in Nummer und Datum umbenennen, mergen lassen, dann setzt Florian den Tag
    `vX.Y.Z`. Der Workflow `release.yml` baut daraus das ZIP ohne Testfälle.
