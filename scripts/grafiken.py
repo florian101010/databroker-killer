@@ -218,15 +218,27 @@ def kopf():
           "".join(stil), defs, inhalt)
 
 
+def farbzeile(text, farben):
+    """Farbverlauf als eine feste Farbe je Buchstabe. Text mit `fill="url(#…)"` zeichnet Safari auf dem iPhone unscharf."""
+    def ton(p):
+        for (a, fa), (b, fb) in zip(farben, farben[1:]):
+            if p <= b:
+                q = (p - a) / (b - a)
+                return "#" + "".join(f"{round(int(fa[i:i + 2], 16) * (1 - q) + int(fb[i:i + 2], 16) * q):02x}" for i in (1, 3, 5))
+        return farben[-1][1]
+    return "".join(z if z == " " else f'<tspan fill="{ton((i + .5) / len(text))}">{z}</tspan>' for i, z in enumerate(text))
+
+
 def feld(name, titel, beschreibung, zeilen, text, fenster, stil, samen):
     """Zwischengrafik: links Aussage über der Stadt, rechts ein Fenster."""
     rnd = random.Random(samen)
     titel, beschreibung, zeilen, text = w(titel), w(beschreibung), [w(z) for z in zeilen], [w(z) for z in text]
-    defs = (HIMMEL + verlauf("zeile", [(0, "#ffd9a0"), (.55, ROSA), (1, "#b4befe")], 'x1="0" y1="0" x2="1" y2="0"')
+    bunt = farbzeile(zeilen[1], [(0, "#ffd9a0"), (.55, ROSA), (1, "#b4befe")])
+    defs = (HIMMEL
             + '<clipPath id="rand"><rect x="1" y="1" width="798" height="258" rx="18"/></clipPath>')
     inhalt = f'''<g clip-path="url(#rand)"><path fill="url(#himmel)" d="M0 0H800V260H0Z"/>{sterne(rnd, 45, 800, 130)}{funkeln(286, 38, 7, AQUA, "st")}
 <g opacity=".5">{skyline(rnd, 0, 800, 262, 26, 58, "#8a55a8", ("#ffc0b0",), .1)}</g>{skyline(rnd, 0, 800, 262, 10, 34, "#231d49", ("#ff8fd0", "#8efff6", "#ffd9a0"), .25)}
-<g font-family="{SANS}" font-weight="700" font-size="32" letter-spacing="-.6"><text x="30" y="66" fill="{HELL}">{zeilen[0]}</text><text x="30" y="104" fill="url(#zeile)">{zeilen[1]}</text></g>
+<g font-family="{SANS}" font-weight="700" font-size="32" letter-spacing="-.6"><text x="30" y="66" fill="{HELL}">{zeilen[0]}</text><text x="30" y="104">{bunt}</text></g>
 <g font-family="{SANS}" font-size="17" fill="#d9d3f5">{"".join(f'<text x="30" y="{140 + i * 24}">{t}</text>' for i, t in enumerate(text))}</g>
 <rect x="318" y="20" width="460" height="220" rx="14" fill="#141226" stroke="#6b5ca8" stroke-width="1.500"/>{fenster}</g>
 <rect x="1" y="1" width="798" height="258" rx="18" fill="none" stroke="#4a4180" stroke-width="1.500"/>'''

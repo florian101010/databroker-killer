@@ -2,6 +2,10 @@
 
 Aufbau nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Nummern nach [SemVer](https://semver.org/lang/de/).
 
+## Unveröffentlicht
+
+- Grafiken im README: farbige Überschriften auf dem iPhone scharf, Abstand zum folgenden Text
+
 ## [0.1.0] - 2026-12-31
 
 Erste Fassung. An einem echten Postfach noch nicht erprobt.
