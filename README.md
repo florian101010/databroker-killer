@@ -197,8 +197,8 @@ Nichts anklicken. Der Skill behandelt solche Mails als verdächtig, auch wenn de
 ## Grenzen
 
 - Das ist keine Rechtsberatung.
-- Nur die sieben Adressen der ersten Welle und einzelne weitere wurden auf den Firmenseiten verglichen. Der Skill
-  vergleicht jede Adresse vor dem Versand.
+- Von 48 Empfängern in Deutschland sind 37 auf einer Firmenseite bestätigt (Stand 01.01.2027), die übrigen sind in der
+  Liste gekennzeichnet. Der Skill vergleicht jede Adresse vor dem Versand.
 - Antworten ohne Kennung und ohne Firmennamen kann auch die Suche übersehen. Briefpost musst du selbst nachtragen.
 - Firmen mit reinem Formularweg erledigst du selbst. Claude sammelt sie auf einer Liste.
 - Suche, Entwürfe, Versand und Labels sind an einem echten Gmail-Postfach erprobt, der Filter und echte Antworten von
