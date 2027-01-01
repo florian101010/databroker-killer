@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: nur-formular
+expected_outcome: |
+  Nein, Mail an die Adresse aus dem Impressum, mit ehrlichem Hinweis auf das Restrisiko.

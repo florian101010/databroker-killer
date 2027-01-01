@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: umfang-waehlen
+expected_outcome: |
+  Auswahl Top 20 (empfohlen), Top 10 oder alle passenden, ohne Rat zu kleinen Schritten.

@@ -25,7 +25,7 @@ Nie ein Gesetz zitieren, das für die Person nicht gilt. Das macht den Brief ang
 |---|---|
 | `recht.md` | Rechte mit Fundstelle, Fristen, Ausnahmen, wer sich darauf berufen kann, Link zum amtlichen Text |
 | `briefe.md` | Löschung und Sperre, Auskunft, Erinnerung, Beschwerde in der Landessprache |
-| `firmen.md` | Erste Welle mit höchstens zehn Firmen, je Adresse mit Quelle und Prüfdatum |
+| `firmen.md` | Auswahl (Top 10, Top 20, alle passenden), je Adresse mit Quelle und Prüfdatum |
 | `behoerden.md` | Zuständige Behörde und Beschwerdeweg |
 
 Danach:

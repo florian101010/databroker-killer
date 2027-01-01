@@ -34,8 +34,9 @@
 
 > Get the big German address dealers to erase my data.
 
-Claude suggests a small first wave, shows you every letter and the full list of recipients, and then asks for your yes.
-Before that, no message goes to any firm or authority.
+You pick the **top 20** (recommended), the **top 10** or **every firm that fits you**. Claude shows you every letter and
+the full list of recipients, and then asks once for your yes to all of them. Before that, no message goes to any firm or
+authority.
 
 <p>
 <picture>
@@ -207,7 +208,8 @@ Do not click anything. The skill treats such mails as suspicious, even if they c
   the list. The skill compares every address before sending.
 - Replies without a reference and without the firm's name can be missed by the search. You have to add letters that arrive
   by post yourself.
-- You handle firms that only accept a form yourself. Claude collects them in a list.
+- If a firm only offers a form, Claude writes to the address in its legal notice. If there is none or the form is safer, you
+  fill it in yourself. Claude collects these firms in a list.
 - Searching, drafts, sending and labels have been tried on a real Gmail mailbox. The filter and real replies from firms
   have not.
 

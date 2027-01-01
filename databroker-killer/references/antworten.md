@@ -135,7 +135,7 @@ kürzere Monate steht in `editionen/de/recht.md`.
 ## Auskunft auswerten
 
 Kurz und in eigenen Worten: was gespeichert ist, was falsch ist, woher es kommt, wer es bekommen hat. Jede genannte
-Quelle oder jeder Empfänger, der selbst mit Adressen handelt, ist ein Vorschlag für die nächste Welle. Anhänge
+Quelle oder jeder Empfänger, der selbst mit Adressen handelt, ist ein Vorschlag für einen weiteren Antrag. Anhänge
 enthalten sensible Daten, deshalb nur das Nötige zitieren. Mitgeschickte Zugangscodes und Aktenzeichen anderer
 Personen nie zitieren. Stehen Daten einer fremden Person darin, der Person sagen, dass sie die Firma darauf hinweisen
 sollte.

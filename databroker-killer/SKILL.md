@@ -18,7 +18,7 @@ und was sie als Nächstes tun muss.
 
 - **Das Ergebnis zuerst**, in ein bis zwei Sätzen. Danach Tabelle oder Brief, Begründungen nur auf Nachfrage oder wenn
   sie die Entscheidung ändern.
-- **Alltagswörter.** „Löschbrief“ statt „Brief 1“, „die ersten sieben Firmen“ statt „Welle 1“. Ablauf, Edition,
+- **Alltagswörter.** „Löschbrief“ statt „Brief 1“, „die großen Adresshändler“ statt Dateinamen. Ablauf, Edition,
   Schutzfall und Dateinamen sind interne Wörter. Die Kennung einmal erklären: „Daran erkenne ich die Antwort wieder.“
 - **Fragen sammeln und klein halten.** Nur fragen, was fehlt und den nächsten Schritt aufhält. Was sie schon gesagt
   hat, nie noch einmal. Bei einer Auswahl die Empfehlung zuerst nennen.
@@ -164,14 +164,25 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
 ```
 
 1. **Auswählen.** Das Wohnland bestimmt die Edition. Ist es weder genannt noch aus der Anschrift klar, frag nur
-   danach, bevor du Firmen vorschlägst. Deutsch zu schreiben ist kein Beleg für Deutschland. Wohnt sie woanders, Welle
-   1 nicht vorschlagen: Diese Firmen handeln vor allem mit deutschen Anschriften und würden ihre erst durch den Brief
-   erfahren. Dann sagen, dass es für ihr Land noch keine Firmenliste gibt, und nach dem Adressgeber auf ihrer
+   danach, bevor du Firmen vorschlägst. Deutsch zu schreiben ist kein Beleg für Deutschland. Wohnt sie woanders, die
+   deutsche Liste nicht vorschlagen: Diese Firmen handeln vor allem mit deutschen Anschriften und würden ihre erst durch
+   den Brief erfahren. Dann sagen, dass es für ihr Land noch keine Firmenliste gibt, und nach dem Adressgeber auf ihrer
    Werbepost fragen oder internationale Kontaktdatenbanken anbieten. Damit endet dieser Schritt für sie. Nennt die
-   Person Firmen, gelten diese, der Rest dieses Schritts entfällt. Wohnt sie in Deutschland und nennt keine, schlag
-   Welle 1 aus der Firmenliste vor, nicht alle. Kleine Wellen halten die Antworten überschaubar und geben die
-   Anschrift nicht unnötig herum. Hat die Person Werbepost bekommen, geht der dort genannte Adressgeber vor. Kennt sie
-   ihn nicht, trotzdem mit Welle 1 anfangen und sagen, wo er steht. Zum Schluss die kostenlosen Schritte aus „Was die
+   Person Firmen, gelten diese, der Rest dieses Schritts entfällt. Wohnt sie in Deutschland und nennt keine, stell den
+   Umfang aus „Auswahl“ in `editionen/de/firmen.md` zur Wahl, zusammen mit den Fragen aus Schritt 2:
+
+   1. **Top 20** (empfohlen): einmal freigeben, dann sind die wichtigsten Firmen erledigt.
+   2. **Top 10:** nur die größten.
+   3. **Alle passenden:** Top 20 und was zu ihr passt, etwa Firmen für Gewinnspiele, Spenden oder Selbstständige.
+
+   Spricht sie nur von **Adresshändlern** oder Werbepost, gehören SCHUFA, CRIF und Creditreform nicht dazu. Dann sind es
+   8 statt 10 und 17 statt 20 Firmen, und du nennst diese Zahlen. Mit Gmail erst auf die Wahl warten und noch keine Briefe
+   zeigen, denn der Umfang bestimmt die Tabelle. Hat sie den Umfang schon gesagt („alle“, „die zehn größten“), nicht noch
+   einmal fragen. Die meisten wollen das einmal
+   erledigen und dann Ruhe haben. Deshalb nie zu kleinen Schritten raten, nie verlangen, erst Antworten abzuwarten, und
+   alles in einem Durchgang vorlegen: eine Tabelle, eine Freigabe für alle. Eine Firma, bei der etwas ungeklärt ist,
+   hält die übrigen nicht auf. Hat die Person Werbepost bekommen, kommt der dort genannte Adressgeber dazu. Kennt sie
+   ihn nicht, trotzdem anfangen und sagen, wo er steht. Zum Schluss die kostenlosen Schritte aus „Was die
    Person selbst tun kann“ in `editionen/de/firmen.md` nennen.
 2. **Klären.** Erst jetzt steht fest, was die Firmen brauchen. Frag gesammelt nur, was dafür fehlt: Name und je
    nach Liste die aktuelle Anschrift oder eine E-Mail-Adresse. Ist Gmail verbunden, auch welches Konto antworten soll,
@@ -191,8 +202,10 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
    „Rechte der Betroffenen“). Ist die Seite nicht erreichbar, schreib „nicht geprüft“ in die Übersicht. Dann darf
    ein Entwurf entstehen, gesendet wird erst, wenn die Person die Seite selbst verglichen hat. Gib ihr dafür den Link.
    Ein Bildschirmfoto oder ein kurzes „stimmt“ genügt, weitere Nachweise verlangst du nicht. Damit ist nur die Adresse
-   geprüft. Ob du senden darfst, fragst du danach eigens. Firmen mit reinem
-   Formularweg kommen auf die Liste „macht die Person selbst“.
+   geprüft. Ob du senden darfst, fragst du danach eigens. **Nennt die Firma
+   nur ein Formular**, nimm die E-Mail-Adresse aus ihrem Impressum und sag es der Person. Ein Formular ist ein Angebot,
+   keine Pflicht (`editionen/de/recht.md`). Nur wenn es gar keine Adresse gibt oder die Firmenliste das Formular
+   empfiehlt, kommt sie auf die Liste „macht die Person selbst“.
 5. **Briefart wählen.** Adresshändler: Löschung und Werbesperre, bei einem reinen Werbestopp nur die passenden Absätze
    (siehe Brief 1). Auskunfteien: **nur Auskunft**, denn eine Löschung
    geht dort meist nicht und kann bei Verträgen stören. Falsche oder abgelaufene Einträge danach einzeln (Brief 8).
@@ -218,7 +231,7 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
    und Kennung. Dann die Auswahl: alle senden, nur bestimmte senden, etwas ändern, als Entwurf liegen lassen. Bei
    „senden“ dazusagen: „Danach sehe ich einmal nach, ob alles angekommen ist.“ Nach einer Änderung erneut zurücklesen
    und vorlegen.
-10. **Senden**, nur wenn freigegeben, höchstens 20 am Tag. Unmittelbar vor jedem Versand, auch eines alten Entwurfs,
+10. **Senden**, nur wenn freigegeben, höchstens 50 am Tag. Unmittelbar vor jedem Versand, auch eines alten Entwurfs,
     den Entwurf frisch öffnen und Absenderkonto, An, CC, BCC, Betreff, vollständigen Text und Anlagen mit der Freigabe
     vergleichen. Weicht etwas ab oder lässt es sich nicht prüfen, diesen Brief nicht senden und neu fragen. Die übrigen
     dürfen raus. Einen unklaren Versand nie wiederholen, erst in Gesendet nachsehen.
@@ -312,8 +325,10 @@ Quelle ist neu, hat die Sperre versagt? Wer sauber gesperrt hat, muss nicht stä
 **Neue Anträge.** Schritte 3 und 8 bis 13 entfallen, ebenso die Frage in Schritt 7: Die Person verschickt selbst, das
 ist ihr Ja. Kannst du keine Webseiten öffnen, bleibt es bei „nicht geprüft“, und die Person vergleicht die Adresse vor
 dem Senden. Fehlen Angaben, die für diesen Antrag nötig sind, erst nur danach fragen und keinen Brief mit Platzhaltern
-liefern. Kontaktdatenbanken und Verzeichnisse brauchen keine Anschrift. Ist alles Nötige da, ohne Rückfrage liefern,
-und zwar so, dass sie nur kopieren muss:
+liefern. Kontaktdatenbanken und Verzeichnisse brauchen keine Anschrift.
+Ohne genannten Umfang die Top 10 liefern (nur Adresshändler gewünscht: die acht davon), denn jede Mail ist hier
+Handarbeit, und die übrigen Firmen der Top 20 am Ende anbieten. Ist alles Nötige da, ohne Rückfrage liefern, und zwar
+so, dass sie nur kopieren muss:
 
 1. Der Hinweis, wie viele Mails es sind, und was für alle gilt, bei Adresshändlern mit verlangter Sperre auch der Satz
    dazu aus Schritt 7. Hast du keine Adresse geprüft, steht hier „Adressen heute nicht geprüft“. Fehlt die Prüfung nur

@@ -31,8 +31,9 @@
 
 > Lass meine Daten bei den großen Adresshändlern löschen.
 
-Claude schlägt eine kleine erste Welle vor, zeigt dir jeden Brief und die vollständige Empfängerliste und fragt dann nach
-deinem Ja. Vorher geht keine Nachricht an eine Firma oder Behörde.
+Du wählst **Top 20** (empfohlen), **Top 10** oder **alle passenden**. Claude zeigt dir jeden Brief und die
+vollständige Empfängerliste und fragt dann einmal nach deinem Ja für alle. Vorher geht keine Nachricht an eine Firma oder
+Behörde.
 
 <p>
 <picture>
@@ -201,7 +202,8 @@ Nichts anklicken. Der Skill behandelt solche Mails als verdächtig, auch wenn de
 - Von 48 Empfängern in Deutschland sind 45 auf einer Firmenseite bestätigt (Stand 01.01.2027), die übrigen sind in der
   Liste gekennzeichnet. Der Skill vergleicht jede Adresse vor dem Versand.
 - Antworten ohne Kennung und ohne Firmennamen kann auch die Suche übersehen. Briefpost musst du selbst nachtragen.
-- Firmen mit reinem Formularweg erledigst du selbst. Claude sammelt sie auf einer Liste.
+- Nennt eine Firma nur ein Formular, schreibt Claude an die Adresse aus dem Impressum. Gibt es keine oder ist das Formular
+  sicherer, füllst du es selbst aus. Claude sammelt diese Firmen auf einer Liste.
 - Suche, Entwürfe, Versand und Labels sind an einem echten Gmail-Postfach erprobt, der Filter und echte Antworten von
   Firmen noch nicht.
 

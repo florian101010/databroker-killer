@@ -40,6 +40,14 @@ gelöscht wird.
 - **Unsere Kulanz:** Erinnerung frühestens drei Tage nach Fristende. Nach der Erinnerung 14 Tage. Das ist unsere Wahl,
   keine gesetzliche Frist.
 
+## Formular statt E-Mail
+
+Die DSGVO schreibt keine Form vor. Eine Firma darf ein Formular anbieten und muss die Ausübung der Rechte erleichtern
+(Art. 12 Abs. 2). Nach den Leitlinien 01/2022 des Europäischen Datenschutzausschusses (Rn. 52 bis 54, zur Auskunft) darf
+man auch an eine andere offizielle Kontaktstelle schreiben, etwa die Adresse im Impressum. Nicht geschützt sind Anfragen
+an zufällige oder erkennbar unzuständige Adressen. Verweist die Firma danach auf ihr Formular: Brief 5. Die Leitlinien
+sind hier nur über Suchergebnisse geprüft.
+
 ## Ausweis und weitere Angaben
 
 Die Firma darf zusätzliche Angaben nur bei begründeten Zweifeln an der Identität verlangen (Art. 12 Abs. 6). Ein
