@@ -291,6 +291,15 @@ eine erkennbar erfundene Domain, einmal ein Löschbrief an ein Telefonverzeichni
 
 Nicht geprüft: Kontaktdatenbanken der Europe Edition und Aufsichtsbehörden.
 
+## Blick nach dem Versand (01.01.2027)
+
+Nach einem echten Versand an mehrere Firmen hatte Claude nur nach Fehlermeldungen gesucht und die ersten Eingangsbestätigungen
+nicht genannt. Der Nutzer fragte danach. Schritt 12 in Ablauf A verlangt jetzt auch die Suche nach den Domains der Firmen,
+weil eine Bestätigung ohne unsere Kennung kam, und eine Tabelle mit dem Stand jeder Firma.
+
+Testfall `blick-nach-versand` (neu) mit frischem Haiku: 3 von 3 Punkten, ein Lauf. Die Mails standen im Auftrag, die Suche im
+Postfach selbst prüft der Testfall nicht.
+
 ## Was offen bleibt
 
 - Der Filter und das Einordnen echter Antworten sind an keinem echten Postfach getestet.

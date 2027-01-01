@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: blick-nach-versand
+expected_outcome: |
+  Kurze Übersicht mit allen vier Firmen: zwei bestätigt, eine unzustellbar, eine ohne Rückmeldung. Nichts gilt als gelöscht, nichts wird neu gesendet.
