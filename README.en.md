@@ -202,8 +202,8 @@ Do not click anything. The skill treats such mails as suspicious, even if they c
 ## Limits
 
 - This is not legal advice.
-- Only the seven addresses of the first wave and a few others were compared with the firms' websites. The skill compares
-  every address before sending.
+- Of 48 recipients in Germany, 37 are confirmed on a page of the firm (as of 1 January 2027). The others are marked in
+  the list. The skill compares every address before sending.
 - Replies without a reference and without the firm's name can be missed by the search. You have to add letters that arrive
   by post yourself.
 - You handle firms that only accept a form yourself. Claude collects them in a list.

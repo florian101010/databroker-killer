@@ -4,6 +4,12 @@ Aufbau nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Nummern na
 
 ## Unveröffentlicht
 
+- Alle 48 Empfänger der Germany Edition nachgeprüft: 37 auf einer Firmenseite bestätigt, 2 im Suchauszug einer
+  Firmenseite gesehen, 9 offen. Der Stand steht jetzt bei jeder Firma
+- Empfänger berichtigt: adressmonster.de, Adresskontor und yourdata
+- Neue Hinweise: Deutsche Post Adress und infoscore nehmen Auskunftsanträge nicht per Mail an, Media Information Systems
+  trennt Löschung und Werbewiderspruch
+
 ## [0.1.1] - 2027-01-01
 
 Erste Fassung, mit der echte Anträge verschickt wurden. Antworten stehen noch aus.
