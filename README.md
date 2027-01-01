@@ -48,7 +48,7 @@ Ziel. Kommandos musst du dir keine merken.
 | Das sagst du | Das passiert |
 |---|---|
 | **Neue Werbepost**<br>„Woher haben die meine Adresse?“ | Eine Auskunftsanfrage an den Adressgeber aus dem Werbebrief. Löschen kannst du danach, wenn du willst. |
-| **Stand abfragen**<br>„Wer hat wirklich gelöscht?“ | Eine Tabelle mit Frist und nächstem Schritt je Firma. „Anfrage erhalten“ zählt nicht als gelöscht. |
+| **Stand abfragen**<br>„Wer hat wirklich gelöscht?“ | Eine Tabelle mit ✅, ⏳ oder ⚠️, Frist und nächstem Schritt je Firma. „Anfrage erhalten“ zählt nicht als gelöscht. |
 | **SCHUFA und CRIF**<br>„Was steht über mich drin?“ | Eine kostenlose Datenkopie statt eines Löschbriefs, denn löschen geht dort meist nicht. |
 | **Keine Antwort**<br>„Die melden sich nicht.“ | Eine Erinnerung nach Fristende, danach eine fertige Beschwerde für die zuständige Behörde. |
 

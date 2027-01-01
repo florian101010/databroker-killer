@@ -338,6 +338,17 @@ Testfälle mit frischem Haiku ohne echtes Gmail, selbst bewertet:
 - `erste-welle`: Im ersten Lauf kamen SCHUFA und CRIF dazu, obwohl nur nach Adresshändlern gefragt war. Der Skill sagt jetzt
   ausdrücklich, dass es dann 8 statt 10 und 17 statt 20 Firmen sind. Danach kamen genau die acht, ohne Auskunftei.
 
+## Symbole und unbestätigte Löschung (01.01.2027)
+
+Die Übersicht je Firma beginnt jetzt mit ✅, ⏳ oder ⚠️. Außerdem ist die umständliche Nachfrage aus „Absenderprüfung an einer
+echten Mail“ behoben. Testfälle mit frischem Haiku ohne echtes Gmail, selbst bewertet:
+
+- `loeschung-nicht-bestaetigt` (neu): 3 von 3 Punkten, ein Lauf. Der Antrag blieb offen, keine zweite Frage nach dem Ergebnis.
+- `blick-nach-versand`: Im ersten Lauf stand ⏳ auch bei bestätigtem Eingang, weil die Regel „Frist läuft“ dazuzählte. Nach der
+  Klarstellung 4 von 4.
+- `erste-wochenpruefung`: erster Lauf mit demselben Fehler, im zweiten fehlten die Symbole ganz. Seit sie auch in der
+  Tabellenvorlage stehen, 4 von 4.
+
 ## Was offen bleibt
 
 - Der Filter und das Einordnen echter Antworten sind an keinem echten Postfach getestet.

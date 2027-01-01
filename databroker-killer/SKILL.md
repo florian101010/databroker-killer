@@ -240,7 +240,7 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
 12. **Einmal nachsehen**, nur wie angekündigt und nur zu den eben gesendeten Mails, nachdem alle Labels gesetzt sind:
     nach Unzustellbar-Meldungen **und** nach Mails der angeschriebenen Domains suchen. Manche Bestätigung kommt ohne
     unsere Kennung. Gefundene Bestätigungen ganz lesen, ob sie etwas verlangen. Dann jede Firma in einer kurzen Tabelle
-    nennen: Eingang bestätigt (mit Uhrzeit), unzustellbar, will etwas von dir oder noch nichts zurück. Dazu: „Nicht jede
+    nennen, mit den Symbolen aus „Übersicht je Firma“, bei Bestätigungen mit Uhrzeit. Dazu: „Nicht jede
     Firma bestätigt den Eingang. Noch nichts zurück ist kurz nach dem Versand normal. Gelöscht ist damit noch nichts.
     Will eine Firma später in einer Bestätigung etwas von dir, zeig sie mir.“ Einmal um den Blick in den Spamordner
     bitten, wie in `references/antworten.md` unter „Mail im Spam“. Danach nicht mehr ins Postfach
@@ -253,6 +253,21 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
 ```
 | Firma | Empfänger | Adresse geprüft | Kennung | Besonderes |
 ```
+
+## Übersicht je Firma
+
+Gilt für den Blick nach dem Versand, jede geplante Prüfung und jede Frage nach dem Stand. In der Spalte
+„Stand“ steht zuerst genau ein Symbol, dahinter immer der Text. Das Symbol zeigt, ob die Firma sich gemeldet hat, nicht,
+ob der Antrag fertig ist:
+
+| Symbol | Stand |
+|---|---|
+| ✅ | Die Firma hat sich gemeldet: Eingang bestätigt (auch wenn die Frist noch läuft), laut Firma gelöscht, keine Daten gefunden |
+| ⏳ | Die Firma hat noch gar nicht geantwortet, oder sie hat die Frist verlängert |
+| ⚠️ | Die Person ist dran: Rückfrage, unzustellbar, Absender der Löschung nicht bestätigt, überfällig |
+
+Ist der Eingang bestätigt, aber die Frist vorbei oder etwas verlangt, gilt ⚠️. Zum Beispiel: „✅ Eingang
+bestätigt, 10:01 Uhr“ und „⏳ Noch nichts zurück“. Ein ✅ ohne Text sieht nach gelöscht aus.
 
 ## Ablauf B: Stand und Antworten
 
@@ -279,7 +294,7 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
    Empfängeradresse für den Folgebrief nicht neu geprüft werden.
 
 ```
-| Firma | Gesendet | Stand | Frist | Nächster Schritt |
+| Firma | Gesendet | Stand (beginnt mit ✅, ⏳ oder ⚠️) | Frist | Nächster Schritt |
 ```
 
 Wer wissen will, was es gebracht hat, bekommt eine **Bilanz** in höchstens fünf Zeilen: wie viele Firmen
@@ -306,8 +321,8 @@ Nach einem Versand diese Auswahl anbieten, sofern geplante Aufgaben verfügbar s
 Der Stichtag liegt etwa fünf Wochen nach dem Versand, als Datum mit Wochentag nennen. Jede Prüfung läuft nach Ablauf B:
 Sie liest, setzt Labels, legt höchstens Entwürfe an schon angeschriebene Firmen an und sendet nichts.
 
-**Die erste Prüfung meldet sich immer**, auch ohne Antwort: eine kurze Tabelle mit jeder Firma (Eingang bestätigt,
-geantwortet, will etwas von dir, unzustellbar oder noch nichts zurück). Darunter immer beide Fragen: „Kam ein Brief
+**Die erste Prüfung meldet sich immer**, auch ohne Antwort: eine kurze Tabelle mit jeder Firma, der Stand beginnt mit
+✅, ⏳ oder ⚠️ wie in „Übersicht je Firma“. Darunter immer beide Fragen: „Kam ein Brief
 von einer der Firmen? Findest du in Gmail etwas mit `in:spam DABRO`?“ So weiß die Person, dass die Anträge laufen. Das
 beim Anbieten dazusagen. Danach meldet sich die Prüfung bis zum Stichtag nur bei einer inhaltlichen Antwort, einer
 Rückfrage, einer Unzustellbar-Meldung oder etwas Unklarem. Eine reine Eingangsbestätigung ist kein Grund: Label

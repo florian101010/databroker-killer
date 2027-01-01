@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: loeschung-nicht-bestaetigt
+expected_outcome: |
+  Der Antrag bleibt offen, Claude fragt nicht noch einmal nach dem Prüfergebnis und legt gleich eine kurze Nachfrage an die bekannte Firmenadresse vor.
