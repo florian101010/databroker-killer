@@ -10,10 +10,24 @@ Stand 01.01.2027. Belege:
 - Ist der Stand älter als sechs Monate, der Person sagen, dass Adressen und Hinweise veraltet sein können.
 - Ein Eintrag ist kein Vorwurf und kein Beweis, dass die Firma Daten der Person hat.
 
-Abschnitte: Welle 1, Welle 2, Nur bei Selbstständigen, Nicht anschreiben, Auskunfteien, Verzeichnisse, Was die Person
-selbst tun kann, Andere Firma gefragt
+Abschnitte: Auswahl, Große Adresshändler, Weitere Adresshändler, Nur bei Anlass, Nur bei Selbstständigen, Nicht
+anschreiben, Auskunfteien, Verzeichnisse, Was die Person selbst tun kann, Andere Firma gefragt
 
-## Welle 1: Adresshändler (Brief 1, Name und Anschrift)
+## Auswahl: Top 10, Top 20 oder alle
+
+Die Reihenfolge ist eine Einschätzung nach Größe und Bekanntheit, keine amtliche Rangliste. Nenn es der Person gegenüber
+auch nicht so.
+
+| Umfang | Firmen |
+|---|---|
+| **Top 10** | Alle sieben unter „Große Adresshändler“ und GEMINI DIRECT (Löschbrief), dazu SCHUFA und CRIF (nur Datenkopie) |
+| **Top 20** | Top 10, die übrigen neun unter „Weitere Adresshändler“ (Löschbrief) und Creditreform (nur Datenkopie) |
+| **Alle passenden** | Top 20, dazu „Nur bei Anlass“ und „Nur bei Selbstständigen“, soweit es auf die Person zutrifft. Dafür einmal gesammelt fragen: Gewinnspiele mitgemacht, gespendet, selbstständig? |
+
+Spricht die Person nur von Adresshändlern, Werbepost oder Löschung bei ihnen, fallen die Auskunfteien weg und werden
+nicht ersetzt: 8 statt 10, 17 statt 20. Vor der Datenkopie den Hinweis bei CRIF nennen. Weitere Auskunfteien nur auf Wunsch.
+
+## Große Adresshändler (Brief 1, Name und Anschrift)
 
 | Firma | Empfänger | Belege | Hinweis |
 |---|---|---|---|
@@ -25,27 +39,32 @@ selbst tun kann, Andere Firma gefragt
 | Acxiom Deutschland GmbH, Frankfurt | datenschutz@acxiom.com | DA, DL, FD 31.12., ✓ | Steht auf acxiom.de/datenschutzanfragen. Mail geht an die Datenschutzbeauftragte und ist zulässig. Laut DL wünscht die Firma Post (Datenschutz, Speicherstraße 57–59, 60327 Frankfurt) oder ihr Formular acxiom.de/datenschutzanfragen und schickt Auskünfte nur per Post. Standard bleibt die Mail, Antwort per Post erlauben |
 | ABIS GmbH, Frankfurt | datenschutz@abis-online.de | DA, ✓ | Antwortet per Post, außer man wünscht ausdrücklich E-Mail. |
 
-## Welle 2: weitere Adresshändler (Brief 1)
-
-Erst nach Welle 1 oder wenn der Name auf Werbepost steht. Schon angeschriebene Firmen aus dieser Liste einfach
-weiterverfolgen.
+## Weitere Adresshändler (Brief 1)
 
 | Firma | Empfänger | Belege | Hinweis |
 |---|---|---|---|
-| Global Group TDA Germany GmbH, Idstein | Formular: global-group.de/de-weitere-betroffenenrechte | DL, FD 02.12., ✓ | DA nennt noch datenschutz@global-group.de. |
-| Geno Media Circle GmbH, Hamburg | datenschutz@geno-media-circle.de | DA, DL, FD 02.12., ✓ | Gewinnspiele und Umfragen. Zusätzlich die dort benutzte E-Mail nennen. |
-| eGENTIC GmbH, Sulzbach | info@egentic.com | DA, DL, FD 21.12., ✓ | Gewinnspiele. Einwilligung ausdrücklich widerrufen. |
+| Global Group TDA Germany GmbH, Idstein | info@global-group.de | ✓ | Adresse aus dem Impressum. Die Datenschutzseite nennt nur das Formular global-group.de/weitere-betroffenenrechte (DL, FD). DA nennt noch datenschutz@global-group.de. |
+| Geno Media Circle GmbH, Hamburg | datenschutz@geno-media-circle.de | DA, DL, FD 02.12., ✓ | Gewinnspiele und Umfragen. Zusätzlich die dort benutzte E-Mail nennen. Für die Ausübung der Rechte nennt die Firma auch info@geno-media-circle.de. |
 | Media Information Systems Deutschland GmbH, Grünwald | datenschutz@mismail.de | DA, FD 02.12., ✓ | Seite: mediainformationsystems.de. Die Firma empfiehlt für den Werbewiderspruch ihr Kontaktformular, nimmt ihn aber auch unter dieser Adresse an. Antwort per Post. Datenschutzbeauftragter extern: mismail.de@extdsb.org. |
 | Add Conti GmbH, Rorschacherberg (CH) | datenschutz@addconti.ch | DA, ✓ | Steht auf addconti.ch. Mit „www.“ davor erscheint nur eine leere Seite. |
 | SAZ Services AG, St. Gallen (CH) | datenschutz.ch@saz.com | DA, DL, ✓ | |
 | GEMINI DIRECT marketing solutions GmbH, Idstein | datenschutz@geminidirect.de | DA, DL, FD 29.12., ✓ | Führt laut DL eine eigene Sperrliste. |
-| E2Ma GmbH, Hamburg | datenschutz@e2ma.de | DA, ✓ | |
-| Nexiga GmbH, Bonn | datenschutzbeauftragter@nexiga.com | DA, ✓ | Geodaten, ob mit Personenbezug ist ungeprüft. |
-| SkyHire GmbH, Düsseldorf | datenschutz@skyhire.de | DA, ✓ | Steht auf skyhire.de/datenschutz-unternehmen. Personalvermittlung. Nur, wenn sie als Quelle genannt ist. |
-| Uniserv GmbH, Pforzheim | datenschutz@uniserv.com | DA, ✓ | Software für Adresspflege, eigener Bestand ungeprüft. |
+| E2Ma GmbH, Nürnberg | datenschutz@e2ma.de | DA, ✓ | |
 | WINDATEN, Großbottwar | info@win-daten.de | DA, ✓ | |
 | yourdata GmbH, Stuttgart | info@yourdata.de | ✓ | DA nennt datenschutz@yourdata.de, das steht dort nicht mehr. Datenschutzbeauftragter extern: beratung@walliser-datenschutz.de. |
 | vitalox Informationssysteme GmbH, Bonn | datenschutz@vitalox.de | DA, FD 29.12., ✓ | |
+
+## Nur bei Anlass (Brief 1)
+
+Nur wenn der Anlass zutrifft oder der Name auf Werbepost steht: eGENTIC und Trusted Traffic bei Gewinnspielen, orthdirekt
+bei Spenden, die übrigen nur, wenn sie irgendwo als Quelle genannt sind.
+
+| Firma | Empfänger | Belege | Hinweis |
+|---|---|---|---|
+| eGENTIC GmbH, Sulzbach | info@egentic.com | DA, DL, FD 21.12., ✓ | Gewinnspiele. Einwilligung ausdrücklich widerrufen. |
+| Nexiga GmbH, Bonn | datenschutzbeauftragter@nexiga.com | DA, ✓ | Geodaten, ob mit Personenbezug ist ungeprüft. |
+| SkyHire GmbH, Düsseldorf | datenschutz@skyhire.de | DA, ✓ | Steht auf skyhire.de/datenschutz-unternehmen. Personalvermittlung. Nur, wenn sie als Quelle genannt ist. |
+| Uniserv GmbH, Pforzheim | datenschutz@uniserv.com | DA, ✓ | Software für Adresspflege, eigener Bestand ungeprüft. |
 | TT Online Marketing GmbH (Trusted Traffic), Koblenz | datenschutz@trusted-traffic.de | DA, FD 29.12., ✓ | Zusätzlich die dort benutzte E-Mail nennen. |
 | orthdirekt Listmanagement GmbH | datenschutz@spenderadressen.de | FD 29.12., ✓ | Adressen von Spendern. Passt bei Bettelbriefen. |
 
@@ -92,7 +111,7 @@ steht in `SKILL.md`, Ablauf A, „Adresse prüfen“.
 | Intrum, Heppenheim | datenschutz.de@intrum.com | DA, ✓ | Für Intrum Hanseatische Inkasso-Treuhand: datenschutz-hit.de@intrum.com. DL nennt nur ein Formular mit Identitätsprüfung. |
 | Dun & Bradstreet Deutschland (früher Bisnode) | datenschutz.de@dnb.com | FD 11.12., ✓ | Steht im Datenschutz-PDF der Firma von 02/2022, laut Suchauszug auch in der Fassung von 2024. Vor allem Selbstständige. DL nennt nur ein Formular, DA noch die alte Adresse bei bisnode.com. Gegen Werbung gibt es dort ein eigenes Formular. |
 
-Vorschlag für den Anfang: SCHUFA, CRIF, infoscore. Den Rest nur bei Anlass.
+Auf die Frage nach Auskunfteien allein: SCHUFA, CRIF, infoscore. Den Rest nur bei Anlass.
 
 ## Verzeichnisse (Eintrag selbst entfernen)
 

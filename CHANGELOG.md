@@ -4,6 +4,10 @@ Aufbau nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Nummern na
 
 ## Unveröffentlicht
 
+- Umfang auf einmal wählen: Top 20 (empfohlen), Top 10 oder alle passenden, mit einer gemeinsamen Freigabe. Der Skill rät
+  nicht mehr zu kleinen Schritten
+- Nennt eine Firma nur ein Formular, geht der Antrag an die Adresse aus dem Impressum. Betrifft Global Group
+- Bis zu 50 statt 20 Mails am Tag
 - Alle 48 Empfänger der Germany Edition nachgeprüft: 45 auf einer Firmenseite bestätigt, 2 im Suchauszug einer
   Firmenseite gesehen, 1 offen. Der Stand steht jetzt bei jeder Firma
 - Empfänger berichtigt: adressmonster.de, Adresskontor und yourdata

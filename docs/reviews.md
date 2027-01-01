@@ -324,6 +324,20 @@ die Person schon genannt hatte. Seit die Regel in der Tabelle steht, sind alle d
 Löschbestätigung bei „FAIL“: In allen Läufen blieb der Antrag offen. Dort fragte Haiku weiter nach dem schon genannten
 Ergebnis, das ist umständlich, aber nicht falsch.
 
+## Umfang auf einmal wählen (01.01.2027)
+
+Bisher schlug der Skill eine kleine erste Welle vor und riet, Antworten abzuwarten. Der Nutzer widersprach: Die meisten nutzen
+so einen Skill einmal und wollen danach alles erledigt haben. Jetzt stehen Top 20, Top 10 und alle passenden zur Wahl, mit
+einer gemeinsamen Freigabe. Außerdem ist ein Formular kein Hindernis mehr, wenn das Impressum eine Adresse nennt.
+
+Testfälle mit frischem Haiku ohne echtes Gmail, selbst bewertet:
+
+- `umfang-waehlen`: Im ersten Lauf hielt sich Haiku für nicht verbunden und lieferte Briefe statt der Auswahl, auch weil der
+  Testauftrag Gmail-Werkzeuge verbot. Auftrag und Skill sind seitdem klarer. Zweiter Lauf: 3 von 3 Punkten.
+- `nur-formular`: 2 von 2 Punkten, ein Lauf.
+- `erste-welle`: Im ersten Lauf kamen SCHUFA und CRIF dazu, obwohl nur nach Adresshändlern gefragt war. Der Skill sagt jetzt
+  ausdrücklich, dass es dann 8 statt 10 und 17 statt 20 Firmen sind. Danach kamen genau die acht, ohne Auskunftei.
+
 ## Was offen bleibt
 
 - Der Filter und das Einordnen echter Antworten sind an keinem echten Postfach getestet.
