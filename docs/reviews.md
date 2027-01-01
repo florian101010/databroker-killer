@@ -273,9 +273,9 @@ Anlass war die Frage aus dem Test, warum nicht alle Empfänger aktuell sind. Bis
 
 | Ergebnis | Anzahl | Firmen |
 |---|---|---|
-| Auf einer Firmenseite bestätigt | 44 | in `firmen.md` mit ✓ |
-| Nur im Suchauszug einer Firmenseite | 2 | infoscore, Dun & Bradstreet |
-| Offen, Seite sperrt Abrufe | 2 | 11880, Das Örtliche |
+| Auf einer Firmenseite bestätigt | 45 | in `firmen.md` mit ✓ |
+| Nur im Suchauszug einer Firmenseite | 2 | infoscore, 11880 |
+| Offen, mehrere Adressen | 1 | Das Örtliche |
 
 Drei Empfänger waren veraltet oder falsch und sind berichtigt: adressmonster.de, Adresskontor, yourdata. Bei Deutsche
 Post Direkt steht die Adresse in einem Informationsblatt von 2021, das die Datenschutzseite weiter verlinkt.
@@ -296,4 +296,4 @@ Nicht geprüft: Kontaktdatenbanken der Europe Edition und Aufsichtsbehörden.
 - Der Filter und das Einordnen echter Antworten sind an keinem echten Postfach getestet.
 - Claude hat Gesetze und Urteile nur über Suchergebnisse geprüft. Codex hat nach eigener Angabe beide BGH-Urteile und die
   Seite der hessischen Aufsicht im Original gelesen.
-- Zwei Empfänger in Deutschland sind auf keiner Firmenseite bestätigt, in `firmen.md` mit „offen“ gekennzeichnet.
+- Ein Empfänger in Deutschland ist auf keiner Firmenseite bestätigt, in `firmen.md` mit „offen“ gekennzeichnet.

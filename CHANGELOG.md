@@ -4,8 +4,8 @@ Aufbau nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Nummern na
 
 ## Unveröffentlicht
 
-- Alle 48 Empfänger der Germany Edition nachgeprüft: 44 auf einer Firmenseite bestätigt, 2 im Suchauszug einer
-  Firmenseite gesehen, 2 offen. Der Stand steht jetzt bei jeder Firma
+- Alle 48 Empfänger der Germany Edition nachgeprüft: 45 auf einer Firmenseite bestätigt, 2 im Suchauszug einer
+  Firmenseite gesehen, 1 offen. Der Stand steht jetzt bei jeder Firma
 - Empfänger berichtigt: adressmonster.de, Adresskontor und yourdata
 - Neue Hinweise: Deutsche Post Adress und infoscore nehmen Auskunftsanträge nicht per Mail an
 - Steht die Adresse nicht im Impressum, sieht Claude auch auf den Unterseiten zum Datenschutz nach. Kommt Claude nicht auf die

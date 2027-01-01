@@ -90,7 +90,7 @@ steht in `SKILL.md`, Ablauf A, „Adresse prüfen“.
 | CS Connect GmbH & Co. KG, Wiesbaden | datenschutz@cs-connect.de | DA, ✓ | Name, Anschrift |
 | DEMDA Deutsche Mieter Datenbank, Bremen | info@demda.de | DA, DL, ✓ | Name, Anschrift |
 | Intrum, Heppenheim | datenschutz.de@intrum.com | DA, ✓ | Für Intrum Hanseatische Inkasso-Treuhand: datenschutz-hit.de@intrum.com. DL nennt nur ein Formular mit Identitätsprüfung. |
-| Dun & Bradstreet Deutschland (früher Bisnode) | datenschutz.de@dnb.com | FD 11.12., (✓) | Vor allem Selbstständige. DL nennt nur ein Formular, DA noch die alte Adresse bei bisnode.com. Gegen Werbung gibt es dort ein eigenes Formular. |
+| Dun & Bradstreet Deutschland (früher Bisnode) | datenschutz.de@dnb.com | FD 11.12., ✓ | Steht im Datenschutz-PDF der Firma von 02/2022, laut Suchauszug auch in der Fassung von 2024. Vor allem Selbstständige. DL nennt nur ein Formular, DA noch die alte Adresse bei bisnode.com. Gegen Werbung gibt es dort ein eigenes Formular. |
 
 Vorschlag für den Anfang: SCHUFA, CRIF, infoscore. Den Rest nur bei Anlass.
 
@@ -101,8 +101,8 @@ Zuerst nach dem eigenen Namen suchen. Nur bei einem Treffer schreiben (Brief 7).
 | Verzeichnis | Empfänger | Belege |
 |---|---|---|
 | Das Telefonbuch, Gelbe Seiten | datenschutz@dtme.de | DA, DL, ✓ |
-| Das Örtliche | datenschutz@dasoertliche-marketing.de | DL, offen: Seiten der Firma nennen verschiedene Adressen, auch datenschutzbeauftragter@dasoertliche-marketing.de |
-| 11880, telefonbuch24 | bdsb@11880.com | DL, offen |
+| Das Örtliche | datenschutz@dasoertliche-marketing.de | DL, offen: Seiten der Firma nennen verschiedene Adressen, auch datenschutzbeauftragter@dasoertliche-marketing.de und für Firmenprofile (11/2026) die Endung dasoertliche.de |
+| 11880, telefonbuch24 | bdsb@11880.com | DL, (✓) Suchauszug eines Datenschutz-PDFs der Firma von 2024 |
 | yasni (Personensuche) | datenschutz@yasni.de | FD 21.12., ✓ |
 
 Telefonbucheinträge kommen vom Telefonanbieter. **Zuerst dort** kostenlos löschen lassen (§ 17 Abs. 3 TDDDG), sonst
