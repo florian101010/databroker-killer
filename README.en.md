@@ -51,7 +51,7 @@ commands to remember.
 | You say | What happens |
 |---|---|
 | **New junk mail**<br>“Where did they get my address?” | An access request to the address source named in the letter. You can have your data erased afterwards if you like. |
-| **Checking progress**<br>“Who has really erased my data?” | A table with the deadline and next step for each firm. “Request received” does not count as erased. |
+| **Checking progress**<br>“Who has really erased my data?” | A table with ✅, ⏳ or ⚠️, the deadline and the next step for each firm. “Request received” does not count as erased. |
 | **SCHUFA and CRIF**<br>“What do they have on me?” | A free copy of your data instead of an erasure letter, because credit agencies rarely have to erase. |
 | **No reply**<br>“They are not answering.” | A reminder after the deadline, then a finished complaint to the data protection authority in charge. |
 

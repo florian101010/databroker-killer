@@ -34,6 +34,7 @@ Adresse zeigt Gmail, wenn man die Mail öffnet und auf den Namen tippt.
 | Domain der Firma, keine Phishing-Warnung, verlangt nichts Ungewöhnliches | „Kein Spam“ wählen. Dann kann Claude sie lesen, und weitere Antworten kommen eher im Posteingang an. |
 | Domain der Firma, aber Phishing-Warnung | Im Spam lassen, bis die Echtheit am Computer geprüft ist (siehe unten, „Absenderprüfung“). Besteht sie die Prüfung, „Kein Spam“ wählen. |
 | Domain der Firma, die Person nennt schon DMARC „FAIL“, reine Eingangsbestätigung | „Wahrscheinlich echt, Absender nicht bestätigt.“ Im Spam lassen, die Person muss nichts weiter tun. Die Prüfung ist damit gemacht: nicht noch einmal um „Original anzeigen“ oder das Ergebnis bitten. |
+| Domain der Firma, die Person nennt schon DMARC „FAIL“, die Mail meldet eine Löschung | Der Antrag bleibt offen: „laut Mail gelöscht, Absender nicht bestätigt“. Das Prüfergebnis ist bekannt, also nicht noch einmal danach fragen. Nächster Schritt ist gleich ein kurzer Entwurf an die bekannte Adresse der Firma: Stimmt die Löschung? |
 | Fremde Domain, Freemail oder Forderung nach Geld, Passwort oder Eile | Im Spam lassen, nichts tun. Der Antrag läuft weiter. |
 
 Claude verschiebt selbst nichts aus dem Spam. Im Bericht steht die Firma bis zur Klärung als „Mail im Spam, noch nicht
@@ -69,6 +70,7 @@ Dazu gilt:
   „Original anzeigen“, dort sollte bei DMARC „PASS“ mit der Domain der Firma stehen. Auf Android geht es
   über „Details anzeigen“ und „Sicherheitsdetails anzeigen“, dort sollte die Domain der Firma als Signatur stehen. Die
   Gmail-App auf iPhone und iPad zeigt das nicht: am Computer nachsehen oder an der bekannten Firmenadresse nachfragen.
+  Hat die Person das Ergebnis schon genannt, gilt es. Nicht erneut danach fragen.
 - **DMARC „FAIL“ heißt nicht sicher gefälscht.** Manche Firma hat ihren Mailserver falsch eingerichtet, dann landen auch
   echte Antworten mit Phishing-Warnung im Spam. Eine reine Eingangsbestätigung, die zur Firma passt, darf als
   „wahrscheinlich echt, Absender nicht bestätigt“ im Bericht stehen, denn davon hängt nichts ab. Für „erledigt“, neue

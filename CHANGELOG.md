@@ -2,8 +2,13 @@
 
 Aufbau nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Nummern nach [SemVer](https://semver.org/lang/de/).
 
-## Unveröffentlicht
+## [0.1.2] - 2027-01-01
 
+Mehrere Firmen auf einmal anschreiben und auf einen Blick sehen, wer geantwortet hat.
+
+- Symbole in der Übersicht: ✅ Firma hat sich gemeldet, ⏳ noch nichts zurück, ⚠️ du bist dran
+- Meldet eine Mail eine Löschung, obwohl die Absenderprüfung fehlschlug, fragt Claude nicht mehr nach dem schon genannten
+  Ergebnis, sondern bietet gleich eine Nachfrage bei der Firma an
 - Umfang auf einmal wählen: Top 20 (empfohlen), Top 10 oder alle passenden, mit einer gemeinsamen Freigabe. Der Skill rät
   nicht mehr zu kleinen Schritten
 - Nennt eine Firma nur ein Formular, geht der Antrag an die Adresse aus dem Impressum. Betrifft Global Group
