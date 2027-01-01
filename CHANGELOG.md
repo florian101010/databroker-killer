@@ -13,6 +13,7 @@ Aufbau nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Nummern na
 - Nach dem Versand zeigt eine kurze Tabelle je Firma, ob der Eingang bestätigt ist, die Mail zurückkam oder noch nichts da ist
 - Die erste geplante Prüfung meldet sich immer mit dem Stand jeder Firma, auch wenn noch keine Antwort da ist
 - Neue Regeln für Antworten im Spamordner, auch für Mails mit Phishing-Warnung
+- Eine fehlgeschlagene Absenderprüfung gilt nicht mehr automatisch als Fälschung, reicht aber nie für „erledigt“
 
 ## [0.1.1] - 2027-01-01
 
