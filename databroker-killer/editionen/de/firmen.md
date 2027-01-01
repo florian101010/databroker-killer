@@ -36,7 +36,7 @@ weiterverfolgen.
 | Geno Media Circle GmbH, Hamburg | datenschutz@geno-media-circle.de | DA, DL, FD 02.12., ✓ | Gewinnspiele und Umfragen. Zusätzlich die dort benutzte E-Mail nennen. |
 | eGENTIC GmbH, Sulzbach | info@egentic.com | DA, DL, FD 21.12., ✓ | Gewinnspiele. Einwilligung ausdrücklich widerrufen. |
 | Media Information Systems Deutschland GmbH, Grünwald | datenschutz@mismail.de | DA, FD 02.12., ✓ | Seite: mediainformationsystems.de. Die Firma empfiehlt für den Werbewiderspruch ihr Kontaktformular, nimmt ihn aber auch unter dieser Adresse an. Antwort per Post. Datenschutzbeauftragter extern: mismail.de@extdsb.org. |
-| Add Conti GmbH, Rorschacherberg (CH) | datenschutz@addconti.ch | DA, offen | Die Webseite der Firma ist leer. |
+| Add Conti GmbH, Rorschacherberg (CH) | datenschutz@addconti.ch | DA, ✓ | Steht auf addconti.ch. Mit „www.“ davor erscheint nur eine leere Seite. |
 | SAZ Services AG, St. Gallen (CH) | datenschutz.ch@saz.com | DA, DL, ✓ | |
 | GEMINI DIRECT marketing solutions GmbH, Idstein | datenschutz@geminidirect.de | DA, DL, FD 29.12., ✓ | Führt laut DL eine eigene Sperrliste. |
 | E2Ma GmbH, Hamburg | datenschutz@e2ma.de | DA, ✓ | |
@@ -90,7 +90,7 @@ steht in `SKILL.md`, Ablauf A, „Adresse prüfen“.
 | CS Connect GmbH & Co. KG, Wiesbaden | datenschutz@cs-connect.de | DA, ✓ | Name, Anschrift |
 | DEMDA Deutsche Mieter Datenbank, Bremen | info@demda.de | DA, DL, ✓ | Name, Anschrift |
 | Intrum, Heppenheim | datenschutz.de@intrum.com | DA, ✓ | Für Intrum Hanseatische Inkasso-Treuhand: datenschutz-hit.de@intrum.com. DL nennt nur ein Formular mit Identitätsprüfung. |
-| Dun & Bradstreet Deutschland (früher Bisnode) | datenschutz.de@dnb.com | FD 11.12., offen | Vor allem Selbstständige. DL nennt nur ein Formular, DA noch die alte Adresse bei bisnode.com. Gegen Werbung gibt es dort ein eigenes Formular. |
+| Dun & Bradstreet Deutschland (früher Bisnode) | datenschutz.de@dnb.com | FD 11.12., (✓) | Vor allem Selbstständige. DL nennt nur ein Formular, DA noch die alte Adresse bei bisnode.com. Gegen Werbung gibt es dort ein eigenes Formular. |
 
 Vorschlag für den Anfang: SCHUFA, CRIF, infoscore. Den Rest nur bei Anlass.
 

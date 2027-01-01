@@ -197,7 +197,7 @@ Nichts anklicken. Der Skill behandelt solche Mails als verdächtig, auch wenn de
 ## Grenzen
 
 - Das ist keine Rechtsberatung.
-- Von 48 Empfängern in Deutschland sind 43 auf einer Firmenseite bestätigt (Stand 01.01.2027), die übrigen sind in der
+- Von 48 Empfängern in Deutschland sind 44 auf einer Firmenseite bestätigt (Stand 01.01.2027), die übrigen sind in der
   Liste gekennzeichnet. Der Skill vergleicht jede Adresse vor dem Versand.
 - Antworten ohne Kennung und ohne Firmennamen kann auch die Suche übersehen. Briefpost musst du selbst nachtragen.
 - Firmen mit reinem Formularweg erledigst du selbst. Claude sammelt sie auf einer Liste.
