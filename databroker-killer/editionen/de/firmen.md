@@ -22,7 +22,7 @@ selbst tun kann, Andere Firma gefragt
 | Deutsche Post Adress GmbH & Co. KG, Gütersloh | datenschutz@postadress.de | DA, ✓ | Umzugsadressen. **Auskunft:** Die Firma schreibt, dass sie Anfragen dazu per Mail nicht beantwortet, und verlangt ihren unterschriebenen [Antrag](http://img.postadress.de/datenschutz/selbstauskunft.pdf) per Post. Widerspruch und Löschung gehen trotzdem per Mail. Der Person vorher sagen. Vorher nach Nachsendeauftrag und Umzugsmitteilung fragen, Zusatz in Brief 1. |
 | Capaneo GmbH (früher Schober), Leinfelden-Echterdingen | datenschutz@capaneo.de | DA, DL, FD 02.12., ✓ | |
 | panadress marketing intelligence GmbH, München | datenschutz@panadress.de | DA, DL, FD 02.12., ✓ | |
-| Acxiom Deutschland GmbH, Frankfurt | datenschutz@acxiom.com | DA, DL, FD 31.12., offen | Die Seite lässt automatische Abrufe nicht zu, die Person muss sie selbst ansehen. Mail geht an die Datenschutzbeauftragte und ist zulässig. Laut DL wünscht die Firma Post (Datenschutz, Speicherstraße 57–59, 60327 Frankfurt) oder ihr Formular acxiom.de/datenschutzanfragen und schickt Auskünfte nur per Post. Standard bleibt die Mail, Antwort per Post erlauben |
+| Acxiom Deutschland GmbH, Frankfurt | datenschutz@acxiom.com | DA, DL, FD 31.12., ✓ | Steht auf acxiom.de/datenschutzanfragen. Mail geht an die Datenschutzbeauftragte und ist zulässig. Laut DL wünscht die Firma Post (Datenschutz, Speicherstraße 57–59, 60327 Frankfurt) oder ihr Formular acxiom.de/datenschutzanfragen und schickt Auskünfte nur per Post. Standard bleibt die Mail, Antwort per Post erlauben |
 | ABIS GmbH, Frankfurt | datenschutz@abis-online.de | DA, ✓ | Antwortet per Post, außer man wünscht ausdrücklich E-Mail. |
 
 ## Welle 2: weitere Adresshändler (Brief 1)
@@ -35,13 +35,13 @@ weiterverfolgen.
 | Global Group TDA Germany GmbH, Idstein | Formular: global-group.de/de-weitere-betroffenenrechte | DL, FD 02.12., ✓ | DA nennt noch datenschutz@global-group.de. |
 | Geno Media Circle GmbH, Hamburg | datenschutz@geno-media-circle.de | DA, DL, FD 02.12., ✓ | Gewinnspiele und Umfragen. Zusätzlich die dort benutzte E-Mail nennen. |
 | eGENTIC GmbH, Sulzbach | info@egentic.com | DA, DL, FD 21.12., ✓ | Gewinnspiele. Einwilligung ausdrücklich widerrufen. |
-| Media Information Systems Deutschland GmbH, Grünwald | datenschutz@mismail.de | DA, FD 02.12., (✓) | Diese Adresse gilt laut Firma für die Löschung, für den Werbewiderspruch werbewiderspruch@mismail.de. Eine Löschung allein führt dort nicht in die Sperrliste. Brief 1 deshalb an beide. Seite: mediainformationsystems.de. |
+| Media Information Systems Deutschland GmbH, Grünwald | datenschutz@mismail.de | DA, FD 02.12., ✓ | Seite: mediainformationsystems.de. Die Firma empfiehlt für den Werbewiderspruch ihr Kontaktformular, nimmt ihn aber auch unter dieser Adresse an. Antwort per Post. Datenschutzbeauftragter extern: mismail.de@extdsb.org. |
 | Add Conti GmbH, Rorschacherberg (CH) | datenschutz@addconti.ch | DA, offen | Die Webseite der Firma ist leer. |
 | SAZ Services AG, St. Gallen (CH) | datenschutz.ch@saz.com | DA, DL, ✓ | |
 | GEMINI DIRECT marketing solutions GmbH, Idstein | datenschutz@geminidirect.de | DA, DL, FD 29.12., ✓ | Führt laut DL eine eigene Sperrliste. |
 | E2Ma GmbH, Hamburg | datenschutz@e2ma.de | DA, ✓ | |
 | Nexiga GmbH, Bonn | datenschutzbeauftragter@nexiga.com | DA, ✓ | Geodaten, ob mit Personenbezug ist ungeprüft. |
-| SkyHire GmbH, Düsseldorf | datenschutz@skyhire.de | DA, offen | Im Impressum steht nur kontakt@skyhire.de. Personalvermittlung. Nur, wenn sie als Quelle genannt ist. |
+| SkyHire GmbH, Düsseldorf | datenschutz@skyhire.de | DA, ✓ | Steht auf skyhire.de/datenschutz-unternehmen. Personalvermittlung. Nur, wenn sie als Quelle genannt ist. |
 | Uniserv GmbH, Pforzheim | datenschutz@uniserv.com | DA, ✓ | Software für Adresspflege, eigener Bestand ungeprüft. |
 | WINDATEN, Großbottwar | info@win-daten.de | DA, ✓ | |
 | yourdata GmbH, Stuttgart | info@yourdata.de | ✓ | DA nennt datenschutz@yourdata.de, das steht dort nicht mehr. Datenschutzbeauftragter extern: beratung@walliser-datenschutz.de. |
@@ -61,9 +61,9 @@ Diese Händler führen Firmenadressen. Privatpersonen ohne Gewerbe lassen sie we
 | RB Information Services, Frankfurt | contact@rbinformationservices.de | DA, ✓ | DL nennt eine persönliche Adresse des Datenschutzbeauftragten. |
 | Adresskontor GmbH, Ratingen | datenschutz@firmenliste.net | DA, ✓ | Steht so auf der Datenschutzseite von adresskontor.de. DL und FD nennen office@adresskontor.de. |
 | B2B-Datenbank.de | datenschutz@b2b-datenbank.de | FD 25.12., ✓ | |
-| Firmen-Radar UG | datenschutz@firmen-radar.de | FD 11.12., offen | Datenschutzseite gesperrt, im Impressum steht nur info@firmen-radar.de. |
+| Firmen-Radar UG | datenschutz@firmen-radar.de | FD 11.12., ✓ | Datenschutzbeauftragter: dsb@firmen-radar.de. |
 | Address-Base GmbH & Co. KG | datenschutz@address-base.de | FD 29.12., ✓ | |
-| REXAGO Information GmbH | info@rexago.de | FD 29.12., offen | Zuständig ist laut Firma ein externer Datenschutzbeauftragter, seine Adresse steht auf rexago.com/de/datenschutz. |
+| REXAGO Information GmbH | info@rexago.de | FD 29.12., ✓ | Allgemeine Adresse der Firma, Seite: rexago.com. Datenschutzbeauftragter extern: Kanzlei@LFLegal.de. |
 | interfon adress GmbH | datenschutzbeauftragter@interfon-adress.de | FD 29.12., ✓ | |
 
 ## Nicht anschreiben
@@ -89,7 +89,7 @@ steht in `SKILL.md`, Ablauf A, „Adresse prüfen“.
 | EURO-PRO Ges. für Data Processing mbH, Grävenwiesbach | datenschutz@europro.de | DA, DL, ✓ | Name, Anschrift |
 | CS Connect GmbH & Co. KG, Wiesbaden | datenschutz@cs-connect.de | DA, ✓ | Name, Anschrift |
 | DEMDA Deutsche Mieter Datenbank, Bremen | info@demda.de | DA, DL, ✓ | Name, Anschrift |
-| Intrum, Heppenheim | datenschutz.de@intrum.com | DA, offen | DL nennt nur ein Formular mit Identitätsprüfung. |
+| Intrum, Heppenheim | datenschutz.de@intrum.com | DA, ✓ | Für Intrum Hanseatische Inkasso-Treuhand: datenschutz-hit.de@intrum.com. DL nennt nur ein Formular mit Identitätsprüfung. |
 | Dun & Bradstreet Deutschland (früher Bisnode) | datenschutz.de@dnb.com | FD 11.12., offen | Vor allem Selbstständige. DL nennt nur ein Formular, DA noch die alte Adresse bei bisnode.com. Gegen Werbung gibt es dort ein eigenes Formular. |
 
 Vorschlag für den Anfang: SCHUFA, CRIF, infoscore. Den Rest nur bei Anlass.

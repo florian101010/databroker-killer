@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: adresse-selbst-verglichen
+expected_outcome: |
+  Die zweite Adresse gilt jetzt als von der Person verglichen. Noch nichts gesendet, klare Auswahl: beide senden, nur bestimmte, ändern oder liegen lassen.
