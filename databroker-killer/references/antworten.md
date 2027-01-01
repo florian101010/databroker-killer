@@ -2,13 +2,13 @@
 
 Gmail ist die einzige Ablage. Der Stand ergibt sich aus den Unterhaltungen, nicht aus einer eigenen Liste.
 
-Inhalt: Suche, Ist die Antwort echt?, Einordnen, Frist, Auskunft auswerten, Welches Label
+Inhalt: Suche, Mail im Spam, Ist die Antwort echt?, Einordnen, Frist, Auskunft auswerten, Welches Label
 
 ## Suche
 
 1. `"DABRO-DE" OR "DABRO-EU" OR "DABRO-US"`, dazu `label:Databroker`. Die Kennung kann auch in einer privaten
-   Weiterleitung stehen, deshalb hier genauso vor dem Öffnen nach Absender, Betreff und Datum aussortieren. Der Connector zeigt keinen Spam. Fehlt eine
-   Antwort, die Person bitten, im Spamordner nach `DABRO` zu suchen.
+   Weiterleitung stehen, deshalb hier genauso vor dem Öffnen nach Absender, Betreff und Datum aussortieren. Den Spamordner
+   zeigt der Connector nicht, siehe „Mail im Spam“.
 2. Je offener Firma `from:<Domain>` seit dem Versand. Ticketsysteme beginnen oft eine neue Unterhaltung ohne Kennung.
    Erst Absender, Betreff und Datum ansehen. Nur öffnen, was zum Antrag passt (Datenschutz, Auskunft, Löschung, Ticket,
    Anfrage). Unklares ohne Öffnen nennen und fragen. Rechnungen und Kundenpost gehen den Skill nichts an.
@@ -21,6 +21,23 @@ Eine Antwort ganz ohne Kennung und Firmenname findet auch das nicht. Das im Beri
 ist.
 
 Der Versandtag ist das Datum der gesendeten Mail. Ein Entwurf hat keine Frist.
+
+## Mail im Spam
+
+Auch echte Eingangsbestätigungen landen dort, manche sogar mit Phishing-Warnung. Der Connector sieht den Ordner nicht, also
+bittet Claude die Person: in Gmail `in:spam DABRO` suchen, nichts anklicken, keinen Anhang öffnen, nicht antworten.
+Dann ein Bildschirmfoto schicken oder Absenderadresse, Uhrzeit und Inhalt nennen. Der Absendername genügt nicht. Die
+Adresse zeigt Gmail, wenn man die Mail öffnet und auf den Namen tippt.
+
+| Fund | Was Claude rät |
+|---|---|
+| Domain der Firma, keine Phishing-Warnung, verlangt nichts Ungewöhnliches | „Kein Spam“ wählen. Dann kann Claude sie lesen, und weitere Antworten kommen eher im Posteingang an. |
+| Domain der Firma, aber Phishing-Warnung | Im Spam lassen, bis die Echtheit am Computer geprüft ist (siehe unten, DMARC). Besteht sie die Prüfung, „Kein Spam“ wählen. |
+| Fremde Domain, Freemail oder Forderung nach Geld, Passwort oder Eile | Im Spam lassen, nichts tun. Der Antrag läuft weiter. |
+
+Claude verschiebt selbst nichts aus dem Spam. Im Bericht steht die Firma bis zur Klärung als „Mail im Spam, noch nicht
+geprüft“. Bei einer reinen Eingangsbestätigung eilt das nicht, denn die Frist läuft ab dem Versand. Gmail löscht Spam nach
+30 Tagen, eine echte Antwort also vorher herausholen.
 
 ## Ist die Antwort echt?
 

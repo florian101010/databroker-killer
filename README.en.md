@@ -179,7 +179,8 @@ The test covered US people search sites, so the result does not carry over direc
 <details>
 <summary><strong>A reply does not show up</strong></summary>
 
-Search Gmail yourself for `in:spam DABRO`. The connector cannot see the spam folder. Claude finds replies without a reference
+Search Gmail yourself for `in:spam DABRO`. The connector cannot see the spam folder. If you find something, do not click
+anything and send Claude a screenshot with the sender's address. Claude tells you whether you can move the mail out. Claude finds replies without a reference
 through the firm's domain as soon as you ask for an update.
 
 </details>

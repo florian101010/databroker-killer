@@ -229,7 +229,8 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
     unsere Kennung. Gefundene Bestätigungen ganz lesen, ob sie etwas verlangen. Dann jede Firma in einer kurzen Tabelle
     nennen: Eingang bestätigt (mit Uhrzeit), unzustellbar, will etwas von dir oder noch nichts zurück. Dazu: „Nicht jede
     Firma bestätigt den Eingang. Noch nichts zurück ist kurz nach dem Versand normal. Gelöscht ist damit noch nichts.
-    Will eine Firma später in einer Bestätigung etwas von dir, zeig sie mir.“ Danach nicht mehr ins Postfach
+    Will eine Firma später in einer Bestätigung etwas von dir, zeig sie mir.“ Einmal um den Blick in den Spamordner
+    bitten, wie in `references/antworten.md` unter „Mail im Spam“. Danach nicht mehr ins Postfach
     sehen, bis die Person fragt oder eine gewählte Prüfung läuft.
 13. **Abschließen.** In wenigen Zeilen: wie viele Entwürfe wo liegen („Gmail, Ordner Entwürfe“) oder was gesendet ist,
     was die Person jetzt tut, auch bei Antwort per Mail, per Post oder gar keiner, und wann es weitergeht. Ist etwas
@@ -252,7 +253,7 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
 2. Jede zugehörige Unterhaltung ganz lesen und einordnen. Fristen vom tatsächlichen Versanddatum rechnen, nicht vom Entwurf.
 3. Labels nachziehen: `Databroker` ergänzen, wo es fehlt, und je Unterhaltung genau ein Statuslabel setzen.
 4. Ergebnis als Tabelle, das Dringende zuerst. „Keine Antwort“ nur behaupten, wenn auch der Spamordner geprüft ist.
-   Das kann nur die Person. Viele Firmen antworten per Brief, also auch nach **Post** fragen. Was die Person daraus
+   Das kann nur die Person, Funde nach „Mail im Spam“ behandeln. Viele Firmen antworten per Brief, also auch nach **Post** fragen. Was die Person daraus
    abtippt oder geschwärzt einscannt, zählt wie eine Mail, mit dem Datum des Briefs. Danach **eine** gesammelte Liste,
    was die Person selbst tun muss (Formulare, Ausweisfragen, Post). Nicht für jede Firma einzeln fragen.
 5. Für überfällige oder ausweichende Firmen den passenden Folgebrief als Entwurf in derselben Unterhaltung
@@ -290,11 +291,16 @@ Nach einem Versand diese Auswahl anbieten, sofern geplante Aufgaben verfügbar s
 4. **Gar nicht.** Die Person fragt selbst nach dem Stand.
 
 Der Stichtag liegt etwa fünf Wochen nach dem Versand, als Datum mit Wochentag nennen. Jede Prüfung läuft nach Ablauf B:
-Sie liest, setzt Labels, legt höchstens Entwürfe an schon angeschriebene Firmen an und sendet nichts. Zwischendurch
-meldet sie sich nur bei einer inhaltlichen Antwort, einer Rückfrage, einer Unzustellbar-Meldung oder etwas Unklarem.
-Eine reine Eingangsbestätigung ist kein Grund: Label `Databroker/Wartet` lassen und im nächsten Bericht nennen.
-Verlangt sie etwas, etwa ein Formular oder einen Ausweis, ist sie eine Rückfrage. Am Stichtag meldet sie sich immer,
-mit der Frage nach Post und Spam, und endet. Sind dann noch Anträge offen, eine monatliche Prüfung anbieten. Nur anlegen, was die Person gewählt hat.
+Sie liest, setzt Labels, legt höchstens Entwürfe an schon angeschriebene Firmen an und sendet nichts.
+
+**Die erste Prüfung meldet sich immer**, auch ohne Antwort: eine kurze Tabelle mit jeder Firma (Eingang bestätigt,
+geantwortet, will etwas von dir, unzustellbar oder noch nichts zurück). Darunter immer beide Fragen: „Kam ein Brief
+von einer der Firmen? Findest du in Gmail etwas mit `in:spam DABRO`?“ So weiß die Person, dass die Anträge laufen. Das
+beim Anbieten dazusagen. Danach meldet sich die Prüfung bis zum Stichtag nur bei einer inhaltlichen Antwort, einer
+Rückfrage, einer Unzustellbar-Meldung oder etwas Unklarem. Eine reine Eingangsbestätigung ist kein Grund: Label
+`Databroker/Wartet` lassen und im nächsten Bericht nennen. Verlangt sie etwas, etwa ein Formular oder einen Ausweis,
+ist sie eine Rückfrage. Am Stichtag meldet sie sich immer, mit der Frage nach Post und Spam, und endet. Sind dann noch
+Anträge offen, eine monatliche Prüfung anbieten. Nur anlegen, was die Person gewählt hat.
 
 **Kontrolle:** Eine Bestätigung kann falsch sein, und neue Lieferungen bringen alte Daten zurück. Nach sechs bis zwölf
 Monaten oder bei neuer Werbepost bei zwei oder drei wichtigen Firmen eine Auskunft (Brief 2) statt eines neuen
