@@ -312,6 +312,18 @@ Zwei neue Testfälle mit frischem Haiku, je Lauf selbst bewertet:
 - `erste-wochenpruefung`: zuerst 2 von 3, die Frage nach Briefpost fehlte. Seitdem stehen beide Fragen wörtlich im Skill, danach
   3 von 3. Haiku hielt den Prüftag in beiden Läufen für noch nicht erreicht, der Überblick stimmte trotzdem.
 
+## Absenderprüfung an einer echten Mail (01.01.2027)
+
+Die Mail aus dem Spamordner war sehr wahrscheinlich echt: Sie bezog sich auf die Nachrichtennummer unseres Antrags und kam über
+den Mailserver der Firma. Googles DMARC-Prüfung schlug trotzdem fehl. Nach der bisherigen Regel wäre sie im Spam geblieben.
+Außerdem zeigt der Connector das Prüfergebnis doch, wenn man eine einfache Mail im Rohformat abruft. Beides ist jetzt in
+`references/antworten.md` berücksichtigt.
+
+Neuer Testfall `absender-nicht-bestaetigt`, je ein Lauf mit frischem Haiku: Zweimal bat Claude noch einmal um das Ergebnis, das
+die Person schon genannt hatte. Seit die Regel in der Tabelle steht, sind alle drei Prüfpunkte erfüllt. Gegenprobe mit einer
+Löschbestätigung bei „FAIL“: In allen Läufen blieb der Antrag offen. Dort fragte Haiku weiter nach dem schon genannten
+Ergebnis, das ist umständlich, aber nicht falsch.
+
 ## Was offen bleibt
 
 - Der Filter und das Einordnen echter Antworten sind an keinem echten Postfach getestet.

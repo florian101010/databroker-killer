@@ -32,7 +32,8 @@ Adresse zeigt Gmail, wenn man die Mail öffnet und auf den Namen tippt.
 | Fund | Was Claude rät |
 |---|---|
 | Domain der Firma, keine Phishing-Warnung, verlangt nichts Ungewöhnliches | „Kein Spam“ wählen. Dann kann Claude sie lesen, und weitere Antworten kommen eher im Posteingang an. |
-| Domain der Firma, aber Phishing-Warnung | Im Spam lassen, bis die Echtheit am Computer geprüft ist (siehe unten, DMARC). Besteht sie die Prüfung, „Kein Spam“ wählen. |
+| Domain der Firma, aber Phishing-Warnung | Im Spam lassen, bis die Echtheit am Computer geprüft ist (siehe unten, „Absenderprüfung“). Besteht sie die Prüfung, „Kein Spam“ wählen. |
+| Domain der Firma, die Person nennt schon DMARC „FAIL“, reine Eingangsbestätigung | „Wahrscheinlich echt, Absender nicht bestätigt.“ Im Spam lassen, die Person muss nichts weiter tun. Die Prüfung ist damit gemacht: nicht noch einmal um „Original anzeigen“ oder das Ergebnis bitten. |
 | Fremde Domain, Freemail oder Forderung nach Geld, Passwort oder Eile | Im Spam lassen, nichts tun. Der Antrag läuft weiter. |
 
 Claude verschiebt selbst nichts aus dem Spam. Im Bericht steht die Firma bis zur Klärung als „Mail im Spam, noch nicht
@@ -60,12 +61,18 @@ Dazu gilt:
 - **Freemail-Absender** (gmail.com, gmx.de, web.de) belegen nie, dass eine Firma antwortet.
 - **Unzustellbar-Meldungen** lassen sich fälschen. Sie zählen nur, wenn sie genau die Adresse nennen, an die wir
   geschrieben haben. Eine dort oder in einer Antwort genannte neue Adresse erst auf der Firmenseite bestätigen.
-- Ob die Absenderdomain technisch bestätigt ist, zeigt der Connector nicht, auch nicht in unserer Unterhaltung. Deshalb
-  heißt es im Bericht immer „laut Firma“. Passt etwas nicht (Ton, Sprache, falsche Angaben, ungewohnter Absender) oder
-  liegt die Bestätigung in einer neuen Unterhaltung, bleibt der Antrag offen, bis die Person nachgesehen hat: am Computer
+- **Absenderprüfung:** Ob die Absenderdomain technisch bestätigt ist, zeigt der Connector in der normalen Ansicht nicht. Bei
+  einfachen Mails ohne Anhang geht es mit `get_message` und `messageFormat: RAW`: die oberste Zeile
+  `Authentication-Results` von `mx.google.com` lesen. Nur diese Zeile zählt, weiter unten kann der Absender selbst etwas
+  hineinschreiben. Im Spam geht das nicht. Trotzdem heißt es im Bericht immer „laut Firma“.
+- Passt etwas nicht (Ton, Sprache, falsche Angaben, ungewohnter Absender) oder liegt die Bestätigung in einer neuen Unterhaltung, bleibt der Antrag offen, bis die Person nachgesehen hat: am Computer
   „Original anzeigen“, dort sollte bei DMARC „PASS“ mit der Domain der Firma stehen. Auf Android geht es
   über „Details anzeigen“ und „Sicherheitsdetails anzeigen“, dort sollte die Domain der Firma als Signatur stehen. Die
   Gmail-App auf iPhone und iPad zeigt das nicht: am Computer nachsehen oder an der bekannten Firmenadresse nachfragen.
+- **DMARC „FAIL“ heißt nicht sicher gefälscht.** Manche Firma hat ihren Mailserver falsch eingerichtet, dann landen auch
+  echte Antworten mit Phishing-Warnung im Spam. Eine reine Eingangsbestätigung, die zur Firma passt, darf als
+  „wahrscheinlich echt, Absender nicht bestätigt“ im Bericht stehen, denn davon hängt nichts ab. Für „erledigt“, neue
+  Angaben oder einen Ausweis genügt das nie: erst an der bekannten Firmenadresse nachfragen.
 - **Unsere Kennung allein ist kein Beweis.** Sie steht in jeder Weiterleitung unseres Briefs. Verlangt eine Mail mit
   Kennung etwas Ungewöhnliches, gilt trotzdem „bitte ansehen“.
 
