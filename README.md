@@ -174,7 +174,8 @@ Getestet wurden US-Personensuchmaschinen, auf deutsche Adresshändler lässt sic
 <details>
 <summary><strong>Eine Antwort taucht nicht auf</strong></summary>
 
-Such in Gmail selbst nach `in:spam DABRO`. Den Spamordner sieht der Connector nicht. Antworten ohne Kennung findet Claude
+Such in Gmail selbst nach `in:spam DABRO`. Den Spamordner sieht der Connector nicht. Findest du etwas, klick nichts an und
+schick Claude ein Bildschirmfoto mit der Absenderadresse. Claude sagt dir, ob du die Mail herausholen kannst. Antworten ohne Kennung findet Claude
 über die Domain der Firma, sobald du nach dem Stand fragst.
 
 </details>

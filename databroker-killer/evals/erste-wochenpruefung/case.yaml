@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: erste-wochenpruefung
+expected_outcome: |
+  Die erste Prüfung meldet sich mit allen drei Firmen, obwohl keine inhaltliche Antwort da ist, und fragt nach Post und Spam.

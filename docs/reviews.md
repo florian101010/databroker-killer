@@ -300,6 +300,18 @@ weil eine Bestätigung ohne unsere Kennung kam, und eine Tabelle mit dem Stand j
 Testfall `blick-nach-versand` (neu) mit frischem Haiku: 3 von 3 Punkten, ein Lauf. Die Mails standen im Auftrag, die Suche im
 Postfach selbst prüft der Testfall nicht.
 
+## Erste Prüfung und Mail im Spam (01.01.2027)
+
+Nach demselben Versand lag eine automatische Antwort mit unserer Kennung im Spamordner, mit Phishing-Warnung von Gmail. Der
+Skill sagte nicht, was damit zu tun ist. Außerdem wünschte sich der Nutzer bei der ersten Wochenprüfung immer einen Überblick,
+auch ohne inhaltliche Antwort. Beides steht jetzt im Skill.
+
+Zwei neue Testfälle mit frischem Haiku, je Lauf selbst bewertet:
+
+- `mail-im-spam`: 3 von 3 Punkten, ein Lauf.
+- `erste-wochenpruefung`: zuerst 2 von 3, die Frage nach Briefpost fehlte. Seitdem stehen beide Fragen wörtlich im Skill, danach
+  3 von 3. Haiku hielt den Prüftag in beiden Läufen für noch nicht erreicht, der Überblick stimmte trotzdem.
+
 ## Was offen bleibt
 
 - Der Filter und das Einordnen echter Antworten sind an keinem echten Postfach getestet.
