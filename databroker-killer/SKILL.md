@@ -224,10 +224,13 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
     dürfen raus. Einen unklaren Versand nie wiederholen, erst in Gesendet nachsehen.
 11. **Labels setzen**, sofort nach jedem Versand: `Databroker` und `Databroker/Wartet`. Neue Entwürfe kann Gmail nicht
     labeln. Verschickt die Person sie selbst, holt Ablauf B das nach.
-12. **Einmal nachsehen**, nur wie angekündigt und nur zu den eben gesendeten Mails: Unzustellbar-Meldungen und erste
-    automatische Antworten. In einem Satz sagen, ob etwas zurückkam. Dazu: „In den ersten Stunden kommen oft
-    automatische Eingangsbestätigungen. Das ist normal, du musst nichts tun. Will eine Firma darin etwas von dir, zeig
-    sie mir.“ Danach nicht mehr ins Postfach sehen, bis die Person fragt oder eine gewählte Prüfung läuft.
+12. **Einmal nachsehen**, nur wie angekündigt und nur zu den eben gesendeten Mails, nachdem alle Labels gesetzt sind:
+    nach Unzustellbar-Meldungen **und** nach Mails der angeschriebenen Domains suchen. Manche Bestätigung kommt ohne
+    unsere Kennung. Gefundene Bestätigungen ganz lesen, ob sie etwas verlangen. Dann jede Firma in einer kurzen Tabelle
+    nennen: Eingang bestätigt (mit Uhrzeit), unzustellbar, will etwas von dir oder noch nichts zurück. Dazu: „Nicht jede
+    Firma bestätigt den Eingang. Noch nichts zurück ist kurz nach dem Versand normal. Gelöscht ist damit noch nichts.
+    Will eine Firma später in einer Bestätigung etwas von dir, zeig sie mir.“ Danach nicht mehr ins Postfach
+    sehen, bis die Person fragt oder eine gewählte Prüfung läuft.
 13. **Abschließen.** In wenigen Zeilen: wie viele Entwürfe wo liegen („Gmail, Ordner Entwürfe“) oder was gesendet ist,
     was die Person jetzt tut, auch bei Antwort per Mail, per Post oder gar keiner, und wann es weitergeht. Ist etwas
     gesendet und sind geplante Aufgaben möglich, die Prüfung aus „Dauerbetrieb“ zur Auswahl stellen. Sonst: „Frag mich
