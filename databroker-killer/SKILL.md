@@ -187,8 +187,11 @@ Diese Liste mitführen und abhaken, damit kein Schritt fehlt:
    Domain, nimm diese und sag es. Steht dort eine andere Domain, mehrere Adressen oder eine andere Firma, halt an:
    Tippfehler gibt es auch auf Firmenseiten. Dann eine zweite Stelle der Firma suchen (Impressum, Kontakt) und die
    Person entscheiden lassen. Firmen unter „Nicht anschreiben“ lässt du weg, außer die Firma steht selbst als
-   Adressquelle auf der Werbepost. Ist die Seite nicht erreichbar, schreib „nicht geprüft“ in die Übersicht. Dann darf
-   ein Entwurf entstehen, gesendet wird erst, wenn die Person die Seite selbst verglichen hat. Firmen mit reinem
+   Adressquelle auf der Werbepost. Fehlt die Adresse im Impressum, sieh auf den Unterseiten nach („Datenschutzanfragen“,
+   „Rechte der Betroffenen“). Ist die Seite nicht erreichbar, schreib „nicht geprüft“ in die Übersicht. Dann darf
+   ein Entwurf entstehen, gesendet wird erst, wenn die Person die Seite selbst verglichen hat. Gib ihr dafür den Link.
+   Ein Bildschirmfoto oder ein kurzes „stimmt“ genügt, weitere Nachweise verlangst du nicht. Damit ist nur die Adresse
+   geprüft. Ob du senden darfst, fragst du danach eigens. Firmen mit reinem
    Formularweg kommen auf die Liste „macht die Person selbst“.
 5. **Briefart wählen.** Adresshändler: Löschung und Werbesperre, bei einem reinen Werbestopp nur die passenden Absätze
    (siehe Brief 1). Auskunfteien: **nur Auskunft**, denn eine Löschung

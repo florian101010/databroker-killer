@@ -273,13 +273,23 @@ Anlass war die Frage aus dem Test, warum nicht alle Empfänger aktuell sind. Bis
 
 | Ergebnis | Anzahl | Firmen |
 |---|---|---|
-| Auf einer Firmenseite bestätigt | 37 | in `firmen.md` mit ✓ |
-| Nur im Suchauszug einer Firmenseite | 2 | infoscore, Media Information Systems |
-| Offen, Seite sperrt Abrufe | 3 | Acxiom, Dun & Bradstreet, 11880 |
-| Offen, Adresse nicht oder nicht eindeutig gefunden | 6 | Add Conti, SkyHire, Firmen-Radar, REXAGO, Intrum, Das Örtliche |
+| Auf einer Firmenseite bestätigt | 43 | in `firmen.md` mit ✓ |
+| Nur im Suchauszug einer Firmenseite | 1 | infoscore |
+| Offen, Seite sperrt Abrufe | 3 | Dun & Bradstreet, 11880, Das Örtliche |
+| Offen, Webseite leer | 1 | Add Conti |
 
 Drei Empfänger waren veraltet oder falsch und sind berichtigt: adressmonster.de, Adresskontor, yourdata. Bei Deutsche
 Post Direkt steht die Adresse in einem Informationsblatt von 2021, das die Datenschutzseite weiter verlinkt.
+
+Im ersten Durchgang waren noch neun offen. Der Abruf hatte sich als normaler Browser ausgegeben, und Acxiom und Firmen-Radar
+lehnten genau das ab. Ohne diese Angabe antworteten sie. Bei SkyHire und Intrum stand die Adresse auf einer Unterseite, nicht im
+Impressum. Die Adresse von Acxiom hat auch der Nutzer auf der Seite nachgesehen und ein Bildschirmfoto geschickt. Daraus
+entstand die Regel, dass ein Foto als Vergleich genügt, aber keine Freigabe ist.
+
+Testfall `adresse-selbst-verglichen` (neu) mit frischem Haiku: im dritten Lauf 2 von 3 Punkten. Das Foto genügte und nichts galt als
+gesendet, in der Auswahl fehlte aber „ändern“. Die ersten beiden Läufe zählen nicht, weil der Testfall selbst falsch war: einmal
+eine erkennbar erfundene Domain, einmal ein Löschbrief an ein Telefonverzeichnis. Beides hat Haiku zu Recht beanstandet.
+
 Nicht geprüft: Kontaktdatenbanken der Europe Edition und Aufsichtsbehörden.
 
 ## Was offen bleibt
@@ -287,4 +297,4 @@ Nicht geprüft: Kontaktdatenbanken der Europe Edition und Aufsichtsbehörden.
 - Der Filter und das Einordnen echter Antworten sind an keinem echten Postfach getestet.
 - Claude hat Gesetze und Urteile nur über Suchergebnisse geprüft. Codex hat nach eigener Angabe beide BGH-Urteile und die
   Seite der hessischen Aufsicht im Original gelesen.
-- Neun Empfänger in Deutschland sind auf keiner Firmenseite bestätigt, in `firmen.md` mit „offen“ gekennzeichnet.
+- Vier Empfänger in Deutschland sind auf keiner Firmenseite bestätigt, in `firmen.md` mit „offen“ gekennzeichnet.
